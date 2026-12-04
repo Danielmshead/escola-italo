@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% from 'macros.html' import ic, ph, pic, page_head with context %}
 {% block main %}
-{{ page_head('Estrutura e fotos', 'Um ambiente acolhedor para cada fase', 'Conheça a rotina, o cuidado com a alimentação e alguns momentos do dia a dia na Escola Ítalo.', 'Estrutura e fotos') }}
+{{ page_head('Estrutura e fotos', 'Um ambiente acolhedor para cada fase', 'Conheça a rotina, o cuidado com a alimentação e alguns momentos do dia a dia na Escola Ítalo.', 'Estrutura e fotos', photo='circulo') }}
 <section class="sec">
   <div class="wrap">
     <div class="grid3 facts">
@@ -22,7 +22,7 @@
     <h2 class="center">Momentos que ficam para sempre</h2>
     <p class="center sub">Toque em uma imagem para ampliar.</p>
     <div class="gallery" id="gallery">
-      {%- for p in PHOTOS %}
+      {%- for p in PHOTOS if p.id not in ['feira'] %}
       <figure><button type="button" class="g-btn" data-full="{{ ROOT }}assets/img/{{ p.id }}.webp" data-alt="{{ p.alt }}" aria-label="Ampliar: {{ p.alt }}">{{ pic(p.id, sizes='(min-width: 900px) 24vw, 46vw') }}</button></figure>
       {%- endfor %}
     </div>

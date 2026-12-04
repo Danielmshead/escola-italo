@@ -4,13 +4,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Estrutura e fotos · Escola Ítalo (protótipo)</title>
 <meta name="description" content="Conheça a rotina, a alimentação, os horários e momentos do dia a dia na Escola Ítalo, em Londrina.">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://danielmshead.github.io/escola-italo/estrutura/">
-<meta name="theme-color" content="#0a7f4b">
+<meta name="theme-color" content="#0b3d2a">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -20,13 +20,15 @@
 <meta property="og:description" content="Conheça a rotina, a alimentação, os horários e momentos do dia a dia na Escola Ítalo, em Londrina.">
 <meta property="og:url" content="https://danielmshead.github.io/escola-italo/estrutura/">
 <meta property="og:image" content="https://danielmshead.github.io/escola-italo/assets/img/og.jpg">
-<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Escola Ítalo, Educação Infantil e Ensino Fundamental em Londrina – protótipo de site">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/css/style.css?v=028b2301">
+<link rel="preload" href="../assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css?v=fc6dc1f9">
 <script src="../assets/js/init.js"></script>
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -68,43 +70,43 @@
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="demo-bar" role="note">Protótipo de demonstração – proposta de modernização digital</div>
-<div class="topbar">
-  <div class="wrap topbar-in">
-    <span class="tb-hours"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-clock"/></svg> Atendimento: segunda a sexta, 7h às 18h30</span>
-    <span class="tb-links"><a href="../area-dos-pais/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Área dos pais</a><a href="tel:+554333575915"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> (43) 3357-5915</a></span>
-  </div>
-</div>
+<div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>Protótipo de demonstração – proposta de modernização digital</div>
 <header class="nav" id="top">
   <div class="wrap nav-in">
-    <a class="brand" href="../">
-      <img src="../assets/img/logo.svg" alt="" width="56" height="46">
-      <span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
+    <a class="brand" href="../" aria-label="Escola Ítalo – página inicial">
+      <img src="../assets/img/logo.svg" alt="" width="58" height="47">
+      <span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
     <nav id="menu" class="menu" aria-label="Principal">
-      <ul>
-        <li><a href="../">Início</a></li>
+      <ul class="menu-list">
         <li><a href="../ensino/">Ensino</a></li>
-        <li><a href="../atividades/">Atividades</a></li>
+        <li><a href="../atividades/">Línguas e atividades</a></li>
         <li><a href="../estrutura/" aria-current="page">Estrutura</a></li>
         <li><a href="../matriculas/">Matrículas 2027</a></li>
         <li><a href="../ajuda/">Dúvidas</a></li>
         <li><a href="../contato/">Contato</a></li>
       </ul>
-      <a class="btn btn-red btn-sm" href="../contato/#visita">Agendar visita</a>
+      <div class="menu-cta">
+        <a class="nav-portal" href="../portal/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Portal</a>
+        <a class="btn btn-red btn-sm" href="../contato/#visita">Agendar visita</a>
+      </div>
     </nav>
   </div>
+  <div class="tricolore" aria-hidden="true"><i></i><i></i><i></i></div>
 </header>
 
 <main id="conteudo">
 
-<section class="page-head">
-  <div class="wrap">
-    <nav class="crumb" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">/</span> <span>Estrutura e fotos</span></nav>
-    <p class="kicker">Estrutura e fotos</p>
-    <h1>Um ambiente acolhedor para cada fase</h1>
-    <p class="lead">Conheça a rotina, o cuidado com a alimentação e alguns momentos do dia a dia na Escola Ítalo.</p>
+<section class="page-head has-photo">
+  <div class="wrap ph-in">
+    <div class="ph-copy">
+      <nav class="crumb" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">/</span> <span>Estrutura e fotos</span></nav>
+      <p class="kicker">Estrutura e fotos</p>
+      <h1>Um ambiente acolhedor para cada fase</h1>
+      <p class="lead">Conheça a rotina, o cuidado com a alimentação e alguns momentos do dia a dia na Escola Ítalo.</p>
+    </div>
+    <div class="ph-photo"><img src="../assets/img/circulo.webp" srcset="../assets/img/circulo-sm.webp 480w, ../assets/img/circulo.webp 900w" sizes="(min-width: 980px) 36vw, 92vw" width="900" height="528" alt="Turma inteira sentada em roda no pátio, vista de longe, durante uma atividade coletiva" fetchpriority="high"></div>
   </div>
 </section>
 <section class="sec">
@@ -132,10 +134,12 @@
       <figure><button type="button" class="g-btn" data-full="../assets/img/mesa.webp" data-alt="Mesa de experimentos com materiais transparentes e mãos de crianças" aria-label="Ampliar: Mesa de experimentos com materiais transparentes e mãos de crianças"><img src="../assets/img/mesa.webp" srcset="../assets/img/mesa-sm.webp 480w, ../assets/img/mesa.webp 810w" sizes="(min-width: 900px) 24vw, 46vw" width="810" height="1080" alt="Mesa de experimentos com materiais transparentes e mãos de crianças" loading="lazy" decoding="async"></button></figure>
       <figure><button type="button" class="g-btn" data-full="../assets/img/arte.webp" data-alt="Criança observando obras de arte expostas na parede da escola" aria-label="Ampliar: Criança observando obras de arte expostas na parede da escola"><img src="../assets/img/arte.webp" srcset="../assets/img/arte-sm.webp 480w, ../assets/img/arte.webp 810w" sizes="(min-width: 900px) 24vw, 46vw" width="810" height="1080" alt="Criança observando obras de arte expostas na parede da escola" loading="lazy" decoding="async"></button></figure>
       <figure><button type="button" class="g-btn" data-full="../assets/img/passeio.webp" data-alt="Crianças e educadoras caminhando ao ar livre em um dia de sol" aria-label="Ampliar: Crianças e educadoras caminhando ao ar livre em um dia de sol"><img src="../assets/img/passeio.webp" srcset="../assets/img/passeio-sm.webp 480w, ../assets/img/passeio.webp 810w" sizes="(min-width: 900px) 24vw, 46vw" width="810" height="1080" alt="Crianças e educadoras caminhando ao ar livre em um dia de sol" loading="lazy" decoding="async"></button></figure>
-      <figure><button type="button" class="g-btn" data-full="../assets/img/feira.webp" data-alt="Criança de uniforme escolhendo tomates em uma banca de feira" aria-label="Ampliar: Criança de uniforme escolhendo tomates em uma banca de feira"><img src="../assets/img/feira.webp" srcset="../assets/img/feira-sm.webp 480w, ../assets/img/feira.webp 810w" sizes="(min-width: 900px) 24vw, 46vw" width="810" height="1080" alt="Criança de uniforme escolhendo tomates em uma banca de feira" loading="lazy" decoding="async"></button></figure>
       <figure><button type="button" class="g-btn" data-full="../assets/img/mesao.webp" data-alt="Crianças sentadas ao redor de uma grande mesa de atividades, vistas de cima" aria-label="Ampliar: Crianças sentadas ao redor de uma grande mesa de atividades, vistas de cima"><img src="../assets/img/mesao.webp" srcset="../assets/img/mesao-sm.webp 480w, ../assets/img/mesao.webp 900w" sizes="(min-width: 900px) 24vw, 46vw" width="900" height="528" alt="Crianças sentadas ao redor de uma grande mesa de atividades, vistas de cima" loading="lazy" decoding="async"></button></figure>
       <figure><button type="button" class="g-btn" data-full="../assets/img/sombras.webp" data-alt="Criança fazendo sombras com as mãos em uma parede iluminada" aria-label="Ampliar: Criança fazendo sombras com as mãos em uma parede iluminada"><img src="../assets/img/sombras.webp" srcset="../assets/img/sombras-sm.webp 480w, ../assets/img/sombras.webp 608w" sizes="(min-width: 900px) 24vw, 46vw" width="608" height="1080" alt="Criança fazendo sombras com as mãos em uma parede iluminada" loading="lazy" decoding="async"></button></figure>
       <figure><button type="button" class="g-btn" data-full="../assets/img/projecao.webp" data-alt="Crianças explorando uma projeção de paisagem na parede" aria-label="Ampliar: Crianças explorando uma projeção de paisagem na parede"><img src="../assets/img/projecao.webp" srcset="../assets/img/projecao-sm.webp 480w, ../assets/img/projecao.webp 821w" sizes="(min-width: 900px) 24vw, 46vw" width="821" height="1080" alt="Crianças explorando uma projeção de paisagem na parede" loading="lazy" decoding="async"></button></figure>
+      <figure><button type="button" class="g-btn" data-full="../assets/img/circulo.webp" data-alt="Turma inteira sentada em roda no pátio, vista de longe, durante uma atividade coletiva" aria-label="Ampliar: Turma inteira sentada em roda no pátio, vista de longe, durante uma atividade coletiva"><img src="../assets/img/circulo.webp" srcset="../assets/img/circulo-sm.webp 480w, ../assets/img/circulo.webp 900w" sizes="(min-width: 900px) 24vw, 46vw" width="900" height="528" alt="Turma inteira sentada em roda no pátio, vista de longe, durante uma atividade coletiva" loading="lazy" decoding="async"></button></figure>
+      <figure><button type="button" class="g-btn" data-full="../assets/img/letra.webp" data-alt="Criança de costas montando a primeira letra do nome, com a placa “A primeira letra do meu nome”" aria-label="Ampliar: Criança de costas montando a primeira letra do nome, com a placa “A primeira letra do meu nome”"><img src="../assets/img/letra.webp" srcset="../assets/img/letra-sm.webp 480w, ../assets/img/letra.webp 900w" sizes="(min-width: 900px) 24vw, 46vw" width="900" height="505" alt="Criança de costas montando a primeira letra do nome, com a placa “A primeira letra do meu nome”" loading="lazy" decoding="async"></button></figure>
+      <figure><button type="button" class="g-btn" data-full="../assets/img/pista.webp" data-alt="Crianças brincando com carrinhos em uma pista desenhada no chão da sala" aria-label="Ampliar: Crianças brincando com carrinhos em uma pista desenhada no chão da sala"><img src="../assets/img/pista.webp" srcset="../assets/img/pista-sm.webp 480w, ../assets/img/pista.webp 810w" sizes="(min-width: 900px) 24vw, 46vw" width="810" height="1080" alt="Crianças brincando com carrinhos em uma pista desenhada no chão da sala" loading="lazy" decoding="async"></button></figure>
     </div>
     <p class="center small">Imagens da galeria pública da escola, usadas aqui só para demonstração. Na versão final, a escola escolhe e autoriza cada foto; fotos de alunos ficariam em área restrita às famílias.</p>
   </div>
@@ -176,34 +180,52 @@
 </main>
 
 <footer class="foot">
+  <div class="foot-top">
+    <div class="wrap foot-cta">
+      <p class="foot-ciao" lang="it">Ciao, a presto!</p>
+      <h2>Venha conhecer a Ítalo de perto</h2>
+      <div class="cta-row">
+        <a class="btn btn-white" href="../contato/#visita">Agendar visita</a>
+        <a class="btn btn-line-w" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+      </div>
+    </div>
+  </div>
   <div class="wrap foot-grid">
-    <div>
-      <a class="brand brand-foot" href="../"><img src="../assets/img/logo.svg" alt="" width="56" height="46"><span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
-      <p class="muted-w">Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos e acolhimento em cada etapa.</p>
-      <p><a class="foot-link" href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-insta"/></svg> Instagram<span class="sr"> (abre em nova aba)</span></a></p>
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="../"><img src="../assets/img/logo-white.svg" alt="" width="58" height="47"><span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
+      <p>Educação Infantil e Ensino Fundamental em Londrina, com proposta pedagógica inspirada na Rede Salesiana, valores cristãos e inglês e italiano desde cedo.</p>
+      <p><a class="foot-link" href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-insta"/></svg> @italolondrina<span class="sr"> (abre em nova aba)</span></a></p>
     </div>
     <div>
-      <h2>Navegue</h2>
-      <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Atividades</a></li><li><a href="../estrutura/">Estrutura</a></li><li><a href="../matriculas/">Matrículas 2027</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li><li><a href="../area-dos-pais/">Área dos pais</a></li></ul>
+      <h2>A escola</h2>
+      <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Línguas e atividades</a></li><li><a href="../estrutura/">Estrutura</a></li><li><a href="../matriculas/">Matrículas 2027</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li></ul>
+    </div>
+    <div>
+      <h2>Portal (demonstração)</h2>
+      <ul>
+        <li><a href="../area-dos-pais/">Área dos pais</a></li>
+        <li><a href="../portal/comunicacao/">Central de Comunicação</a></li>
+        <li><a href="../portal/modelos/">Modelos da Escola</a></li>
+        <li><a href="../portal/painel/">Painel da equipe</a></li>
+      </ul>
     </div>
     <div>
       <h2>Contato</h2>
       <address>
         R. Dep. Fernando Ferrari, 506<br>Bancários, Londrina – PR<br>CEP 86062-030<br>
         <a href="tel:+554333575915">(43) 3357-5915</a><br>
-        <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a>
+        <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a><br>
+        Seg. a sex., 7h às 18h30
       </address>
-      <h2 class="h2-gap">Horário de atendimento</h2>
-      <p>Segunda a sexta: 7h às 18h30<br>Sábado: Fechado<br>Domingo: Fechado<br></p>
     </div>
   </div>
   <div class="wrap foot-end">
-    <p><strong>Protótipo de demonstração – proposta de modernização digital.</strong> Textos e imagens da escola foram usados apenas para esta apresentação; trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
+    <p><strong>Protótipo de demonstração – proposta de modernização digital.</strong> Textos e imagens vieram do site público da escola e foram usados apenas nesta apresentação. Trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
     <p>Desenvolvido por Daniel Matias · <a href="https://www.escolaitalo.com.br/" rel="noopener noreferrer" target="_blank">Site atual da escola<span class="sr"> (abre em nova aba)</span></a></p>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" aria-label="Falar com a escola pelo WhatsApp (abre em nova aba)"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+<a class="wa-float" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" aria-label="Falar com a escola pelo WhatsApp (abre em nova aba)"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
 <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M12 7v4M10 9h4"/></symbol>
@@ -232,8 +254,35 @@
 <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.3 8.3-8 9-4.7-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8 13h8M8 17h6"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M21.5 12h-3M5.5 12h-3M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1M18.7 18.7l-2.1-2.1M7.4 7.4L5.3 5.3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-6.5 10-8.5"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5 4.8 4.8 0 0 1 17.5 18z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+<symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.6 0-.9.7-1.7 1.7-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+<symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24"><path d="M12 3v18M7 8h10"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol>
 </svg>
 
-<script src="../assets/js/app.js?v=028b2301" defer></script>
+<script src="../assets/js/app.js?v=fc6dc1f9" defer></script>
 </body>
 </html>

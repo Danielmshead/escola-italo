@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, page_head, demo_tag with context %}
+{% block main %}
+{{ page_head('Portal da escola', 'Tudo da Ítalo em um só lugar, com segurança', 'Uma área para a equipe publicar e organizar a comunicação da escola, e outra para as famílias acompanharem a vida escolar. As telas abaixo são demonstrações com dados de exemplo.', 'Portal', photo='sombras') }}
+<section class="sec">
+  <div class="wrap">
+    <div class="hub">
+      {%- for href, icn, t, d, tag in [
+        ('portal/comunicacao/','insta','Central de Comunicação','Escolha um modelo pronto ou envie sua foto, veja a prévia, agende e publique no Instagram da escola. Tudo fica guardado no Acervo seguro.','Equipe'),
+        ('portal/modelos/','layers','Modelos da Escola','Papel timbrado, apresentações, certificados, bilhetes e textos para WhatsApp, e-mail e stories, sempre com a marca certa.','Equipe'),
+        ('portal/painel/','edit','Painel do site','Trocar textos, fotos e avisos do site em poucos cliques, com pré-visualização e histórico de quem alterou.','Equipe'),
+        ('area-dos-pais/','users','Área dos pais','Comunicados, agenda, boletos e fotos da turma com acesso individual e controlado.','Famílias')] %}
+      <a class="hub-card" href="{{ ROOT }}{{ href }}" data-reveal>
+        <span class="hub-ico">{{ ic(icn) }}</span>
+        <span class="hub-tag">{{ tag }}</span>
+        <h2>{{ t }}</h2>
+        <p>{{ d }}</p>
+        <span class="link-arrow">Ver demonstração {{ ic('arrow') }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="sec sec-green">
+  <div class="wrap">
+    <div class="sec-head center" data-reveal>
+      <p class="kicker kicker-w">Segurança em primeiro lugar</p>
+      <h2 class="w">Fotos de crianças pedem cuidado de verdade</h2>
+    </div>
+    <ul class="sec-grid">
+      {%- for icn, t, d in [
+        ('lock','Login individual','Cada pessoa com sua senha e verificação em duas etapas para a equipe. Nada de links abertos.'),
+        ('users','Permissões por perfil','Direção, secretaria, professores e pais: cada um vê só o que precisa.'),
+        ('server','Acervo no servidor da escola','O original de cada foto e vídeo fica guardado pela escola, mesmo que o post saia do Instagram.'),
+        ('shield','Backup criptografado','Cópias automáticas diárias, guardadas em outro local, com teste de restauração.'),
+        ('history','Registro de tudo','Quem publicou, alterou ou acessou, e quando. Fica fácil revisar.'),
+        ('check','LGPD','Autorização de uso de imagem, prazo de guarda e direito de exclusão, conforme a política da escola.')] %}
+      <li data-reveal><span class="sg-ico">{{ ic(icn) }}</span><strong>{{ t }}</strong><p>{{ d }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{% endblock %}

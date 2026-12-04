@@ -1,0 +1,11 @@
+{%- macro tpl(kind, ROOT, SZ) -%}
+{%- if kind == 'recado' -%}
+<div class="tpl tpl-recado"><img src="{{ ROOT }}assets/img/sensorial-sm.webp" alt="" width="{{ SZ.sensorial.wsm }}" height="{{ SZ.sensorial.hsm }}" loading="lazy" decoding="async"><div class="tpl-ov"><span class="tpl-kick">Recado do dia</span><strong class="tpl-title">Hoje foi dia de brincar sensorial!</strong><span class="tpl-foot"><img src="{{ ROOT }}assets/img/logo-white.svg" alt="" width="22" height="18">Escola Ítalo</span></div></div>
+{%- elif kind == 'palavra' -%}
+<div class="tpl tpl-palavra"><span class="tpl-stripe"></span><div class="tpl-pw"><span class="tpl-kick">Palavra da semana</span><strong class="tpl-big" lang="it">Ciao!</strong><span class="tpl-sub">= Olá! · Tchau!</span><span class="tpl-foot"><img src="{{ ROOT }}assets/img/logo.svg" alt="" width="22" height="18">Aulas de italiano</span></div></div>
+{%- elif kind == 'evento' -%}
+<div class="tpl tpl-evento"><img src="{{ ROOT }}assets/img/circulo-sm.webp" alt="" width="{{ SZ.circulo.wsm }}" height="{{ SZ.circulo.hsm }}" loading="lazy" decoding="async"><div class="tpl-band"><span class="tpl-date"><b>12</b>JUN</span><span><span class="tpl-kick">Convite · exemplo</span><strong class="tpl-title">Festa da Família</strong></span></div></div>
+{%- else -%}
+<div class="tpl tpl-turma"><div class="tpl-grid"><img src="{{ ROOT }}assets/img/sombras-sm.webp" alt="" width="{{ SZ.sombras.wsm }}" height="{{ SZ.sombras.hsm }}" loading="lazy" decoding="async"><img src="{{ ROOT }}assets/img/mesa-sm.webp" alt="" width="{{ SZ.mesa.wsm }}" height="{{ SZ.mesa.hsm }}" loading="lazy" decoding="async"><img src="{{ ROOT }}assets/img/projecao-sm.webp" alt="" width="{{ SZ.projecao.wsm }}" height="{{ SZ.projecao.hsm }}" loading="lazy" decoding="async"></div><div class="tpl-cap"><span class="tpl-kick">Galeria da turma</span><strong class="tpl-title">Luz e sombra</strong></div></div>
+{%- endif -%}
+{%- endmacro -%}

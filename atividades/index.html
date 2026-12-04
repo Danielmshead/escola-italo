@@ -4,29 +4,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Atividades extras · Escola Ítalo (protótipo)</title>
-<meta name="description" content="Música, balé, judô, futebol, inglês e italiano: atividades extracurriculares em parceria com profissionais especializados.">
-<meta name="robots" content="noindex">
+<title>Línguas e atividades · Escola Ítalo (protótipo)</title>
+<meta name="description" content="Inglês e italiano desde cedo, música, balé, judô e futebol, em parceria com profissionais especializados.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://danielmshead.github.io/escola-italo/atividades/">
-<meta name="theme-color" content="#0a7f4b">
+<meta name="theme-color" content="#0b3d2a">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Escola Ítalo · protótipo de demonstração">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Atividades extras · Escola Ítalo">
-<meta property="og:description" content="Música, balé, judô, futebol, inglês e italiano: atividades extracurriculares em parceria com profissionais especializados.">
+<meta property="og:title" content="Línguas e atividades · Escola Ítalo">
+<meta property="og:description" content="Inglês e italiano desde cedo, música, balé, judô e futebol, em parceria com profissionais especializados.">
 <meta property="og:url" content="https://danielmshead.github.io/escola-italo/atividades/">
 <meta property="og:image" content="https://danielmshead.github.io/escola-italo/assets/img/og.jpg">
-<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Escola Ítalo, Educação Infantil e Ensino Fundamental em Londrina – protótipo de site">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/css/style.css?v=028b2301">
+<link rel="preload" href="../assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css?v=fc6dc1f9">
 <script src="../assets/js/init.js"></script>
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -68,51 +70,88 @@
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="demo-bar" role="note">Protótipo de demonstração – proposta de modernização digital</div>
-<div class="topbar">
-  <div class="wrap topbar-in">
-    <span class="tb-hours"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-clock"/></svg> Atendimento: segunda a sexta, 7h às 18h30</span>
-    <span class="tb-links"><a href="../area-dos-pais/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Área dos pais</a><a href="tel:+554333575915"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> (43) 3357-5915</a></span>
-  </div>
-</div>
+<div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>Protótipo de demonstração – proposta de modernização digital</div>
 <header class="nav" id="top">
   <div class="wrap nav-in">
-    <a class="brand" href="../">
-      <img src="../assets/img/logo.svg" alt="" width="56" height="46">
-      <span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
+    <a class="brand" href="../" aria-label="Escola Ítalo – página inicial">
+      <img src="../assets/img/logo.svg" alt="" width="58" height="47">
+      <span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
     <nav id="menu" class="menu" aria-label="Principal">
-      <ul>
-        <li><a href="../">Início</a></li>
+      <ul class="menu-list">
         <li><a href="../ensino/">Ensino</a></li>
-        <li><a href="../atividades/" aria-current="page">Atividades</a></li>
+        <li><a href="../atividades/" aria-current="page">Línguas e atividades</a></li>
         <li><a href="../estrutura/">Estrutura</a></li>
         <li><a href="../matriculas/">Matrículas 2027</a></li>
         <li><a href="../ajuda/">Dúvidas</a></li>
         <li><a href="../contato/">Contato</a></li>
       </ul>
-      <a class="btn btn-red btn-sm" href="../contato/#visita">Agendar visita</a>
+      <div class="menu-cta">
+        <a class="nav-portal" href="../portal/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Portal</a>
+        <a class="btn btn-red btn-sm" href="../contato/#visita">Agendar visita</a>
+      </div>
     </nav>
   </div>
+  <div class="tricolore" aria-hidden="true"><i></i><i></i><i></i></div>
 </header>
 
 <main id="conteudo">
 
-<section class="page-head">
-  <div class="wrap">
-    <nav class="crumb" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">/</span> <span>Atividades extras</span></nav>
-    <p class="kicker">Atividades extras</p>
-    <h1>Muito além da sala de aula</h1>
-    <p class="lead">As atividades extracurriculares enriquecem o desenvolvimento dos nossos alunos, promovendo habilidades artísticas, esportivas e culturais em parceria com profissionais especializados e espaços preparados.</p>
+<section class="page-head has-photo">
+  <div class="wrap ph-in">
+    <div class="ph-copy">
+      <nav class="crumb" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">/</span> <span>Línguas e atividades</span></nav>
+      <p class="kicker"><span class="hello" lang="it">Ciao!</span> Línguas e atividades</p>
+      <h1>Muito além da sala de aula</h1>
+      <p class="lead">Inglês e italiano desde cedo, arte e esporte. As atividades extracurriculares enriquecem o desenvolvimento dos nossos alunos, promovendo habilidades artísticas, esportivas e culturais em parceria com profissionais especializados e espaços preparados.</p>
+    </div>
+    <div class="ph-photo"><img src="../assets/img/projecao.webp" srcset="../assets/img/projecao-sm.webp 480w, ../assets/img/projecao.webp 821w" sizes="(min-width: 980px) 36vw, 92vw" width="821" height="1080" alt="Crianças explorando uma projeção de paisagem na parede" fetchpriority="high"></div>
   </div>
 </section>
-<section class="sec">
+<section class="sec langs" id="linguas">
   <div class="wrap">
-    <ul class="act-nav" aria-label="Ir para a atividade"><li><a href="#musica"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-music"/></svg>Música</a></li><li><a href="#bale"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ballet"/></svg>Balé</a></li><li><a href="#judo"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-judo"/></svg>Judô</a></li><li><a href="#futebol"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ball"/></svg>Futebol</a></li><li><a href="#ingles"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Inglês</a></li><li><a href="#italiano"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Italiano</a></li>
+    <div class="sec-head" data-reveal>
+      <p class="kicker">Línguas</p>
+      <h2>Um mundo bilíngue e multicultural, a partir de casa</h2>
+      <p class="sub">“O italiano está presente nas raízes de muitas famílias do sul do Brasil, nos sobrenomes, na cultura e nas tradições que ajudaram a construir nossa região. Na Escola Ítalo, o italiano faz parte da identidade da escola e da formação de cada aluno.”</p>
+    </div>
+    <div class="lang-grid">
+      <article class="lang-card lang-italiano" id="italiano" data-reveal>
+        <div class="lang-top"><svg class="flag" viewBox="0 0 3 2" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0c9e5d"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#da353b"/></svg><p class="lang-hello" lang="it">Ciao!</p></div>
+        <h3>Aulas de italiano</h3>
+        <p class="lang-meta">Prof. Juliana Gomes · parceria ILI – Itália e Língua Italiana</p>
+        <h4 class="mini">Metodologia</h4>
+        <p>Abordagem comunicativa, com foco em escuta, fala, leitura e escrita. As aulas incluem diálogos, músicas, cultura e gramática contextualizada.</p>
+        <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aproxima da cultura, gastronomia e história italiana</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Facilita a aprendizagem de outras línguas latinas</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora a cognição e o foco mental</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Abre portas para estudos e viagens à Itália</li></ul>
+        <p class="note-ph">Idades, carga horária e se é curricular ou extra: <mark class="ph">[a confirmar com a escola]</mark></p>
+      </article>
+      <article class="lang-card lang-ingles" id="ingles" data-reveal>
+        <div class="lang-top"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#fff"/><g fill="#c8102e"><rect y="0.0" width="30" height="1.54"/><rect y="3.076923076923077" width="30" height="1.54"/><rect y="6.153846153846154" width="30" height="1.54"/><rect y="9.23076923076923" width="30" height="1.54"/><rect y="12.307692307692308" width="30" height="1.54"/><rect y="15.384615384615385" width="30" height="1.54"/><rect y="18.46153846153846" width="30" height="1.54"/></g><rect width="13" height="10.8" fill="#0a3161"/></svg><p class="lang-hello" lang="en">Hello!</p></div>
+        <h3>Aulas de inglês</h3>
+        <p class="lang-meta">Prof. Sofia Munhoz · parceria Cultural</p>
+        <h4 class="mini">Metodologia</h4>
+        <p>Métodos comunicativos que integram fala, compreensão auditiva, leitura e escrita, com jogos, músicas e conversas reais, adaptados à idade.</p>
+        <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Amplia oportunidades acadêmicas e profissionais</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Facilita o acesso a conteúdos internacionais</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora a memória e as habilidades cognitivas</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aumenta a confiança em interações globais</li></ul>
+        <p class="note-ph">Idades, carga horária e se é curricular ou extra: <mark class="ph">[a confirmar com a escola]</mark></p>
+      </article>
+    </div>
+    <div class="it-strip" data-reveal>
+      <p class="it-words" lang="it" aria-label="Palavras em italiano"><span>Buongiorno</span><span>Grazie</span><span>Per favore</span><span>Amici</span><span>Famiglia</span><span>Ciao!</span></p>
+      <p class="small">Cultura, músicas, gastronomia e história italiana fazem parte das aulas. Projetos e festas com tema italiano: <mark class="ph">[a confirmar com a escola]</mark></p>
+    </div>
+  </div>
+</section>
+<section class="sec sec-sand">
+  <div class="wrap">
+    <div class="sec-head center" data-reveal>
+      <p class="kicker">Arte e esporte</p>
+      <h2>Desenvolvimento completo</h2>
+    </div>
+    <ul class="act-nav" aria-label="Ir para a atividade"><li><a href="#musica"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-music"/></svg>Música</a></li><li><a href="#bale"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ballet"/></svg>Balé</a></li><li><a href="#judo"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-judo"/></svg>Judô</a></li><li><a href="#futebol"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ball"/></svg>Futebol</a></li>
     </ul>
     <div class="act-list">
-      <article class="act card" id="musica">
+      <article class="act card" id="musica" data-reveal>
         <img class="act-thumb" src="../assets/img/act-musica.webp" width="159" height="254" alt="Educadora sentada no chão com crianças em uma atividade de música" loading="lazy" decoding="async">
         <div class="act-body">
           <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-music"/></svg> Música</h2>
@@ -122,10 +161,9 @@
           <p>A metodologia do ensino musical é progressiva e lúdica, começando com noções de ritmo, melodia e escuta ativa. Usa instrumentos, voz e jogos musicais para desenvolver habilidades auditivas, motoras e cognitivas.</p>
           <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Desenvolve a concentração e a memória</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Estimula a criatividade e a expressão emocional</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora a coordenação motora e o raciocínio lógico</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Promove socialização e trabalho em equipe</li></ul>
           <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
-      <article class="act card" id="bale">
+      <article class="act card" id="bale" data-reveal>
         <img class="act-thumb" src="../assets/img/act-bale.webp" width="159" height="254" alt="Turma de balé em fila, de collant rosa, em sala com piso emborrachado" loading="lazy" decoding="async">
         <div class="act-body">
           <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ballet"/></svg> Balé</h2>
@@ -135,10 +173,9 @@
           <p>A metodologia do balé é progressiva, dividida por níveis conforme idade e habilidade, começando com coordenação e musicalidade. Utiliza exercícios na barra, centro e diagonal para desenvolver técnica, força e expressão.</p>
           <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora da postura e equilíbrio</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Fortalecimento muscular e flexibilidade</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Disciplina e concentração</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Expressão emocional e criatividade</li></ul>
           <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
-      <article class="act card" id="judo">
+      <article class="act card" id="judo" data-reveal>
         <img class="act-thumb" src="../assets/img/act-judo.webp" width="159" height="254" alt="Duas crianças de kimono em um tatame, em aula de judô" loading="lazy" decoding="async">
         <div class="act-body">
           <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-judo"/></svg> Judô</h2>
@@ -148,10 +185,9 @@
           <p>A metodologia do judô é baseada no ensino progressivo de técnicas (quedas, projeções e imobilizações), valores éticos e disciplina. As aulas combinam prática física, respeito ao próximo e desenvolvimento mental, com graduações por faixas coloridas.</p>
           <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Desenvolve disciplina, respeito e autocontrole</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora o condicionamento físico e a coordenação motora</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aumenta a autoconfiança e o foco</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Ensina a lidar com vitórias e derrotas de forma saudável</li></ul>
           <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
-      <article class="act card" id="futebol">
+      <article class="act card" id="futebol" data-reveal>
         <img class="act-thumb" src="../assets/img/act-futebol.webp" width="159" height="254" alt="Crianças jogando futebol em um gramado, com uniforme verde" loading="lazy" decoding="async">
         <div class="act-body">
           <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-ball"/></svg> Futebol</h2>
@@ -161,76 +197,61 @@
           <p>Treinos progressivos focados em fundamentos técnicos (passe, chute, drible), táticos (posicionamento, estratégia) e físicos (resistência, agilidade), adaptados por faixa etária e nível de habilidade.</p>
           <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora o condicionamento físico e a coordenação motora</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Estimula o trabalho em equipe e a comunicação</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Desenvolve o raciocínio rápido e a tomada de decisão</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aumenta a autoestima e o senso de responsabilidade</li></ul>
           <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="act card" id="ingles">
-        <img class="act-thumb" src="../assets/img/act-ingles.webp" width="159" height="253" alt="Bandeira dos Estados Unidos, representando as aulas de inglês" loading="lazy" decoding="async">
-        <div class="act-body">
-          <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-chat"/></svg> Inglês</h2>
-          <p class="tag">Parceria: Cultural</p>
-          <p>Programa completo com metodologia exclusiva para cada idade.</p>
-          <h3>Metodologia</h3>
-          <p>O ensino de inglês usa métodos comunicativos que priorizam a fala, a compreensão auditiva, a leitura e a escrita de forma integrada, com atividades práticas, jogos, músicas e conversações reais.</p>
-          <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Amplia oportunidades acadêmicas e profissionais</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Facilita o acesso a conteúdos internacionais</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora a memória e habilidades cognitivas</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aumenta a confiança em viagens e interações globais</li></ul>
-          <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="act card" id="italiano">
-        <img class="act-thumb" src="../assets/img/act-italiano.webp" width="159" height="253" alt="Bandeira da Itália, representando as aulas de italiano" loading="lazy" decoding="async">
-        <div class="act-body">
-          <h2><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-chat"/></svg> Italiano</h2>
-          <p class="tag">Parceria: ILI – Itália e Língua Italiana</p>
-          <p>Língua e cultura italiana desde cedo.</p>
-          <h3>Metodologia</h3>
-          <p>Abordagem comunicativa, com foco em escuta, fala, leitura e escrita. As aulas incluem diálogos, músicas, cultura e gramática contextualizada, de forma dinâmica e progressiva conforme o nível do aluno.</p>
-          <ul class="ticks"><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Aproxima da cultura, gastronomia e história italiana</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Facilita a aprendizagem de outras línguas latinas</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Melhora a cognição e o foco mental</li><li><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Abre portas para estudos e viagens à Itália</li></ul>
-          <p class="note-ph">Dias, horários e valores: <mark class="ph">[a confirmar com a escola]</mark></p>
-          <a class="link-arrow" href="../contato/#visita">Agendar uma visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
     </div>
-  </div>
-</section>
-<section class="cta-band">
-  <div class="wrap cta-in">
-    <div><h2>Quer saber mais sobre as atividades?</h2><p>A equipe explica horários, turmas e como cada atividade combina com a rotina do seu filho.</p></div>
-    <div class="cta-row"><a class="btn btn-white" href="../contato/#visita">Agendar visita</a></div>
   </div>
 </section>
 
 </main>
 
 <footer class="foot">
+  <div class="foot-top">
+    <div class="wrap foot-cta">
+      <p class="foot-ciao" lang="it">Ciao, a presto!</p>
+      <h2>Venha conhecer a Ítalo de perto</h2>
+      <div class="cta-row">
+        <a class="btn btn-white" href="../contato/#visita">Agendar visita</a>
+        <a class="btn btn-line-w" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+      </div>
+    </div>
+  </div>
   <div class="wrap foot-grid">
-    <div>
-      <a class="brand brand-foot" href="../"><img src="../assets/img/logo.svg" alt="" width="56" height="46"><span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
-      <p class="muted-w">Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos e acolhimento em cada etapa.</p>
-      <p><a class="foot-link" href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-insta"/></svg> Instagram<span class="sr"> (abre em nova aba)</span></a></p>
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="../"><img src="../assets/img/logo-white.svg" alt="" width="58" height="47"><span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
+      <p>Educação Infantil e Ensino Fundamental em Londrina, com proposta pedagógica inspirada na Rede Salesiana, valores cristãos e inglês e italiano desde cedo.</p>
+      <p><a class="foot-link" href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-insta"/></svg> @italolondrina<span class="sr"> (abre em nova aba)</span></a></p>
     </div>
     <div>
-      <h2>Navegue</h2>
-      <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Atividades</a></li><li><a href="../estrutura/">Estrutura</a></li><li><a href="../matriculas/">Matrículas 2027</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li><li><a href="../area-dos-pais/">Área dos pais</a></li></ul>
+      <h2>A escola</h2>
+      <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Línguas e atividades</a></li><li><a href="../estrutura/">Estrutura</a></li><li><a href="../matriculas/">Matrículas 2027</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li></ul>
+    </div>
+    <div>
+      <h2>Portal (demonstração)</h2>
+      <ul>
+        <li><a href="../area-dos-pais/">Área dos pais</a></li>
+        <li><a href="../portal/comunicacao/">Central de Comunicação</a></li>
+        <li><a href="../portal/modelos/">Modelos da Escola</a></li>
+        <li><a href="../portal/painel/">Painel da equipe</a></li>
+      </ul>
     </div>
     <div>
       <h2>Contato</h2>
       <address>
         R. Dep. Fernando Ferrari, 506<br>Bancários, Londrina – PR<br>CEP 86062-030<br>
         <a href="tel:+554333575915">(43) 3357-5915</a><br>
-        <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a>
+        <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a><br>
+        Seg. a sex., 7h às 18h30
       </address>
-      <h2 class="h2-gap">Horário de atendimento</h2>
-      <p>Segunda a sexta: 7h às 18h30<br>Sábado: Fechado<br>Domingo: Fechado<br></p>
     </div>
   </div>
   <div class="wrap foot-end">
-    <p><strong>Protótipo de demonstração – proposta de modernização digital.</strong> Textos e imagens da escola foram usados apenas para esta apresentação; trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
+    <p><strong>Protótipo de demonstração – proposta de modernização digital.</strong> Textos e imagens vieram do site público da escola e foram usados apenas nesta apresentação. Trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
     <p>Desenvolvido por Daniel Matias · <a href="https://www.escolaitalo.com.br/" rel="noopener noreferrer" target="_blank">Site atual da escola<span class="sr"> (abre em nova aba)</span></a></p>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" aria-label="Falar com a escola pelo WhatsApp (abre em nova aba)"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+<a class="wa-float" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" aria-label="Falar com a escola pelo WhatsApp (abre em nova aba)"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 <svg xmlns="http://www.w3.org/2000/svg" class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
 <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M12 7v4M10 9h4"/></symbol>
@@ -259,8 +280,35 @@
 <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.3 8.3-8 9-4.7-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8 13h8M8 17h6"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M21.5 12h-3M5.5 12h-3M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1M18.7 18.7l-2.1-2.1M7.4 7.4L5.3 5.3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-6.5 10-8.5"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5 4.8 4.8 0 0 1 17.5 18z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+<symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.6-1-2.6 0-.9.7-1.7 1.7-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+<symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24"><path d="M12 3v18M7 8h10"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol>
 </svg>
 
-<script src="../assets/js/app.js?v=028b2301" defer></script>
+<script src="../assets/js/app.js?v=fc6dc1f9" defer></script>
 </body>
 </html>

@@ -41,13 +41,24 @@
   <small id="{{ id }}-err" class="err" role="alert"></small>
 </div>
 {%- endmacro -%}
-{%- macro page_head(kicker, title, lead, crumb) -%}
-<section class="page-head">
-  <div class="wrap">
-    <nav class="crumb" aria-label="Você está em"><a href="{{ ROOT or './' }}">Início</a> <span aria-hidden="true">/</span> <span>{{ crumb }}</span></nav>
-    <p class="kicker">{{ kicker }}</p>
-    <h1>{{ title }}</h1>
-    <p class="lead">{{ lead }}</p>
+{%- macro page_head(kicker, title, lead, crumb, photo='', hello='') -%}
+<section class="page-head{% if photo %} has-photo{% endif %}">
+  <div class="wrap ph-in">
+    <div class="ph-copy">
+      <nav class="crumb" aria-label="Você está em"><a href="{{ ROOT or './' }}">Início</a> <span aria-hidden="true">/</span> <span>{{ crumb }}</span></nav>
+      <p class="kicker">{% if hello %}<span class="hello" lang="it">{{ hello }}</span> {% endif %}{{ kicker }}</p>
+      <h1>{{ title }}</h1>
+      <p class="lead">{{ lead }}</p>
+    </div>
+    {%- if photo %}
+    <div class="ph-photo">{{ pic(photo, sizes='(min-width: 980px) 36vw, 92vw', lazy=false) }}</div>
+    {%- endif %}
   </div>
 </section>
 {%- endmacro -%}
+{%- macro flag(kind) -%}
+{%- if kind == 'it' -%}<svg class="flag" viewBox="0 0 3 2" aria-hidden="true" focusable="false"><rect width="1" height="2" fill="#0c9e5d"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#da353b"/></svg>
+{%- else -%}<svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#fff"/><g fill="#c8102e">{% for k in range(0,7) %}<rect y="{{ k*20/6.5 }}" width="30" height="1.54"/>{% endfor %}</g><rect width="13" height="10.8" fill="#0a3161"/></svg>
+{%- endif -%}
+{%- endmacro -%}
+{%- macro demo_tag(text='Exemplo') -%}<span class="demo-tag">{{ text }}</span>{%- endmacro -%}

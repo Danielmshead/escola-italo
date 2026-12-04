@@ -107,4 +107,95 @@
       ok.hidden = false; ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   });
+
+  // ---- revelar seções ao rolar (só se a pessoa não pediu menos movimento)
+  var rv = document.querySelectorAll('[data-reveal]');
+  if (rv.length) {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) { rv.forEach(function (el) { el.classList.add('in'); }); }
+    else {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      rv.forEach(function (el, i) { el.style.transitionDelay = ((i % 4) * 70) + 'ms'; io.observe(el); });
+    }
+  }
+
+  // ================= PORTAL (demonstração: nada sai do navegador) =================
+  var toast = document.getElementById('toast'), tt;
+  function say(msg) { if (!toast) return; toast.textContent = msg; toast.hidden = false; clearTimeout(tt); tt = setTimeout(function () { toast.hidden = true; }, 4200); }
+  document.querySelectorAll('[data-toast]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var need = b.dataset.need && document.getElementById(b.dataset.need);
+      if (need && !need.checked) { say('Antes, confirme a autorização de uso de imagem.'); need.focus(); return; }
+      say(b.dataset.toast);
+    });
+  });
+  function pressGroup(btns, on) { btns.forEach(function (x) { x.setAttribute('aria-pressed', x === on ? 'true' : 'false'); }); }
+
+  // Central de Comunicação: modelo, upload, formato, legenda e data → pré-visualização
+  var igMedia = document.getElementById('ig-media'), ig = document.getElementById('ig');
+  if (igMedia && ig) {
+    var opts = document.querySelectorAll('.tpl-opt');
+    opts.forEach(function (o) {
+      o.addEventListener('click', function () { pressGroup(opts, o); igMedia.innerHTML = o.querySelector('.tpl').outerHTML; });
+    });
+    var up = document.getElementById('up-file'), lastUrl;
+    if (up) up.addEventListener('change', function () {
+      var f = up.files && up.files[0]; if (!f) return;
+      if (lastUrl) URL.revokeObjectURL(lastUrl);
+      lastUrl = URL.createObjectURL(f);
+      var el = document.createElement(f.type.indexOf('video') === 0 ? 'video' : 'img');
+      el.src = lastUrl; if (el.tagName === 'VIDEO') { el.muted = true; el.loop = true; el.autoplay = true; el.playsInline = true; } else { el.alt = 'Pré-visualização do arquivo enviado'; }
+      igMedia.innerHTML = ''; igMedia.appendChild(el); pressGroup(opts, null);
+      say('Arquivo carregado só no seu navegador (demonstração). Nada foi enviado.');
+    });
+    var fm = document.querySelectorAll('[data-format]');
+    fm.forEach(function (b) { if (b.tagName !== 'BUTTON') return; b.addEventListener('click', function () { pressGroup(document.querySelectorAll('button[data-format]'), b); ig.dataset.format = b.dataset.format; }); });
+    var cap = document.getElementById('cap'), capOut = document.getElementById('ig-cap'), capN = document.getElementById('cap-n');
+    function syncCap() { capOut.textContent = cap.value; capN.textContent = cap.value.length.toLocaleString('pt-BR'); }
+    if (cap) { cap.addEventListener('input', syncCap); syncCap(); }
+    document.querySelectorAll('[data-tag]').forEach(function (t) { t.addEventListener('click', function () { if (cap.value.indexOf(t.dataset.tag) < 0) { cap.value = cap.value.replace(/\s*$/, '') + ' ' + t.dataset.tag; syncCap(); } }); });
+    var dt = document.getElementById('dt'), hr = document.getElementById('hr'), when = document.getElementById('ig-when');
+    function syncWhen() { var d = (dt.value || '').split('-'); when.textContent = (d.length === 3 ? d[2] + '/' + d[1] + '/' + d[0] : '—') + ' às ' + (hr.value || '—'); }
+    if (dt && hr) { dt.addEventListener('input', syncWhen); hr.addEventListener('input', syncWhen); }
+  }
+
+  // Acervo seguro: pesquisa e filtro por tipo
+  var acGrid = document.getElementById('ac-grid');
+  if (acGrid) {
+    var acQ = document.getElementById('ac-q'), acBtns = document.querySelectorAll('[data-ac]'), acType = 'todos';
+    var items = acGrid.querySelectorAll('.ac-item'), acCount = document.getElementById('ac-count'), acNone = document.getElementById('ac-none');
+    function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    function runAc() {
+      var q = norm(acQ.value.trim()), n = 0;
+      items.forEach(function (it) { var ok = (acType === 'todos' || it.dataset.type === acType) && (!q || norm(it.dataset.text).indexOf(q) >= 0); it.hidden = !ok; if (ok) n++; });
+      acCount.textContent = n + (n === 1 ? ' item encontrado' : ' itens encontrados') + ' (amostra de exemplo)';
+      acNone.hidden = n > 0;
+    }
+    acQ.addEventListener('input', runAc);
+    acBtns.forEach(function (b) { b.addEventListener('click', function () { pressGroup(acBtns, b); acType = b.dataset.ac; runAc(); }); });
+    runAc();
+  }
+
+  // Modelos: filtro por categoria
+  var mdBtns = document.querySelectorAll('[data-md]');
+  if (mdBtns.length) {
+    var docs = document.querySelectorAll('.md-card');
+    mdBtns.forEach(function (b) { b.addEventListener('click', function () { pressGroup(mdBtns, b); docs.forEach(function (d) { d.hidden = !(b.dataset.md === 'todos' || d.dataset.cat === b.dataset.md); }); }); });
+  }
+
+  // Painel: edição ao vivo da pré-visualização
+  document.querySelectorAll('[data-bind]').forEach(function (inp) {
+    var outs = document.querySelectorAll('[data-out="' + inp.dataset.bind + '"]');
+    function sync() { outs.forEach(function (o) { o.textContent = inp.value; }); }
+    inp.addEventListener('input', sync);
+  });
+  var notice = document.getElementById('pv-notice-on');
+  if (notice) { var nb = document.getElementById('pv-notice'); notice.addEventListener('change', function () { nb.hidden = !notice.checked; }); }
+  document.querySelectorAll('[data-photo]').forEach(function (r) {
+    r.addEventListener('change', function () { var img = document.getElementById('pv-img'); if (img && r.checked) { img.src = r.dataset.photo; } });
+  });
+  var secs = document.querySelectorAll('.ed-sec');
+  secs.forEach(function (b) { b.addEventListener('click', function () { secs.forEach(function (x) { x.removeAttribute('aria-current'); }); b.setAttribute('aria-current', 'true'); if (!b.dataset.main) say('Nesta demonstração, só o “Destaque da página inicial” pode ser editado.'); }); });
 })();

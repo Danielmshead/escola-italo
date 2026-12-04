@@ -1,15 +1,46 @@
 {% extends 'base.html' %}
-{% from 'macros.html' import ic, ph, pic, page_head with context %}
+{% from 'macros.html' import ic, ph, pic, page_head, flag with context %}
 {% block main %}
-{{ page_head('Atividades extras', 'Muito além da sala de aula', A.intro, 'Atividades extras') }}
-<section class="sec">
+{{ page_head('Línguas e atividades', 'Muito além da sala de aula', 'Inglês e italiano desde cedo, arte e esporte. ' ~ A.intro, 'Línguas e atividades', photo='projecao', hello='Ciao!') }}
+<section class="sec langs" id="linguas">
   <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker">Línguas</p>
+      <h2>Um mundo bilíngue e multicultural, a partir de casa</h2>
+      <p class="sub">“{{ S.italian_quote }}”</p>
+    </div>
+    <div class="lang-grid">
+      {%- for l in S.languages %}
+      <article class="lang-card lang-{{ l.id }}" id="{{ l.id }}" data-reveal>
+        <div class="lang-top">{{ flag(l.flag) }}<p class="lang-hello" lang="{{ 'it' if l.flag == 'it' else 'en' }}">{{ l.hello }}</p></div>
+        <h3>Aulas de {{ l.name | lower }}</h3>
+        <p class="lang-meta">{{ l.teacher }} · parceria {{ l.partner }}</p>
+        <h4 class="mini">Metodologia</h4>
+        <p>{{ l.text }}</p>
+        <ul class="ticks">{% for b in l.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
+        <p class="note-ph">Idades, carga horária e se é curricular ou extra: {{ ph() }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- set it = S.languages[0] %}
+    <div class="it-strip" data-reveal>
+      <p class="it-words" lang="it" aria-label="Palavras em italiano"><span>Buongiorno</span><span>Grazie</span><span>Per favore</span><span>Amici</span><span>Famiglia</span><span>Ciao!</span></p>
+      <p class="small">Cultura, músicas, gastronomia e história italiana fazem parte das aulas. Projetos e festas com tema italiano: {{ ph() }}</p>
+    </div>
+  </div>
+</section>
+<section class="sec sec-sand">
+  <div class="wrap">
+    <div class="sec-head center" data-reveal>
+      <p class="kicker">Arte e esporte</p>
+      <h2>Desenvolvimento completo</h2>
+    </div>
     <ul class="act-nav" aria-label="Ir para a atividade">
-      {%- for a in A['items'] %}<li><a href="#{{ a.id }}">{{ ic(a.icon) }}{{ a.name }}</a></li>{%- endfor %}
+      {%- for a in A['items'] if a.id not in ['ingles','italiano'] %}<li><a href="#{{ a.id }}">{{ ic(a.icon) }}{{ a.name }}</a></li>{%- endfor %}
     </ul>
     <div class="act-list">
-      {%- for a in A['items'] %}
-      <article class="act card" id="{{ a.id }}">
+      {%- for a in A['items'] if a.id not in ['ingles','italiano'] %}
+      <article class="act card" id="{{ a.id }}" data-reveal>
         <img class="act-thumb" src="{{ ROOT }}assets/img/act-{{ a.id }}.webp" width="{{ SZ['act-' ~ a.id].w }}" height="{{ SZ['act-' ~ a.id].h }}" alt="{{ ACT_ALT[a.id] }}" loading="lazy" decoding="async">
         <div class="act-body">
           <h2>{{ ic(a.icon) }} {{ a.name }}</h2>
@@ -19,17 +50,10 @@
           <p>{{ a.method }}</p>
           <ul class="ticks">{% for b in a.benefits %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
           <p class="note-ph">Dias, horários e valores: {{ ph() }}</p>
-          <a class="link-arrow" href="{{ ROOT }}contato/#visita">Agendar uma visita {{ ic('arrow') }}</a>
         </div>
       </article>
       {%- endfor %}
     </div>
-  </div>
-</section>
-<section class="cta-band">
-  <div class="wrap cta-in">
-    <div><h2>Quer saber mais sobre as atividades?</h2><p>A equipe explica horários, turmas e como cada atividade combina com a rotina do seu filho.</p></div>
-    <div class="cta-row"><a class="btn btn-white" href="{{ ROOT }}contato/#visita">Agendar visita</a></div>
   </div>
 </section>
 {% endblock %}
