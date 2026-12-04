@@ -1,0 +1,240 @@
+{
+  "_comment": "Facts marked source=escolaitalo.com.br were copied from the school's public site. Anything else is example text and must be shown with the 'ph' placeholder style.",
+  "name": "Escola Ítalo",
+  "tagline": "Educação para a vida",
+  "base_url": "https://danielmshead.github.io/escola-italo/",
+  "real_site": "https://www.escolaitalo.com.br/",
+  "instagram": "https://www.instagram.com/italolondrina/",
+  "phone_display": "(43) 3357-5915",
+  "phone_tel": "+554333575915",
+  "whatsapp_number": "554333575915",
+  "email": "contato@escolaitalo.com.br",
+  "address_lines": [
+    "R. Dep. Fernando Ferrari, 506",
+    "Bancários, Londrina – PR",
+    "CEP 86062-030"
+  ],
+  "address_one_line": "R. Dep. Fernando Ferrari, 506 – Bancários, Londrina – PR, 86062-030",
+  "geo": {
+    "lat": -23.3032322,
+    "lon": -51.1867041
+  },
+  "maps_link": "https://www.google.com/maps?q=R.+Dep.+Fernando+Ferrari,+506,+Londrina,+PR,+86062-030",
+  "hours": [
+    [
+      "Segunda a sexta",
+      "7h às 18h30"
+    ],
+    [
+      "Sábado",
+      "Fechado"
+    ],
+    [
+      "Domingo",
+      "Fechado"
+    ]
+  ],
+  "placeholder": "[a confirmar com a escola]",
+  "demo_banner": "Protótipo de demonstração – proposta de modernização digital",
+  "credit": "Desenvolvido por Daniel Matias",
+  "nav": [
+    {
+      "label": "Início",
+      "href": "",
+      "key": "home"
+    },
+    {
+      "label": "Ensino",
+      "href": "ensino/",
+      "key": "ensino"
+    },
+    {
+      "label": "Atividades",
+      "href": "atividades/",
+      "key": "atividades"
+    },
+    {
+      "label": "Estrutura",
+      "href": "estrutura/",
+      "key": "estrutura"
+    },
+    {
+      "label": "Matrículas 2027",
+      "href": "matriculas/",
+      "key": "matriculas"
+    },
+    {
+      "label": "Dúvidas",
+      "href": "ajuda/",
+      "key": "ajuda"
+    },
+    {
+      "label": "Contato",
+      "href": "contato/",
+      "key": "contato"
+    }
+  ],
+  "differentials": [
+    {
+      "icon": "globe",
+      "title": "Ensino de línguas",
+      "text": "Aulas de inglês e italiano desde cedo, preparando os alunos para um mundo bilíngue e multicultural."
+    },
+    {
+      "icon": "book",
+      "title": "Valores cristãos",
+      "text": "Formamos crianças com ética, fé e consciência moral, guiadas por ensinamentos católicos no dia a dia."
+    },
+    {
+      "icon": "home",
+      "title": "Ambiente familiar",
+      "text": "Um espaço acolhedor, com escuta ativa, presença próxima das famílias e atenção individualizada."
+    },
+    {
+      "icon": "spark",
+      "title": "Metodologia ativa e humanizada",
+      "text": "Abordagens ativas e participativas que despertam o interesse e incentivam o protagonismo do aluno."
+    }
+  ],
+  "values": [
+    "Respeito e empatia",
+    "Amor pelo aprendizado",
+    "Ética e responsabilidade",
+    "Fé e solidariedade"
+  ],
+  "segments": [
+    {
+      "id": "infantil",
+      "name": "Educação Infantil",
+      "ages": "1 a 6 anos",
+      "text": "Ambiente acolhedor e estimulante onde as crianças desenvolvem habilidades sociais, cognitivas e motoras através de brincadeiras e atividades lúdicas.",
+      "method": "A criança é protagonista da própria descoberta. Utilizamos práticas pedagógicas ativas e lúdicas, respeitando o ritmo de cada aluno e estimulando o desenvolvimento motor, cognitivo, emocional e social em um ambiente seguro, afetivo e enriquecedor.",
+      "bullets": [
+        "Desenvolvimento integral",
+        "Iniciação à alfabetização",
+        "Atividades lúdicas e sensoriais",
+        "Valores cristãos"
+      ],
+      "materials": [
+        {
+          "name": "Girolhar (Salesianos)",
+          "text": "Metodologia lúdica que estimula a curiosidade, a imaginação e o desenvolvimento integral das crianças."
+        },
+        {
+          "name": "Alfabetização Diária",
+          "text": "Proposta prática e estruturada que favorece a aquisição da leitura e escrita de forma natural e contínua."
+        }
+      ],
+      "photo": "sensorial"
+    },
+    {
+      "id": "fundamental",
+      "name": "Ensino Fundamental",
+      "ages": "6 a 11 anos · anos iniciais",
+      "text": "Ambiente acolhedor e estimulante onde as crianças desenvolvem habilidades sociais, cognitivas e motoras através de brincadeiras e atividades lúdicas.",
+      "method": "A criança é protagonista da própria descoberta. Utilizamos práticas pedagógicas ativas e lúdicas, respeitando o ritmo de cada aluno e estimulando o desenvolvimento motor, cognitivo, emocional e social em um ambiente seguro, afetivo e enriquecedor.",
+      "bullets": [
+        "Desenvolvimento integral",
+        "Iniciação à alfabetização",
+        "Atividades lúdicas e sensoriais",
+        "Valores cristãos"
+      ],
+      "materials": [
+        {
+          "name": "Sistema COC de Ensino",
+          "text": "Material didático completo, com tecnologia integrada, que potencializa o aprendizado, promove autonomia e prepara o aluno para os desafios acadêmicos."
+        }
+      ],
+      "photo": "mesa"
+    }
+  ],
+  "modalities": [
+    {
+      "name": "Meio período",
+      "text": "Turno da manhã ou da tarde."
+    },
+    {
+      "name": "Estendido",
+      "text": "Turno principal acrescido de parte do contraturno."
+    },
+    {
+      "name": "Integral",
+      "text": "Permanência durante todo o dia, incluindo refeições e atividades extras."
+    }
+  ],
+  "news": [
+    "Crescer com os pés na terra: por que a natureza é essencial na formação das crianças",
+    "Quando a Escola se Abre para o Mundo: Experiências que Formam para a Vida",
+    "Antes de escrever, essas mãos precisam…"
+  ],
+  "stats": [
+    {
+      "n": "+300",
+      "t": "famílias confiam na Ítalo"
+    },
+    {
+      "n": "1 a 11",
+      "t": "anos: Infantil e Fundamental"
+    },
+    {
+      "n": "6",
+      "t": "atividades extras"
+    },
+    {
+      "n": "3",
+      "t": "modalidades de atendimento"
+    }
+  ],
+  "audiences": [
+    {
+      "icon": "heart",
+      "title": "Novas famílias",
+      "text": "Conheça a escola, as etapas e a pré-matrícula 2027.",
+      "href": "matriculas/",
+      "cta": "Matrículas 2027"
+    },
+    {
+      "icon": "home",
+      "title": "Famílias da escola",
+      "text": "Comunicados, agenda e boletos em um só lugar.",
+      "href": "area-dos-pais/",
+      "cta": "Área dos pais"
+    },
+    {
+      "icon": "book",
+      "title": "Professores e colaboradores",
+      "text": "Um acesso próprio, separado das famílias.",
+      "href": "area-dos-pais/#acessos",
+      "cta": "Ver acessos"
+    },
+    {
+      "icon": "chat",
+      "title": "Tenho uma dúvida",
+      "text": "Pesquise por assunto ou por etapa de ensino.",
+      "href": "ajuda/",
+      "cta": "Central de dúvidas"
+    }
+  ],
+  "departments": [
+    {
+      "icon": "pin",
+      "name": "Atendimento e visitas",
+      "text": "Agendamento de visitas e primeiras informações."
+    },
+    {
+      "icon": "sign",
+      "name": "Secretaria",
+      "text": "Matrícula, documentos e declarações."
+    },
+    {
+      "icon": "book",
+      "name": "Coordenação pedagógica",
+      "text": "Proposta pedagógica, rotina e acompanhamento."
+    },
+    {
+      "icon": "card",
+      "name": "Financeiro",
+      "text": "Mensalidades, boletos e condições."
+    }
+  ]
+}

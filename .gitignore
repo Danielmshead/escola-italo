@@ -1,0 +1,9 @@
+_src/.cache/
+_src/__pycache__/
+_raw/
+# material de negociação (proposta em PDF etc.) nunca vai para o repositório público
+Proposta_Escola_Italo.pdf
+proposta.html
+qr.png
+qr.svg
+previews/

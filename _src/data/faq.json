@@ -1,0 +1,134 @@
+{
+ "_comment": "src=real: copiado do FAQ de escolaitalo.com.br (ou resumo de fatos do site). src=example: texto de exemplo, exibido com marcação de pendência.",
+ "categories": [
+  "Matrícula e ingresso",
+  "Rotina e horários",
+  "Alimentação",
+  "Proposta pedagógica e materiais",
+  "Valores e fé",
+  "Atividades extras",
+  "Secretaria e financeiro"
+ ],
+ "items": [
+  {
+   "cat": "Proposta pedagógica e materiais",
+   "stage": "todas",
+   "q": "Qual é a proposta pedagógica da escola?",
+   "a": "Nossa escola adota uma proposta que combina diferentes abordagens pedagógicas, centradas no desenvolvimento integral da criança. Valorizamos a curiosidade, a criatividade e o aprendizado significativo, utilizando metodologias ativas, projetos interdisciplinares e experiências que estimulam a autonomia, a responsabilidade e o protagonismo dos alunos.",
+   "src": "real",
+   "home": true
+  },
+  {
+   "cat": "Matrícula e ingresso",
+   "stage": "todas",
+   "q": "A partir de que idade a criança pode ingressar na escola?",
+   "a": "Atendemos crianças a partir de 1 ano de idade na Educação Infantil, estendendo-se até o Ensino Fundamental. A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente.",
+   "src": "real",
+   "home": true
+  },
+  {
+   "cat": "Rotina e horários",
+   "stage": "todas",
+   "q": "Quais são as modalidades e horários disponíveis?",
+   "a": "Oferecemos três modalidades de atendimento: Meio Período (turno da manhã ou da tarde), Estendido (turno principal acrescido de parte do contraturno) e Integral (permanência durante todo o dia, incluindo refeições e atividades extras). Os horários são organizados para atender às necessidades das famílias e ao bem-estar das crianças.",
+   "src": "real",
+   "home": true
+  },
+  {
+   "cat": "Rotina e horários",
+   "stage": "infantil",
+   "q": "Como funciona o período de adaptação?",
+   "a": "O período de adaptação é planejado de acordo com as particularidades de cada criança, respeitando seu tempo e seu modo de se ajustar à nova rotina. Em muitos casos, essa adaptação ocorre de forma gradativa, garantindo segurança emocional e bem-estar.",
+   "src": "real",
+   "home": true
+  },
+  {
+   "cat": "Alimentação",
+   "stage": "todas",
+   "q": "A escola oferece alimentação?",
+   "a": "Sim. As famílias podem optar por contratar as refeições oferecidas pela escola, elaboradas por nutricionista e preparadas em nossa própria cozinha, ou enviar a alimentação de casa. Em ambos os casos, levamos em consideração restrições alimentares, alergias e necessidades específicas mediante comunicação prévia.",
+   "src": "real",
+   "home": false
+  },
+  {
+   "cat": "Valores e fé",
+   "stage": "todas",
+   "q": "A escola segue valores confessionais católicos?",
+   "a": "Sim. Nossa proposta pedagógica é permeada por valores confessionais católicos, cultivando princípios como respeito, solidariedade, compaixão e justiça. As práticas de fé e espiritualidade são vividas de forma integrada ao cotidiano escolar, favorecendo a formação humana e ética dos alunos.",
+   "src": "real",
+   "home": false
+  },
+  {
+   "cat": "Proposta pedagógica e materiais",
+   "stage": "infantil",
+   "q": "Quais materiais e metodologias a Educação Infantil utiliza?",
+   "a": "A Educação Infantil conta com o Girolhar (Salesianos), uma metodologia lúdica que estimula a curiosidade, a imaginação e o desenvolvimento integral, e com a Alfabetização Diária, proposta prática e estruturada que favorece a aquisição da leitura e da escrita de forma natural e contínua.",
+   "src": "real",
+   "home": false
+  },
+  {
+   "cat": "Proposta pedagógica e materiais",
+   "stage": "fundamental",
+   "q": "Qual material didático o Ensino Fundamental utiliza?",
+   "a": "O Ensino Fundamental utiliza o Sistema COC de Ensino: material didático completo, com tecnologia integrada, que potencializa o aprendizado, promove autonomia e prepara o aluno para os desafios acadêmicos.",
+   "src": "real",
+   "home": false
+  },
+  {
+   "cat": "Atividades extras",
+   "stage": "todas",
+   "q": "Quais atividades extras a escola oferece?",
+   "a": "Música, balé, judô, futebol, inglês e italiano, em parceria com profissionais especializados e espaços preparados. Dias, horários e valores de cada atividade: [a confirmar com a escola]",
+   "src": "real",
+   "home": false
+  },
+  {
+   "cat": "Matrícula e ingresso",
+   "stage": "todas",
+   "q": "Quais documentos preciso para a matrícula?",
+   "a": "[a confirmar com a escola] Aqui entraria a lista de documentos do aluno e do responsável financeiro.",
+   "src": "example",
+   "home": false
+  },
+  {
+   "cat": "Matrícula e ingresso",
+   "stage": "todas",
+   "q": "Quando começam as matrículas e rematrículas para 2027?",
+   "a": "[a confirmar com a escola] Aqui entrariam as datas, o prazo da rematrícula para famílias atuais e a abertura para novas famílias.",
+   "src": "example",
+   "home": false
+  },
+  {
+   "cat": "Matrícula e ingresso",
+   "stage": "todas",
+   "q": "Posso visitar a escola antes de decidir?",
+   "a": "Sim. Você pode agendar uma visita pelo telefone, pelo WhatsApp ou pelo formulário de agendamento da página Fale conosco. O atendimento é de segunda a sexta, das 7h às 18h30.",
+   "src": "example",
+   "home": false
+  },
+  {
+   "cat": "Secretaria e financeiro",
+   "stage": "todas",
+   "q": "Quanto custa a mensalidade e quais taxas existem?",
+   "a": "[a confirmar com a escola] Os valores por etapa e modalidade são informados pela secretaria.",
+   "src": "example",
+   "home": false
+  },
+  {
+   "cat": "Secretaria e financeiro",
+   "stage": "todas",
+   "q": "Como peço uma declaração escolar ou outro documento?",
+   "a": "[a confirmar com a escola] Na versão final, o pedido poderia ser feito online, com número de protocolo e acompanhamento do andamento.",
+   "src": "example",
+   "home": false
+  },
+  {
+   "cat": "Rotina e horários",
+   "stage": "todas",
+   "q": "Onde encontro o calendário escolar?",
+   "a": "[a confirmar com a escola] Na versão final, o calendário (reuniões, eventos e feriados) ficaria publicado no site e na área dos pais.",
+   "src": "example",
+   "home": false
+  }
+ ]
+}

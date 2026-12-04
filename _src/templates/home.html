@@ -1,0 +1,175 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, faq with context %}
+{% block main %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ ic('heart') }} +300 famílias confiam na Ítalo</p>
+      <h1>Educação <span class="hl">para a vida</span></h1>
+      <p class="lead">Metodologia que desenvolve valores, conhecimentos e virtudes em cada criança.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="{{ ROOT }}matriculas/">Matrículas 2027 {{ ic('arrow') }}</a>
+        <a class="btn btn-ghost" href="{{ ROOT }}contato/#visita">Agendar visita</a>
+      </div>
+      <ul class="hero-facts">
+        <li>{{ ic('check') }} Educação Infantil e Ensino Fundamental</li>
+        <li>{{ ic('check') }} Inglês e italiano desde cedo</li>
+        <li>{{ ic('check') }} Meio período, estendido ou integral</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="false">
+      <div class="blob b1"><img src="{{ ROOT }}assets/img/mesao.webp" srcset="{{ ROOT }}assets/img/mesao-sm.webp {{ SZ.mesao.wsm }}w, {{ ROOT }}assets/img/mesao.webp {{ SZ.mesao.w }}w" sizes="(min-width: 900px) 40vw, 90vw" width="{{ SZ.mesao.w }}" height="{{ SZ.mesao.h }}" alt="{{ PH.mesao }}" fetchpriority="high"></div>
+      <div class="blob b2">{{ pic('feira', sizes='(min-width: 900px) 18vw, 40vw') }}</div>
+      <div class="blob b3">{{ pic('sombras', sizes='(min-width: 900px) 16vw, 36vw') }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="A escola em números">
+  <ul class="wrap stats-in">
+    {%- for st in S.stats %}<li><strong>{{ st.n }}</strong><span>{{ st.t }}</span></li>{%- endfor %}
+  </ul>
+</section>
+
+<section class="sec" id="caminhos">
+  <div class="wrap">
+    <p class="kicker center">Por onde começar?</p>
+    <h2 class="center">Escolha o seu caminho</h2>
+    <div class="grid4 paths">
+      {%- for a in S.audiences %}
+      <a class="card path" href="{{ ROOT }}{{ a.href }}">
+        <span class="ico">{{ ic(a.icon) }}</span>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.text }}</p>
+        <span class="link-arrow">{{ a.cta }} {{ ic('arrow') }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="proposta">
+  <div class="wrap two">
+    <div>
+      <p class="kicker">Nossa proposta</p>
+      <h2>Onde o conhecimento caminha lado a lado com os valores</h2>
+      <p>A Escola Ítalo nasceu de uma paixão genuína pela educação e pela formação de cidadãos íntegros. Nossos fundadores, inspirados pelos princípios cristãos e pela expertise pedagógica, sonhavam com uma escola diferente: onde cada criança é vista como única e especial, e onde as famílias encontram não apenas uma instituição de ensino, mas uma verdadeira parceira na formação de seus filhos.</p>
+      <blockquote class="quote"><p>“A educação é fruto do coração.”</p><footer>Dom Bosco</footer></blockquote>
+    </div>
+    <div class="mvv">
+      <div class="card"><h3>Missão</h3><p>Educar com amor, excelência e princípios cristãos, preparando nossos alunos para um futuro de aprendizado contínuo e responsabilidade social.</p></div>
+      <div class="card"><h3>Visão</h3><p>Ser referência em educação, promovendo um ensino de qualidade que une conhecimento, valores e fé, formando indivíduos íntegros.</p></div>
+      <div class="card"><h3>Valores</h3><ul class="chips">{% for v in S['values'] %}<li>{{ v }}</li>{% endfor %}</ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="diferenciais">
+  <div class="wrap">
+    <p class="kicker center">Diferenciais</p>
+    <h2 class="center">Por que somos únicos?</h2>
+    <div class="grid4">
+      {%- for d in S.differentials %}
+      <article class="card feat">
+        <span class="ico">{{ ic(d.icon) }}</span>
+        <h3>{{ d.title }}</h3>
+        <p>{{ d.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="niveis">
+  <div class="wrap">
+    <p class="kicker center">Níveis de ensino</p>
+    <h2 class="center">Educando com amor e valores</h2>
+    <div class="grid2">
+      {%- for s in S.segments %}
+      <article class="seg card" id="{{ s.id }}">
+        {{ pic(s.photo, cls='seg-img', sizes='(min-width: 900px) 40vw, 90vw') }}
+        <div class="seg-body">
+          <p class="tag">{{ s.ages }}</p>
+          <h3>{{ s.name }}</h3>
+          <p>{{ s.text }}</p>
+          <ul class="ticks">{% for b in s.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
+          {%- for m in s.materials %}
+          <p class="mat"><strong>{{ m.name }}:</strong> {{ m.text }}</p>
+          {%- endfor %}
+          <p class="note-ph">Séries e turmas abertas para 2027: {{ ph() }}</p>
+          <a class="link-arrow" href="{{ ROOT }}ensino/#{{ s.id }}">Saiba mais {{ ic('arrow') }}</a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="modal card">
+      <h3>Modalidades de atendimento</h3>
+      <div class="grid3">
+        {%- for m in S.modalities %}
+        <div><strong>{{ m.name }}</strong><p>{{ m.text }}</p></div>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="atividades">
+  <div class="wrap">
+    <p class="kicker center">Atividades extras</p>
+    <h2 class="center">Desenvolvimento completo</h2>
+    <p class="center sub">Muito além da sala de aula, em parceria com profissionais especializados.</p>
+    <ul class="act-chips">
+      {%- for a in A['items'] %}
+      <li><a href="{{ ROOT }}atividades/#{{ a.id }}">{{ ic(a.icon) }}<strong>{{ a.name }}</strong><span>{{ a.short }}</span></a></li>
+      {%- endfor %}
+    </ul>
+    <p class="center"><a class="btn btn-green" href="{{ ROOT }}atividades/">Ver todas as atividades</a></p>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="momentos">
+  <div class="wrap">
+    <p class="kicker center">Momentos especiais</p>
+    <h2 class="center">A rotina da escola em imagens</h2>
+    <div class="strip">
+      {%- for id in ['arte','passeio','projecao','roda'] %}
+      <figure>{{ pic(id, sizes='(min-width: 900px) 24vw, 70vw') }}</figure>
+      {%- endfor %}
+    </div>
+    <p class="center"><a class="link-arrow" href="{{ ROOT }}estrutura/">Estrutura e fotos {{ ic('arrow') }}</a></p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <div><h2>Prefere ver de perto?</h2><p>Agende uma visita e conheça a escola com a nossa equipe.</p></div>
+    <div class="cta-row">
+      <a class="btn btn-white" href="{{ ROOT }}contato/#visita">Agendar visita</a>
+      <a class="btn btn-ghost-w" href="{{ ROOT }}matriculas/">Matrículas 2027</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <p class="kicker center">Perguntas frequentes</p>
+    <h2 class="center">Tire suas dúvidas aqui mesmo</h2>
+    {{ faq(FAQ['items'] | selectattr('home') | list) }}
+    <p class="center"><a class="link-arrow" href="{{ ROOT }}ajuda/">Ver a central de dúvidas {{ ic('arrow') }}</a></p>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="conteudos">
+  <div class="wrap">
+    <p class="kicker center">Conteúdos</p>
+    <h2 class="center">Acompanhe nossas novidades</h2>
+    <div class="grid3">
+      {%- for n in S.news %}
+      <a class="card news" href="{{ S.real_site }}blog" target="_blank" rel="noopener noreferrer"><span class="tag">Blog da escola</span><h3>{{ n }}</h3><span class="link-arrow">Ler no site da escola {{ ic('arrow') }}<span class="sr"> (abre em nova aba)</span></span></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include 'location.html' %}
+{% endblock %}

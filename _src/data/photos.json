@@ -1,0 +1,23 @@
+{
+  "_comment": "Photos come from the school's own public gallery (escolaitalo.com.br). Chosen for activities and group scenes, avoiding close-up faces of children. build_images.py downloads and resizes them; the originals are not stored in this repo.",
+  "base": "https://www.escolaitalo.com.br/",
+  "photos": [
+    {"id": "roda",     "src": "plataforma//files/projetos/6/-404.jpg", "alt": "Roda de crianças uniformizadas sentadas no chão da sala, com uma educadora"},
+    {"id": "sensorial","src": "plataforma//files/projetos/6/-414.jpg", "alt": "Crianças, vistas de cima, explorando juntas uma atividade sensorial"},
+    {"id": "mesa",     "src": "plataforma//files/projetos/6/-415.jpg", "alt": "Mesa de experimentos com materiais transparentes e mãos de crianças"},
+    {"id": "arte",     "src": "plataforma//files/projetos/6/-417.jpg", "alt": "Criança observando obras de arte expostas na parede da escola"},
+    {"id": "passeio",  "src": "plataforma//files/projetos/6/-420.jpg", "alt": "Crianças e educadoras caminhando ao ar livre em um dia de sol"},
+    {"id": "feira",    "src": "plataforma//files/projetos/6/-424.jpg", "alt": "Criança de uniforme escolhendo tomates em uma banca de feira"},
+    {"id": "mesao",    "src": "plataforma//files/projetos/6/-435.jpg", "alt": "Crianças sentadas ao redor de uma grande mesa de atividades, vistas de cima"},
+    {"id": "sombras",  "src": "plataforma//files/projetos/6/-436.jpg", "alt": "Criança fazendo sombras com as mãos em uma parede iluminada"},
+    {"id": "projecao", "src": "plataforma//files/projetos/6/-438.jpg", "alt": "Crianças explorando uma projeção de paisagem na parede"}
+  ],
+  "activity_thumbs": [
+    {"id": "musica",   "src": "plataforma//uploads/servico/2025/7/24/extras1cover3342160b-924c-4250-9364-92c3438e829a.webp"},
+    {"id": "bale",     "src": "plataforma//uploads/servico/2025/7/24/extras2cover375ad8d8-1782-4cb2-9953-d65bbfe7b6b7.webp"},
+    {"id": "judo",     "src": "plataforma//uploads/servico/2025/7/24/extras3cover71025f94-0b83-4f6b-b624-4bc673d38421.webp"},
+    {"id": "futebol",  "src": "plataforma//uploads/servico/2025/7/24/extras4cover94bd0bfa-5b2f-409a-a62d-7940a9ce7585.webp"},
+    {"id": "ingles",   "src": "plataforma//uploads/servico/2025/7/24/extras5covercc8d4553-4a3b-4f88-b493-4e8c56869f5e.webp"},
+    {"id": "italiano", "src": "plataforma//uploads/servico/2025/7/24/extras6coverd1f7eb5a-0e2c-4dca-9901-9576ccdbf3cd.webp"}
+  ]
+}

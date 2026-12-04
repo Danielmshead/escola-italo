@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, page_head, field, select, consent with context %}
+{% block main %}
+{{ page_head('Fale conosco', 'Fale com a Escola Ítalo', 'Escolha o canal que for melhor para você. O WhatsApp é um dos caminhos, mas não o único.', 'Fale conosco') }}
+<section class="sec">
+  <div class="wrap two contact">
+    <div>
+      <div class="demo-note" role="note">{{ ic('lock') }}<p><strong>Formulário de demonstração.</strong> Nada é enviado nem armazenado.</p></div>
+      <form class="form card" id="form-contato" data-demo-form novalidate>
+        <h2 class="h3">Envie uma mensagem</h2>
+        {{ field('ct-nome', 'Nome', autocomplete='name') }}
+        {{ field('ct-email', 'E-mail', 'email', autocomplete='email') }}
+        {{ field('ct-fone', 'Telefone / WhatsApp', 'tel', required=false, autocomplete='tel') }}
+        {{ select('ct-assunto', 'Assunto', ['Informações gerais', 'Agendar visita', 'Matrículas 2027', 'Secretaria', 'Financeiro', 'Coordenação pedagógica']) }}
+        {{ field('ct-msg', 'Mensagem', 'textarea') }}
+        {{ consent('ct-ok') }}
+        <button class="btn btn-red" type="submit">Enviar mensagem</button>
+        <div class="success" role="status" aria-live="polite" hidden>
+          {{ ic('check') }}<div><strong>Mensagem recebida (simulação).</strong><p>Na versão real, a equipe responderia em até <mark class="ph">[prazo a confirmar]</mark>. Nenhum dado foi enviado.</p></div>
+        </div>
+      </form>
+      <form class="form card" id="visita" data-demo-form novalidate>
+        <h2 class="h3">Agende uma visita</h2>
+        <p class="small">Conheça a escola com a nossa equipe. Dias e horários de visita: {{ ph() }}</p>
+        <div class="cols">
+          {{ field('vs-nome', 'Seu nome', autocomplete='name') }}
+          {{ field('vs-fone', 'Telefone / WhatsApp', 'tel', autocomplete='tel') }}
+          {{ select('vs-etapa', 'Etapa de interesse', ['Educação Infantil (1 a 6 anos)', 'Ensino Fundamental – anos iniciais (6 a 11 anos)', 'Ainda não sei']) }}
+          {{ select('vs-periodo', 'Melhor período', ['Manhã', 'Tarde', 'Tanto faz']) }}
+          {{ field('vs-data', 'Data de preferência', 'date', required=False) }}
+        </div>
+        {{ consent('vs-ok') }}
+        <button class="btn btn-red" type="submit">Pedir visita</button>
+        <div class="success" role="status" aria-live="polite" hidden>
+          {{ ic('check') }}<div><strong>Pedido de visita recebido (simulação).</strong><p>Na versão real, a escola confirmaria o horário por telefone ou WhatsApp. Nenhum dado foi enviado.</p></div>
+        </div>
+      </form>
+    </div>
+    <aside class="channels">
+      <div class="card whats">
+        <h2 class="h3">Prefere o WhatsApp?</h2>
+        <p>Chame a escola direto. Ele é um dos canais, não o único.</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/{{ S.whatsapp_number }}?text={{ WA_VISIT }}" target="_blank" rel="noopener noreferrer">{{ ic('whatsapp') }} Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+      </div>
+      <ul class="card chan-list">
+        <li>{{ ic('phone') }}<div><strong>Telefone</strong><a href="tel:{{ S.phone_tel }}">{{ S.phone_display }}</a></div></li>
+        <li>{{ ic('whatsapp') }}<div><strong>WhatsApp</strong><a href="https://wa.me/{{ S.whatsapp_number }}?text={{ WA_TEXT }}" target="_blank" rel="noopener noreferrer">{{ S.phone_display }}</a></div></li>
+        <li>{{ ic('mail') }}<div><strong>E-mail</strong><a href="mailto:{{ S.email }}">{{ S.email }}</a></div></li>
+        <li>{{ ic('insta') }}<div><strong>Instagram</strong><a href="{{ S.instagram }}" target="_blank" rel="noopener noreferrer">Siga a escola</a></div></li>
+        <li>{{ ic('clock') }}<div><strong>Atendimento</strong>Segunda a sexta, 7h às 18h30</div></li>
+        <li>{{ ic('pin') }}<div><strong>Endereço</strong>{{ S.address_one_line }}</div></li>
+      </ul>
+      <div class="card">
+        <h2 class="h3">Departamentos</h2>
+        <p class="small">Na versão final, cada assunto seria encaminhado direto ao setor certo (secretaria, coordenação ou financeiro). {{ ph('[e-mails por setor a confirmar]') }}</p>
+      </div>
+    </aside>
+  </div>
+</section>
+{% include 'location.html' %}
+{% endblock %}

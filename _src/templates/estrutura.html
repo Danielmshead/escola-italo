@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, page_head with context %}
+{% block main %}
+{{ page_head('Estrutura e fotos', 'Um ambiente acolhedor para cada fase', 'Conheça a rotina, o cuidado com a alimentação e alguns momentos do dia a dia na Escola Ítalo.', 'Estrutura e fotos') }}
+<section class="sec">
+  <div class="wrap">
+    <div class="grid3 facts">
+      <article class="card feat"><span class="ico">{{ ic('home') }}</span><h2 class="h3">Alimentação</h2><p>As famílias podem contratar as refeições da escola, elaboradas por nutricionista e preparadas na própria cozinha, ou enviar a alimentação de casa. Restrições e alergias são consideradas mediante comunicação prévia.</p></article>
+      <article class="card feat"><span class="ico">{{ ic('clock') }}</span><h2 class="h3">Horários e modalidades</h2><p>Atendimento de segunda a sexta, das 7h às 18h30, nas modalidades meio período, estendido e integral.</p></article>
+      <article class="card feat"><span class="ico">{{ ic('heart') }}</span><h2 class="h3">Adaptação</h2><p>O período de adaptação é planejado conforme as particularidades de cada criança, de forma gradativa, com segurança emocional e bem-estar.</p></article>
+    </div>
+    <div class="card spaces">
+      <h2 class="h3">Espaços da escola</h2>
+      <p>Salas, pátio, áreas externas e demais ambientes: {{ ph('[descrição e fotos a confirmar com a escola]') }}</p>
+      <p class="small">Na versão final, esta seção traria a lista de ambientes e um tour fotográfico por espaço, escolhido pela escola.</p>
+    </div>
+  </div>
+</section>
+<section class="sec sec-alt">
+  <div class="wrap">
+    <p class="kicker center">Galeria</p>
+    <h2 class="center">Momentos que ficam para sempre</h2>
+    <p class="center sub">Toque em uma imagem para ampliar.</p>
+    <div class="gallery" id="gallery">
+      {%- for p in PHOTOS %}
+      <figure><button type="button" class="g-btn" data-full="{{ ROOT }}assets/img/{{ p.id }}.webp" data-alt="{{ p.alt }}" aria-label="Ampliar: {{ p.alt }}">{{ pic(p.id, sizes='(min-width: 900px) 24vw, 46vw') }}</button></figure>
+      {%- endfor %}
+    </div>
+    <p class="center small">Imagens da galeria pública da escola, usadas aqui só para demonstração. Na versão final, a escola escolhe e autoriza cada foto; fotos de alunos ficariam em área restrita às famílias.</p>
+  </div>
+</section>
+<dialog id="lightbox" class="lightbox" aria-label="Foto ampliada">
+  <form method="dialog"><button class="lb-close" aria-label="Fechar">{{ ic('close') }}</button></form>
+  <img id="lb-img" src="" alt="">
+</dialog>
+{% include 'location.html' %}
+{% endblock %}

@@ -1,0 +1,100 @@
+{% from 'macros.html' import ic, ph with context %}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>{{ title }} · {{ S.name }} (protótipo)</title>
+<meta name="description" content="{{ desc }}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ BASE }}{{ PATH }}">
+<meta name="theme-color" content="#0a7f4b">
+<link rel="icon" href="{{ ROOT }}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ ROOT }}assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ S.name }} · protótipo de demonstração">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{{ title }} · {{ S.name }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ BASE }}{{ PATH }}">
+<meta property="og:image" content="{{ BASE }}assets/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Escola Ítalo, Educação Infantil e Ensino Fundamental em Londrina – protótipo de site">
+<meta name="twitter:card" content="summary_large_image">
+{%- if HERO_PRELOAD %}
+<link rel="preload" as="image" href="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp" imagesrcset="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}-sm.webp {{ SZ[HERO_PRELOAD].wsm }}w, {{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp {{ SZ[HERO_PRELOAD].w }}w" imagesizes="(min-width: 900px) 40vw, 90vw">
+{%- endif %}
+<link rel="stylesheet" href="{{ ROOT }}assets/css/style.css?v={{ VER }}">
+<script src="{{ ROOT }}assets/js/init.js"></script>
+<script type="application/ld+json">
+{{ ldjson }}
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="demo-bar" role="note">{{ S.demo_banner }}</div>
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="tb-hours">{{ ic('clock') }} Atendimento: segunda a sexta, 7h às 18h30</span>
+    <span class="tb-links"><a href="{{ ROOT }}area-dos-pais/">{{ ic('lock') }} Área dos pais</a><a href="tel:{{ S.phone_tel }}">{{ ic('phone') }} {{ S.phone_display }}</a></span>
+  </div>
+</div>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="{{ ROOT or './' }}">
+      <img src="{{ ROOT }}assets/img/logo.svg" alt="" width="56" height="46">
+      <span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">{{ ic('menu') }}</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+      {%- for n in S.nav %}
+        <li><a href="{{ (ROOT ~ n.href) or './' }}"{% if n.key == ACTIVE %} aria-current="page"{% endif %}>{{ n.label }}</a></li>
+      {%- endfor %}
+      </ul>
+      <a class="btn btn-red btn-sm" href="{{ ROOT }}contato/#visita">Agendar visita</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand brand-foot" href="{{ ROOT or './' }}"><img src="{{ ROOT }}assets/img/logo.svg" alt="" width="56" height="46"><span><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
+      <p class="muted-w">Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos e acolhimento em cada etapa.</p>
+      <p><a class="foot-link" href="{{ S.instagram }}" rel="noopener noreferrer" target="_blank">{{ ic('insta') }} Instagram<span class="sr"> (abre em nova aba)</span></a></p>
+    </div>
+    <div>
+      <h2>Navegue</h2>
+      <ul>{% for n in S.nav %}<li><a href="{{ (ROOT ~ n.href) or './' }}">{{ n.label }}</a></li>{% endfor %}<li><a href="{{ ROOT }}area-dos-pais/">Área dos pais</a></li></ul>
+    </div>
+    <div>
+      <h2>Contato</h2>
+      <address>
+        {% for l in S.address_lines %}{{ l }}<br>{% endfor %}
+        <a href="tel:{{ S.phone_tel }}">{{ S.phone_display }}</a><br>
+        <a href="mailto:{{ S.email }}">{{ S.email }}</a>
+      </address>
+      <h2 class="h2-gap">Horário de atendimento</h2>
+      <p>{% for d, h in S.hours %}{{ d }}: {{ h }}<br>{% endfor %}</p>
+    </div>
+  </div>
+  <div class="wrap foot-end">
+    <p><strong>{{ S.demo_banner }}.</strong> Textos e imagens da escola foram usados apenas para esta apresentação; trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
+    <p>{{ S.credit }} · <a href="{{ S.real_site }}" rel="noopener noreferrer" target="_blank">Site atual da escola<span class="sr"> (abre em nova aba)</span></a></p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/{{ S.whatsapp_number }}?text={{ WA_TEXT }}" target="_blank" rel="noopener noreferrer" aria-label="Falar com a escola pelo WhatsApp (abre em nova aba)">{{ ic('whatsapp') }}<span>WhatsApp</span></a>
+{{ ICONS }}
+<script src="{{ ROOT }}assets/js/app.js?v={{ VER }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{%- macro ic(name, cls='') -%}<svg class="ic {{ cls }}" aria-hidden="true" focusable="false"><use href="#i-{{ name }}"/></svg>{%- endmacro -%}
+{%- macro ph(text='') -%}<mark class="ph">{{ text or S.placeholder }}</mark>{%- endmacro -%}
+{%- macro pic(id, cls='', sizes='(min-width: 900px) 33vw, 90vw', lazy=true, fit='') -%}
+{%- set m = SZ[id] -%}<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ ROOT }}assets/img/{{ id }}.webp" srcset="{{ ROOT }}assets/img/{{ id }}-sm.webp {{ m.wsm }}w, {{ ROOT }}assets/img/{{ id }}.webp {{ m.w }}w" sizes="{{ sizes }}" width="{{ m.w }}" height="{{ m.h }}" alt="{{ PH[id] }}"{% if lazy %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
+{%- endmacro -%}
+{%- macro faq(items) -%}
+<div class="faq">
+{%- for f in items %}
+  <details data-faq data-stage="{{ f.stage }}">
+    <summary>{{ f.q }}<span class="faq-i" aria-hidden="true">{{ ic('plus') }}</span></summary>
+    <div class="faq-a"><p>{{ f.a | replace('[a confirmar com a escola]', '<mark class="ph">[a confirmar com a escola]</mark>') }}</p></div>
+  </details>
+{%- endfor %}
+</div>
+{%- endmacro -%}
+{%- macro field(id, label, type='text', required=true, autocomplete='', hint='', extra='') -%}
+<div class="field" data-field>
+  <label for="{{ id }}">{{ label }}{% if required %} <span class="req" aria-hidden="true">*</span>{% else %} <span class="opt">(opcional)</span>{% endif %}</label>
+  {%- if type == 'textarea' %}
+  <textarea id="{{ id }}" name="{{ id }}" rows="5"{% if required %} required{% endif %} aria-describedby="{{ id }}-err{% if hint %} {{ id }}-hint{% endif %}"></textarea>
+  {%- else %}
+  <input id="{{ id }}" name="{{ id }}" type="{{ type }}"{% if autocomplete %} autocomplete="{{ autocomplete }}"{% endif %}{% if required %} required{% endif %} aria-describedby="{{ id }}-err{% if hint %} {{ id }}-hint{% endif %}" {{ extra }}>
+  {%- endif %}
+  {%- if hint %}<small id="{{ id }}-hint" class="hint">{{ hint }}</small>{% endif %}
+  <small id="{{ id }}-err" class="err" role="alert"></small>
+</div>
+{%- endmacro -%}
+{%- macro select(id, label, options, required=true) -%}
+<div class="field" data-field>
+  <label for="{{ id }}">{{ label }}{% if required %} <span class="req" aria-hidden="true">*</span>{% endif %}</label>
+  <select id="{{ id }}" name="{{ id }}"{% if required %} required{% endif %} aria-describedby="{{ id }}-err">
+    <option value="">Selecione…</option>
+    {%- for o in options %}<option>{{ o }}</option>{% endfor %}
+  </select>
+  <small id="{{ id }}-err" class="err" role="alert"></small>
+</div>
+{%- endmacro -%}
+{%- macro consent(id) -%}
+<div class="field check" data-field>
+  <label class="chk"><input id="{{ id }}" name="{{ id }}" type="checkbox" required aria-describedby="{{ id }}-err"> <span>Concordo com o uso dos dados informados para contato da escola sobre este pedido. <mark class="ph">[texto da política de privacidade a confirmar com a escola]</mark></span></label>
+  <small id="{{ id }}-err" class="err" role="alert"></small>
+</div>
+{%- endmacro -%}
+{%- macro page_head(kicker, title, lead, crumb) -%}
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Você está em"><a href="{{ ROOT or './' }}">Início</a> <span aria-hidden="true">/</span> <span>{{ crumb }}</span></nav>
+    <p class="kicker">{{ kicker }}</p>
+    <h1>{{ title }}</h1>
+    <p class="lead">{{ lead }}</p>
+  </div>
+</section>
+{%- endmacro -%}

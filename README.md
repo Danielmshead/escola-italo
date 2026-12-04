@@ -1,0 +1,40 @@
+# Escola Ítalo – protótipo de site (demonstração)
+
+Protótipo de demonstração de um site modernizado para a Escola Ítalo (Londrina/PR), feito como proposta de modernização digital.
+Não é o site oficial da escola. Publicado em: https://danielmshead.github.io/escola-italo/
+
+## Como funciona
+
+Site estático (HTML + CSS + um arquivo de JavaScript), servido pelo GitHub Pages, sem frameworks e sem banco de dados.
+
+```
+_src/
+  build.py            gera as páginas:  python3 _src/build.py
+  build_images.py     baixa e otimiza as fotos (WebP):  python3 _src/build_images.py
+  build_brand.py      gera favicon, ícone e imagem de compartilhamento (opcional)
+  templates/          modelos Jinja2 das páginas
+  data/               conteúdo em JSON (site, atividades, perguntas frequentes, fotos)
+  css/  js/           código-fonte do CSS (minificado no build) e do JavaScript
+```
+
+Nunca edite os `index.html` gerados à mão: altere os modelos ou os JSON e rode `python3 _src/build.py`.
+
+## Páginas
+
+Início · Ensino · Atividades · Estrutura e fotos · Matrículas 2027 · Central de dúvidas · Fale conosco (inclui agendamento de visita) · Área dos pais (em breve).
+
+## De onde vem o conteúdo
+
+- **Da escola (site público https://www.escolaitalo.com.br/):** textos institucionais, missão, visão, valores, etapas, atividades e parceiros, perguntas frequentes, endereço, telefone, WhatsApp, e-mail, horário, logotipo e fotos.
+- **Exemplo / pendente:** tudo marcado como <mark>[a confirmar com a escola]</mark> (datas, valores, documentos, prazos, departamentos, política de privacidade).
+
+## Formulários
+
+São apenas demonstração. Há validação no navegador e uma mensagem de sucesso simulada. **Nenhum dado é enviado ou guardado.**
+Na versão real, o envio seria ligado a um serviço de formulários ou a um banco de dados da escola (ver `_src/js/app.js`).
+
+## Segurança
+
+Veja [SECURITY.md](SECURITY.md).
+
+Desenvolvido por Daniel Matias.

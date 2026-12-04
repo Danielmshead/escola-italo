@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, page_head, faq, field, select, consent with context %}
+{% block main %}
+{{ page_head('Matrículas 2027', 'Faça parte da família Ítalo', 'Acompanhe o passo a passo, tire suas dúvidas e envie sua pré-matrícula em poucos minutos.', 'Matrículas 2027') }}
+<section class="sec">
+  <div class="wrap">
+    <p class="kicker center">Passo a passo</p>
+    <h2 class="center">Como funciona a matrícula</h2>
+    <p class="center sub">Fluxo de exemplo para a demonstração. {{ ph('[etapas e prazos a confirmar com a escola]') }}</p>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Conheça a escola</h3><p>Agende uma visita e converse com a equipe.</p><a class="link-arrow" href="{{ ROOT }}contato/#visita">Agendar visita {{ ic('arrow') }}</a></li>
+      <li><span class="n">2</span><h3>Pré-matrícula online</h3><p>Preencha o formulário abaixo com os dados do responsável e da criança.</p><a class="link-arrow" href="#pre-matricula">Ir para o formulário {{ ic('arrow') }}</a></li>
+      <li><span class="n">3</span><h3>Retorno da secretaria</h3><p>A secretaria confirma a disponibilidade de vaga e os próximos passos.</p></li>
+      <li><span class="n">4</span><h3>Documentos e contrato</h3><p>Envio da documentação e assinatura do contrato. {{ ph() }}</p></li>
+      <li><span class="n">5</span><h3>Boas-vindas e adaptação</h3><p>Planejamos a adaptação respeitando o tempo de cada criança.</p></li>
+    </ol>
+    <div class="info-row">
+      <div class="card"><h3>Datas das matrículas 2027</h3><p>{{ ph() }}</p></div>
+      <div class="card"><h3>Valores e condições</h3><p>Informados pela secretaria, por etapa e modalidade. {{ ph() }}</p></div>
+      <div class="card"><h3>Idade e turma</h3><p>A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="pre-matricula">
+  <div class="wrap narrow">
+    <p class="kicker center">Pré-matrícula</p>
+    <h2 class="center">Pré-matrícula 2027</h2>
+    <div class="demo-note" role="note">{{ ic('lock') }}<p><strong>Formulário de demonstração.</strong> Nada é enviado nem armazenado. Na versão real, ele seria ligado a um serviço de formulários ou a um banco de dados da escola.</p></div>
+    <form class="form card" id="form-prematricula" data-demo-form novalidate>
+      <h3>Responsável</h3>
+      <div class="cols">
+        {{ field('pm-nome', 'Nome completo do responsável', autocomplete='name') }}
+        {{ field('pm-email', 'E-mail', 'email', autocomplete='email') }}
+        {{ field('pm-fone', 'Telefone / WhatsApp', 'tel', autocomplete='tel', hint='Com DDD, por exemplo (43) 99999-9999.') }}
+        {{ select('pm-contato', 'Melhor forma de contato', ['Telefone', 'WhatsApp', 'E-mail']) }}
+      </div>
+      <h3>Criança</h3>
+      <div class="cols">
+        {{ field('pm-crianca', 'Nome da criança') }}
+        {{ field('pm-nasc', 'Data de nascimento', 'date') }}
+        {{ select('pm-etapa', 'Etapa de interesse', ['Educação Infantil (1 a 6 anos)', 'Ensino Fundamental – anos iniciais (6 a 11 anos)']) }}
+        {{ select('pm-modalidade', 'Modalidade', ['Meio período', 'Estendido', 'Integral', 'Ainda não sei']) }}
+      </div>
+      {{ field('pm-msg', 'Mensagem', 'textarea', required=false, hint='Conte-nos algo importante: alergias, dúvidas, melhor horário para visita.') }}
+      {{ consent('pm-ok') }}
+      <button class="btn btn-red" type="submit">Enviar pré-matrícula</button>
+      <div class="success" role="status" aria-live="polite" hidden>
+        {{ ic('check') }}<div><strong>Pré-matrícula recebida (simulação).</strong><p>Na versão real, a secretaria entraria em contato em até <mark class="ph">[prazo a confirmar]</mark> úteis. Nenhum dado foi enviado.</p></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <p class="kicker center">Perguntas frequentes</p>
+    <h2 class="center">Tire suas dúvidas aqui mesmo</h2>
+    {{ faq(FAQ['items'] | selectattr('cat', 'in', ['Matrícula e ingresso', 'Rotina e horários', 'Alimentação', 'Secretaria e financeiro']) | list) }}
+    <div class="card help">
+      <h3>Não encontrou sua dúvida?</h3>
+      <p>Escreva pelo formulário, ligue ou chame no WhatsApp.</p>
+      <div class="cta-row"><a class="btn btn-green" href="{{ ROOT }}ajuda/">Central de dúvidas</a><a class="btn btn-ghost" href="{{ ROOT }}contato/">Fale conosco</a><a class="btn btn-ghost" href="tel:{{ S.phone_tel }}">{{ ic('phone') }} {{ S.phone_display }}</a></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

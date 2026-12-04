@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, page_head, faq with context %}
+{% block main %}
+{{ page_head('Central de dúvidas', 'Tire suas dúvidas por assunto', 'Pesquise ou escolha uma categoria e uma etapa de ensino. Se não encontrar, fale com o setor certo.', 'Dúvidas') }}
+<section class="sec">
+  <div class="wrap narrow">
+    <div class="help-tools" id="help-tools" hidden>
+      <div class="field">
+        <label for="faq-q">Pesquisar uma dúvida</label>
+        <input id="faq-q" type="search" placeholder="Ex.: horário, alimentação, adaptação" autocomplete="off" aria-controls="faq-all">
+      </div>
+      <fieldset class="chips-choice">
+        <legend>Etapa de ensino</legend>
+        <label><input type="radio" name="faq-stage" value="todas" checked><span>Todas</span></label>
+        <label><input type="radio" name="faq-stage" value="infantil"><span>Educação Infantil</span></label>
+        <label><input type="radio" name="faq-stage" value="fundamental"><span>Ensino Fundamental</span></label>
+      </fieldset>
+      <p class="small" id="faq-count" role="status" aria-live="polite"></p>
+    </div>
+    <div id="faq-all">
+      {%- for cat in FAQ.categories %}
+      {%- set group = FAQ['items'] | selectattr('cat', 'equalto', cat) | list %}
+      {%- if group %}
+      <section class="faq-cat" data-cat aria-labelledby="cat-{{ loop.index }}">
+        <h2 class="h3" id="cat-{{ loop.index }}">{{ cat }}</h2>
+        {{ faq(group) }}
+      </section>
+      {%- endif %}
+      {%- endfor %}
+      <p class="card nores" id="faq-none" hidden>Nenhuma dúvida encontrada. Tente outra palavra ou fale com a equipe abaixo.</p>
+    </div>
+  </div>
+</section>
+<section class="sec sec-alt">
+  <div class="wrap">
+    <p class="kicker center">Fale com o setor certo</p>
+    <h2 class="center">Para quem perguntar</h2>
+    <div class="grid4">
+      {%- for d in S.departments %}
+      <div class="card feat"><span class="ico">{{ ic(d.icon) }}</span><h3>{{ d.name }}</h3><p>{{ d.text }}</p><p class="small">{{ ph('[contato do setor a confirmar]') }}</p></div>
+      {%- endfor %}
+    </div>
+    <div class="cta-row center-row"><a class="btn btn-green" href="{{ ROOT }}contato/">Fale conosco</a><a class="btn btn-ghost" href="tel:{{ S.phone_tel }}">{{ ic('phone') }} {{ S.phone_display }}</a></div>
+  </div>
+</section>
+{% endblock %}

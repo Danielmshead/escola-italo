@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% from 'macros.html' import ic, ph, pic, page_head with context %}
+{% block main %}
+{{ page_head('Atividades extras', 'Muito além da sala de aula', A.intro, 'Atividades extras') }}
+<section class="sec">
+  <div class="wrap">
+    <ul class="act-nav" aria-label="Ir para a atividade">
+      {%- for a in A['items'] %}<li><a href="#{{ a.id }}">{{ ic(a.icon) }}{{ a.name }}</a></li>{%- endfor %}
+    </ul>
+    <div class="act-list">
+      {%- for a in A['items'] %}
+      <article class="act card" id="{{ a.id }}">
+        <img class="act-thumb" src="{{ ROOT }}assets/img/act-{{ a.id }}.webp" width="{{ SZ['act-' ~ a.id].w }}" height="{{ SZ['act-' ~ a.id].h }}" alt="{{ ACT_ALT[a.id] }}" loading="lazy" decoding="async">
+        <div class="act-body">
+          <h2>{{ ic(a.icon) }} {{ a.name }}</h2>
+          <p class="tag">Parceria: {{ a.partner | replace('[parceiro a confirmar]', '<mark class="ph">[parceiro a confirmar]</mark>') }}</p>
+          <p>{{ a.short }}</p>
+          <h3>Metodologia</h3>
+          <p>{{ a.method }}</p>
+          <ul class="ticks">{% for b in a.benefits %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
+          <p class="note-ph">Dias, horários e valores: {{ ph() }}</p>
+          <a class="link-arrow" href="{{ ROOT }}contato/#visita">Agendar uma visita {{ ic('arrow') }}</a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <div><h2>Quer saber mais sobre as atividades?</h2><p>A equipe explica horários, turmas e como cada atividade combina com a rotina do seu filho.</p></div>
+    <div class="cta-row"><a class="btn btn-white" href="{{ ROOT }}contato/#visita">Agendar visita</a></div>
+  </div>
+</section>
+{% endblock %}

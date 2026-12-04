@@ -1,0 +1,23 @@
+{
+  "intro": "As atividades extracurriculares enriquecem o desenvolvimento dos nossos alunos, promovendo habilidades artísticas, esportivas e culturais em parceria com profissionais especializados e espaços preparados.",
+  "items": [
+    {"id": "musica", "name": "Música", "short": "Aulas de instrumentos, canto e desenvolvimento musical.", "partner": "Andressa Chinzariana", "icon": "music",
+     "method": "A metodologia do ensino musical é progressiva e lúdica, começando com noções de ritmo, melodia e escuta ativa. Usa instrumentos, voz e jogos musicais para desenvolver habilidades auditivas, motoras e cognitivas.",
+     "benefits": ["Desenvolve a concentração e a memória", "Estimula a criatividade e a expressão emocional", "Melhora a coordenação motora e o raciocínio lógico", "Promove socialização e trabalho em equipe"]},
+    {"id": "bale", "name": "Balé", "short": "Expressão artística, postura e coordenação motora.", "partner": "Duda Brunieri (Balé)", "icon": "ballet",
+     "method": "A metodologia do balé é progressiva, dividida por níveis conforme idade e habilidade, começando com coordenação e musicalidade. Utiliza exercícios na barra, centro e diagonal para desenvolver técnica, força e expressão.",
+     "benefits": ["Melhora da postura e equilíbrio", "Fortalecimento muscular e flexibilidade", "Disciplina e concentração", "Expressão emocional e criatividade"]},
+    {"id": "judo", "name": "Judô", "short": "Concentração, respeito e autocontrole.", "partner": "[parceiro a confirmar]", "icon": "judo",
+     "method": "A metodologia do judô é baseada no ensino progressivo de técnicas (quedas, projeções e imobilizações), valores éticos e disciplina. As aulas combinam prática física, respeito ao próximo e desenvolvimento mental, com graduações por faixas coloridas.",
+     "benefits": ["Desenvolve disciplina, respeito e autocontrole", "Melhora o condicionamento físico e a coordenação motora", "Aumenta a autoconfiança e o foco", "Ensina a lidar com vitórias e derrotas de forma saudável"]},
+    {"id": "futebol", "name": "Futebol", "short": "Desenvolvimento físico, trabalho em equipe e disciplina esportiva.", "partner": "FIP – Futsal Iniciação Pedagógica Londrina", "icon": "ball",
+     "method": "Treinos progressivos focados em fundamentos técnicos (passe, chute, drible), táticos (posicionamento, estratégia) e físicos (resistência, agilidade), adaptados por faixa etária e nível de habilidade.",
+     "benefits": ["Melhora o condicionamento físico e a coordenação motora", "Estimula o trabalho em equipe e a comunicação", "Desenvolve o raciocínio rápido e a tomada de decisão", "Aumenta a autoestima e o senso de responsabilidade"]},
+    {"id": "ingles", "name": "Inglês", "short": "Programa completo com metodologia exclusiva para cada idade.", "partner": "Cultural", "icon": "chat",
+     "method": "O ensino de inglês usa métodos comunicativos que priorizam a fala, a compreensão auditiva, a leitura e a escrita de forma integrada, com atividades práticas, jogos, músicas e conversações reais.",
+     "benefits": ["Amplia oportunidades acadêmicas e profissionais", "Facilita o acesso a conteúdos internacionais", "Melhora a memória e habilidades cognitivas", "Aumenta a confiança em viagens e interações globais"]},
+    {"id": "italiano", "name": "Italiano", "short": "Língua e cultura italiana desde cedo.", "partner": "ILI – Itália e Língua Italiana", "icon": "chat",
+     "method": "Abordagem comunicativa, com foco em escuta, fala, leitura e escrita. As aulas incluem diálogos, músicas, cultura e gramática contextualizada, de forma dinâmica e progressiva conforme o nível do aluno.",
+     "benefits": ["Aproxima da cultura, gastronomia e história italiana", "Facilita a aprendizagem de outras línguas latinas", "Melhora a cognição e o foco mental", "Abre portas para estudos e viagens à Itália"]}
+  ]
+}
