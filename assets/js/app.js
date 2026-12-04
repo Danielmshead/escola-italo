@@ -1,3 +1,5 @@
+/*! Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. */
 /* Escola Ítalo – protótipo de demonstração.
    Menu móvel, galeria ampliada e validação dos formulários (somente no navegador).
    IMPORTANTE: os formulários são DEMONSTRAÇÃO. Nenhum dado é enviado. Na versão real, o

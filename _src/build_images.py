@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+# Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE.
 """Downloads the school's public photos listed in data/photos.json and writes optimized WebP files
 to assets/img/.  Run from the repo root:  python3 _src/build_images.py
 Needs Pillow.  Originals are cached in _src/.cache/ (git-ignored)."""

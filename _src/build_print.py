@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+# Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE.
 """Gera os PDFs/PNGs de exemplo dos Modelos da Escola (papel timbrado e certificado).
 
 Uso: python3 _src/build.py && python3 -m http.server 18431 (na raiz) e depois

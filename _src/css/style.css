@@ -1,3 +1,5 @@
+/*! Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. */
 /* Escola Ítalo – protótipo de demonstração. Mobile-first, sem frameworks, fontes hospedadas no próprio site. */
 @font-face{font-family:"Fraunces";src:url(../fonts/fraunces.woff2) format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
 @font-face{font-family:"Fraunces";src:url(../fonts/fraunces-italic.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:swap}
@@ -43,7 +45,7 @@ mark.ph{background:var(--sole-bg);color:#6b4b00;border:1px dashed #d9a23c;border
 .flag{width:42px;height:28px;border-radius:6px;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px -4px rgba(0,0,0,.25);overflow:hidden}
 
 /* ---------- demo marker ---------- */
-.demo-bar{background:var(--verde-9);color:#dff3e8;text-align:center;font-size:.78rem;padding:.4rem 1rem;letter-spacing:.03em;display:flex;justify-content:center;align-items:center;gap:.55rem}
+.demo-bar{background:#16181d;color:#eef0f4;text-align:center;font-size:.8rem;line-height:1.4;padding:.4rem 1rem;letter-spacing:.03em;display:flex;justify-content:center;align-items:center;gap:.55rem}
 .demo-dot{width:7px;height:7px;border-radius:50%;background:var(--sole);box-shadow:0 0 0 3px rgba(243,179,61,.25)}
 .demo-tag{display:inline-flex;align-items:center;gap:.3em;background:var(--sole-bg);color:#6b4b00;border:1px dashed #d9a23c;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:.15rem .55rem;border-radius:99px;font-family:var(--sans)}
 
@@ -471,6 +473,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--verde);box-
 .foot-link{display:inline-flex;gap:.5rem;align-items:center;font-weight:700}
 .foot-end{border-top:1px solid rgba(255,255,255,.12);padding:1.5rem 0 2rem;font-size:.85rem;display:grid;gap:.4rem;color:#a9c9b8}
 .foot-end p{margin:0}
+.foot-copy{color:#e4efe9;font-weight:600}
 .foot mark.ph{background:rgba(243,179,61,.18);color:#ffe3a6;border-color:rgba(243,179,61,.5)}
 .wa-float{position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s var(--ease)}
 .wa-float .ic{width:30px;height:30px;stroke-width:1.6}

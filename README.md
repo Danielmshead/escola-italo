@@ -43,3 +43,7 @@ Na versão real, o envio seria ligado a um serviço de formulários ou a um banc
 Veja [SECURITY.md](SECURITY.md).
 
 Desenvolvido por Daniel Matias.
+
+## Autoria e licença
+
+© 2026 Daniel Matias da Silva. Todos os direitos reservados. Modelo de demonstração; não é software livre. Ver [LICENSE](LICENSE) e [AUTHORSHIP.md](AUTHORSHIP.md) (manifesto SHA-256 assinado com a chave em `AUTHOR_PUBLIC_KEY.asc`).

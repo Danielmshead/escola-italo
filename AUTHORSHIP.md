@@ -1,0 +1,74 @@
+# Manifesto de autoria – Escola Ítalo (modelo de demonstração)
+
+Autor: **Daniel Matias da Silva** <head.dev.gg@gmail.com>  
+Data: 2026-12-04 19:33 -0300  
+Chave OpenPGP (Ed25519): `43C8C47F29AD9EFF3F6D4BC2DCE31D5A454B0444` (pública em `AUTHOR_PUBLIC_KEY.asc`)
+
+© 2026 Daniel Matias da Silva. Todos os direitos reservados. Ver LICENSE.
+
+Este manifesto lista o hash SHA-256 de cada arquivo-fonte. A assinatura destacada `AUTHORSHIP.md.asc` comprova que foi emitido pelo titular da chave. Verificação:
+
+```
+gpg --import AUTHOR_PUBLIC_KEY.asc
+gpg --verify AUTHORSHIP.md.asc AUTHORSHIP.md
+sha256sum -c <(sed -n 's/^\([0-9a-f]\{64\}\)  \(.*\)$/\1  \2/p' AUTHORSHIP.md)
+```
+
+## SHA-256
+
+```
+f2fd5d2ebe595eae78d63b92407b78cdc1cab118a0b25d01155c61d277681469  404.html
+09a8617ef5dda3bb8ad879f72a315f2293e37bd73ce1a4d554d9c5b64b57cd21  AUTHOR_PUBLIC_KEY.asc
+76f76a366305be142476d8dffc11a5baa4fda3961628363bb73b8a5ea35de905  LICENSE
+bdf00cb3455527ee10316e5a5e5d40ab7849c31bffb154ded50d69bba168251a  README.md
+9cc8290e3c6f8ad376d79c85d63275261ea0ea6de7bd2c7e5e2b6c6061fe59d7  SECURITY.md
+6a91052c92d89c4a56f5935b03c68a1032bd35c3be8d2786fca6d36af5e6a604  _src/build.py
+edc77d177e3753bebc9a7244f765c6fd5ed02b6d1cba87f366b5fd62eea6db50  _src/build_brand.py
+f4aa49d375deee329278940541dc0640f90eb69a075293f0a042ad21cbad044e  _src/build_images.py
+75ce24a0d0817ef557126ff7184dd2b80ffef0e4afb5aa20a5ef250a528270a6  _src/build_print.py
+112b4ddf100225453d59787f9dd73f39ea837c1811a64e465058ed147ee9fed5  _src/css/style.css
+cd0a0ee1ca838b5f19fd207591ad3f020a9175b261fab37505c97bf579c35421  _src/data/activities.json
+5f3389cb550a6fdb44d09c0822b30f742bd03974b91144655aabd61e3ce9698e  _src/data/faq.json
+c19582ed167226b20e662b5f858da47dae73e9986b040a34c2ddc8c60d7b3e59  _src/data/photo-sizes.json
+be5e0f50b1be762946bc6c061650e5660ba39b358ab156b2cd0c53acbd03fc36  _src/data/photos.json
+6d933fa87414cdd135442acb1caa9df793bd7ee2d368306592c05a112a0027c7  _src/data/site.json
+3a387f7cf62984c3c315b6ce45d213e85222f8b5c07f8925909e9e4e3b977e75  _src/js/app.js
+59cdd61d7ed5b224ed85d444aa392596ba6b4b7dd659c46d627b33f2ab33b73a  _src/js/init.js
+483cf70c173690bafbe31f87c14f582573b2d5f235c84cfafb73c2eb2178b0d5  _src/partials/icons.svg
+27d69c584390ba8b73cc3693231eafa5a80e58a692fb3c05c9e0a878317b59aa  _src/templates/404.html
+7408be842fe5cd737c21212350483e067fddb25c9b75b1d4e4c94d2bbeca45ff  _src/templates/ajuda.html
+ad945f4e4dbe2717b0490c943209d6db2d554cff285188b4bd5b699545102017  _src/templates/app.html
+cbd3cfb3a37a1533113eba6c2acd947d93ce3a581c0939167887253f495e0afe  _src/templates/area-dos-pais.html
+f2a9a9dd306d024436ed2995edf78a247b36eb0271f8341d555837c6898b8bb9  _src/templates/atividades.html
+3294af4fd6db9e2a48e413147c87cb6cc41f64646582c45e159665c939183191  _src/templates/base.html
+74a082210fa61e028554ff186aa1a0894200475e0e4dd09bb533f16d24ec7af0  _src/templates/contato.html
+105689fb726637aed5733adb7e5c7e7edf49e1b2ca517c509ef6e6a8da51befe  _src/templates/ensino.html
+bc441bcdbfbab01f63f1ed4cb99819c04e484a3efc0e6d13271f8a31b07914f7  _src/templates/estrutura.html
+0cae7b3f92edd37071dc1149106eb3e8af5ed75a22b94a7d01d8e3ec511326d0  _src/templates/head.html
+45e6330347ba07eeb407d3061adab8cce0cccc100b3f440afc38bfceeea0167b  _src/templates/home.html
+abebf79064b4d2962063de0dbf077510c7274906f3ef13f06eb936222b3d05be  _src/templates/location.html
+0b63d59496adeb1fcd958f4dd262c4b4341a7bffb04e267cc82a1c9b1b865e1e  _src/templates/macros.html
+c3430823dfba96fa21b35808df5c2e5c824be5a073a815eeb759ecaf01548e35  _src/templates/matriculas.html
+3aec2e12cf7630995cce12c08af734f20c70b816247fcec357e4745f3ae0f522  _src/templates/portal-comunicacao.html
+dbee542522d799799fdf8d74e5cf6dc56e0209324a9ed8e5af5f27b6af12ac57  _src/templates/portal-modelos.html
+3f8168bb0148fc1a416045f50ec9d536a2d52300d0075158ff84b47056cbe6fa  _src/templates/portal-painel.html
+b965a6a57fa63d68237e4035bfdc68b10c4a7dc5a51cdd38ca00d00f75800b61  _src/templates/portal.html
+f0027450870ff75932148fe46135cd0c18d450db4d8151afc19c6f9efee55a53  _src/templates/tpl.html
+9b7a52e0dbe7dbcf9cb4389db4d1c8df18cffdce8acfe5b3caea2d90c7fa4260  ajuda/index.html
+38cc52a1a5faa9bd446763d084050ca1542b0cd48488ad558998519b7f40e441  area-dos-pais/index.html
+f5d94506dd8e2e2d043c11df40f13e44f33d8666a604b48783036bb56b72967c  assets/css/style.css
+3a387f7cf62984c3c315b6ce45d213e85222f8b5c07f8925909e9e4e3b977e75  assets/js/app.js
+59cdd61d7ed5b224ed85d444aa392596ba6b4b7dd659c46d627b33f2ab33b73a  assets/js/init.js
+d0a614d4d4ff1208f30f824b8d8ffda6213c43c33b0428fe732f84085ce95175  atividades/index.html
+5f6bcf97e2038af5aa701a216126e44f7b620b8e668747f4890118a6273b83bc  contato/index.html
+0ef4d94859fb3e4ad556a5cdd5283db8e99339ee5b584fea97f57ea71a1771a9  docs/ARQUITETURA.md
+eb036b346a182827878f66f1be66f898eefacbb80a039625a8d8d38b1866a433  ensino/index.html
+d9697e789b95870bf84982044f82c3c95d49ff137bd8a21f776baa27a8c308fe  estrutura/index.html
+75beea0a8b49ebd04ae7b8e80d2cdc7493b3bfe99b26fad5777b2ee2c2490c6e  index.html
+a18f7990bb05b7820467bd36a7aa1d39b339dc1c2837d3cecf42c92cbd9ea911  matriculas/index.html
+f79216f3b1fb9161a7b89b59e483d5c1bfa8b0196184eb64fcd81cb78f695fee  portal/comunicacao/index.html
+dc6d5c7539fdc1de3bdb8ce1b1990e752782c7ab48f764158d844766e13bf2b7  portal/index.html
+99805e14a5e8418c7c36cc61d4bcfbb6a8bef7d67b5f5d029d1357393e056d48  portal/modelos/index.html
+eda27878a947e0d530c292bd3b2d0dc1152f42f73fa231123ddf3cdef85789cb  portal/painel/index.html
+16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95  robots.txt
+```

@@ -1,0 +1,45 @@
+LICENÇA PROPRIETÁRIA – TODOS OS DIREITOS RESERVADOS
+Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>
+
+Este repositório, incluindo código-fonte, modelos (templates), folhas de estilo, scripts,
+textos de autoria própria, layout, identidade visual do sistema, documentação técnica e
+arquitetura descrita em docs/ARQUITETURA.md, é obra autoral de Daniel Matias da Silva e está
+protegido pela Lei nº 9.610/1998 (Direitos Autorais) e pela Lei nº 9.609/1998 (Software).
+
+1. É permitido apenas VISUALIZAR este material, exclusivamente para avaliação da proposta
+   apresentada pelo autor.
+2. É PROIBIDO, sem autorização prévia e por escrito do autor: copiar, reproduzir, modificar,
+   adaptar, distribuir, sublicenciar, vender, publicar, hospedar ou reutilizar, no todo ou em
+   parte, qualquer elemento deste repositório, para qualquer finalidade.
+3. A visualização ou o acesso ao site de demonstração não transfere nenhum direito de
+   propriedade nem concede licença de uso. Eventual licença de uso será concedida apenas por
+   contrato escrito assinado pelo autor.
+4. Textos, fotos, logotipo e marcas da Escola Ítalo pertencem à própria escola e foram usados
+   somente para ilustrar este modelo de demonstração.
+5. A autoria é comprovada pelo manifesto SHA-256 assinado digitalmente (AUTHORSHIP.md,
+   AUTHORSHIP.md.asc) e pela chave pública AUTHOR_PUBLIC_KEY.asc.
+
+O MATERIAL É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIAS DE QUALQUER TIPO.
+
+-------------------------------------------------------------------------------------------
+
+PROPRIETARY LICENSE – ALL RIGHTS RESERVED
+Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>
+
+This repository, including source code, templates, stylesheets, scripts, original text,
+layout, system design and the architecture described in docs/ARQUITETURA.md, is an original
+work by Daniel Matias da Silva, protected by Brazilian law (Laws 9.610/1998 and 9.609/1998)
+and international copyright treaties.
+
+1. You may only VIEW this material, solely to evaluate the proposal presented by the author.
+2. Without the author's prior written permission, you may NOT copy, reproduce, modify, adapt,
+   distribute, sublicense, sell, publish, host or reuse any part of this repository for any
+   purpose.
+3. Viewing or accessing the demo site transfers no ownership and grants no license. Any
+   license of use is granted only by a written agreement signed by the author.
+4. Texts, photos, logo and trademarks of Escola Ítalo belong to the school and are used only
+   to illustrate this demo model.
+5. Authorship is evidenced by the digitally signed SHA-256 manifest (AUTHORSHIP.md,
+   AUTHORSHIP.md.asc) and the public key AUTHOR_PUBLIC_KEY.asc.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

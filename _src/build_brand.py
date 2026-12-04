@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+# Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE.
 """Makes the favicon, touch icon and Open Graph image from the school's logo (assets/img/logo.svg).
 Needs Playwright + Chrome (optional: the generated files are committed).  Run from the repo root:
   python3 _src/build_brand.py"""

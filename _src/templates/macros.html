@@ -1,3 +1,4 @@
+{# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
 {%- macro ic(name, cls='') -%}<svg class="ic {{ cls }}" aria-hidden="true" focusable="false"><use href="#i-{{ name }}"/></svg>{%- endmacro -%}
 {%- macro ph(text='') -%}<mark class="ph">{{ text or S.placeholder }}</mark>{%- endmacro -%}
 {%- macro pic(id, cls='', sizes='(min-width: 900px) 33vw, 90vw', lazy=true, fit='') -%}

@@ -1,3 +1,7 @@
+<!-- Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Ver LICENSE. -->
+
+> **© 2026 Daniel Matias da Silva. Todos os direitos reservados.** Arquitetura autoral de Daniel Matias, reutilizável para qualquer segmento (escolas, clínicas, escritórios, comércio, serviços). Este documento descreve o desenho técnico proposto em ASP.NET Core MVC / C#; o código C# de produção ainda **não** está neste repositório e só será desenvolvido mediante contrato. Reprodução ou uso sem autorização proibidos.
+
 # Arquitetura proposta – versão de produção (Escola Ítalo)
 
 > Documento técnico da versão real. O site publicado hoje é um **protótipo estático de demonstração**: as telas do Portal (Central de Comunicação, Acervo seguro, Modelos da Escola, Painel da equipe) mostram dados de exemplo e não enviam nada.

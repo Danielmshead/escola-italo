@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados.
+# Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE.
 """Builds the static pages for the Escola Ítalo demo site (pt-BR).
 Run from the repo root:  python3 _src/build.py
 Templates live in _src/templates/, content in _src/data/*.json.  Never hand-edit the generated index.html files."""
@@ -78,7 +80,7 @@ def minify_css(t):
 for d in ("css", "js"):
     os.makedirs(os.path.join(ROOT_DIR, "assets", d), exist_ok=True)
 css = open(os.path.join(HERE, "css", "style.css"), encoding="utf8").read()
-open(os.path.join(ROOT_DIR, "assets/css/style.css"), "w", encoding="utf8").write(minify_css(css))
+open(os.path.join(ROOT_DIR, "assets/css/style.css"), "w", encoding="utf8").write("/*! Copyright (c) 2026 Daniel Matias da Silva. Todos os direitos reservados. Ver LICENSE. */\n" + minify_css(css))
 for f in ("app.js", "init.js"):
     shutil.copy(os.path.join(HERE, "js", f), os.path.join(ROOT_DIR, "assets/js", f))
 VER = hashlib.md5((css + open(os.path.join(HERE, "js", "app.js"), encoding="utf8").read()).encode()).hexdigest()[:8]
