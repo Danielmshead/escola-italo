@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="Escola Ítalo, Educação Infantil e Ensino Fundamental em Londrina – protótipo de site">
 <meta name="twitter:card" content="summary_large_image">
 {%- if HERO_PRELOAD %}
-<link rel="preload" as="image" href="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp" imagesrcset="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}-sm.webp {{ SZ[HERO_PRELOAD].wsm }}w, {{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp {{ SZ[HERO_PRELOAD].w }}w" imagesizes="(min-width: 900px) 40vw, 90vw">
+<link rel="preload" as="image" fetchpriority="high" href="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp" imagesrcset="{{ ROOT }}assets/img/{{ HERO_PRELOAD }}-sm.webp {{ SZ[HERO_PRELOAD].wsm }}w, {{ ROOT }}assets/img/{{ HERO_PRELOAD }}.webp {{ SZ[HERO_PRELOAD].w }}w" imagesizes="(min-width: 900px) 40vw, 90vw">
 {%- endif %}
 <link rel="stylesheet" href="{{ ROOT }}assets/css/style.css?v={{ VER }}">
 <script src="{{ ROOT }}assets/js/init.js"></script>
