@@ -77,9 +77,7 @@ Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem
     order.forEach(function (g) {
       html += '<p class="side-group">' + esc(g) + '</p><ul>';
       groups[g].forEach(function (m) {
-        var l = D.level(r, m.id);
-        html += '<li><a href="#/' + m.id + '"' + (cur === m.id ? ' aria-current="page"' : '') + '>' + ic(m.icon) + '<span>' + esc(m.name) + '</span>' +
-          (D.ROLES[r].portal === 'equipe' && m.id !== 'perfil' ? '<span class="lvl" title="Nível de acesso">' + D.LEVELS[l] + '</span>' : '') + '</a></li>';
+        html += '<li><a href="#/' + m.id + '"' + (cur === m.id ? ' aria-current="page"' : '') + '>' + ic(m.icon) + '<span>' + esc(m.name) + '</span></a></li>';
       });
       html += '</ul>';
     });
