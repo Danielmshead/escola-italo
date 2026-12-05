@@ -197,3 +197,10 @@ fieldset.fs legend{font-weight:600;font-size:.92rem;margin-bottom:8px;padding:0}
 .welcome .tag{justify-self:start}
 @media (max-width:559px){.topbar .lang-sw a{min-width:28px;padding:0 3px}.topbar .tag,.viewas>span{display:none}}
 #view:focus{outline:none}
+/* modo claro: cartão de boas-vindas claro (tinta verde da escola; equipe com toque vermelho) */
+html:not([data-theme="dark"]) .welcome{background:linear-gradient(130deg,color-mix(in srgb,var(--brand) 16%,var(--surface)),var(--surface) 75%);color:var(--fg-2);border:1px solid var(--line)}
+html:not([data-theme="dark"]) .welcome.staff{background:linear-gradient(130deg,color-mix(in srgb,var(--brand) 12%,var(--surface)),var(--surface) 60%,color-mix(in srgb,#c8283d 9%,var(--surface)))}
+html:not([data-theme="dark"]) .welcome::before{background-image:radial-gradient(rgba(8,60,40,.09) 1.2px,transparent 1.2px)}
+html:not([data-theme="dark"]) .welcome h2{color:var(--fg)}
+html:not([data-theme="dark"]) .welcome p{color:var(--muted)}
+html:not([data-theme="dark"]) .welcome .tag{background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand-ink)}
