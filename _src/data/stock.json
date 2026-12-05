@@ -1,0 +1,22 @@
+{
+ "_comment": "Fotos de banco gratuito (Unsplash, licença Unsplash: uso comercial gratuito, sem exigência de atribuição). Nenhuma foto da escola é usada. Baixadas da CDN oficial images.unsplash.com.",
+ "license": "Unsplash License – https://unsplash.com/license",
+ "photos": [
+  {"name": "hero", "id": "1588072432836-e10032774350", "alt": "Crianças desenhando juntas em uma mesa de sala de aula clara", "w": 1400},
+  {"name": "infantil", "id": "1516627145497-ae6968895b74", "alt": "Criança pequena brincando com uma câmera de brinquedo em uma sala colorida", "w": 1000},
+  {"name": "fundamental", "id": "1560785496-3c9d27877182", "alt": "Menino concentrado escrevendo em um caderno", "w": 1000},
+  {"name": "escrita", "id": "1544776193-352d25ca82cd", "alt": "Duas crianças lendo e escrevendo em uma mesa amarela", "w": 1000},
+  {"name": "musica", "id": "1514119412350-e174d90d280e", "alt": "Partitura aberta sobre o teclado de um piano", "w": 900},
+  {"name": "bale", "id": "1518834107812-67b0b7c58434", "alt": "Bailarina em movimento sobre fundo escuro", "w": 900},
+  {"name": "judo", "id": "1555597673-b21d5c935865", "alt": "Praticante de arte marcial em posição de guarda ao pôr do sol", "w": 900},
+  {"name": "futebol", "id": "1579952363873-27f3bade9f55", "alt": "Bola de futebol sob a chuteira, em um gramado", "w": 900},
+  {"name": "ingles", "id": "1529655683826-aba9b3e77383", "alt": "Big Ben e o Parlamento de Londres ao entardecer", "w": 900},
+  {"name": "italiano", "id": "1523906834658-6e24ef2386f9", "alt": "Ponte de Rialto e gôndola em Veneza, Itália", "w": 900},
+  {"name": "arte", "id": "1596464716127-f2a82984de30", "alt": "Mesa com canetinhas, aquarela e desenhos infantis", "w": 1000},
+  {"name": "brincar", "id": "1564429238817-393bd4286b2d", "alt": "Letras de madeira e potes de massinha coloridos em uma mesa", "w": 1000},
+  {"name": "leitura", "id": "1549737221-bef65e2604a6", "alt": "Menina lendo um livro infantil à mesa", "w": 1000},
+  {"name": "amigos", "id": "1607453998774-d533f65dac99", "alt": "Três crianças sorrindo sentadas lado a lado", "w": 1200},
+  {"name": "pintura", "id": "1503454537195-1dcabb73ffb9", "alt": "Menina com o rosto pintado de tinta, sorrindo ao ar livre", "w": 900},
+  {"name": "gizes", "id": "1453749024858-4bca89bd9edc", "alt": "Caixa de giz de cera colorido em primeiro plano", "w": 900}
+ ]
+}

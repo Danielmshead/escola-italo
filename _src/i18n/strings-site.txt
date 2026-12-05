@@ -1,0 +1,311 @@
+# pt || en || it   (uma linha por texto; o build usa este arquivo para as páginas /en/ e /it/ e para o dicionário do navegador)
+(abre em nova aba) || (opens in a new tab) || (si apre in una nuova scheda)
+(opcional) || (optional) || (facoltativo)
+1 a 6 anos || ages 1 to 6 || da 1 a 6 anni
+6 a 11 anos || ages 6 to 11 || da 6 a 11 anni
+1 a 11 || 1 to 11 || 1-11
+<p class="notice warn">O portal de demonstração precisa de JavaScript ativado.</p> || <p class="notice warn">The demo portal needs JavaScript enabled.</p> || <p class="notice warn">Il portale dimostrativo richiede JavaScript attivo.</p>
+A Educação Infantil conta com o Girolhar (Salesianos), uma metodologia lúdica que estimula a curiosidade, a imaginação e o desenvolvimento integral, e com a Alfabetização Diária, proposta prática e estruturada que favorece a aquisição da leitura e da escrita de forma natural e contínua. || Our early years program uses Girolhar (a Salesian method), a play-based approach that sparks curiosity, imagination and whole-child development, together with Alfabetização Diária, a hands-on, structured literacy program that helps children learn to read and write naturally and steadily. || La scuola dell'infanzia adotta Girolhar (dei Salesiani), un metodo basato sul gioco che stimola curiosità, immaginazione e crescita globale, insieme ad Alfabetização Diária, un percorso pratico e strutturato che accompagna i bambini verso la lettura e la scrittura in modo naturale e continuo.
+A Escola Ítalo é um ambiente acolhedor, que demonstra, através do cuidado com nosso filho, a preocupação com o desenvolvimento emocional e escolar dele. || Escola Ítalo is a warm, welcoming place. The way they care for our son shows how much they value both his emotional growth and his learning. || L'Escola Ítalo è un ambiente accogliente: dalla cura che riserva a nostro figlio si vede quanto tenga alla sua crescita emotiva e scolastica.
+A criança é protagonista da própria descoberta. Utilizamos práticas pedagógicas ativas e lúdicas, respeitando o ritmo de cada aluno e estimulando o desenvolvimento motor, cognitivo, emocional e social em um ambiente seguro, afetivo e enriquecedor. || Children lead their own discoveries. We use active, play-based teaching that respects each child's pace and supports motor, cognitive, emotional and social development in a safe, caring and stimulating environment. || Il bambino è protagonista delle proprie scoperte. Usiamo pratiche didattiche attive e ludiche, nel rispetto dei tempi di ciascuno, per favorire lo sviluppo motorio, cognitivo, emotivo e sociale in un ambiente sicuro, affettuoso e stimolante.
+A escola || The school || La scuola
+A escola oferece alimentação? || Does the school provide meals? || La scuola offre il servizio mensa?
+A escola segue valores confessionais católicos? || Is the school guided by Catholic values? || La scuola segue valori cattolici?
+A metodologia do balé é progressiva, dividida por níveis conforme idade e habilidade, começando com coordenação e musicalidade. Utiliza exercícios na barra, centro e diagonal para desenvolver técnica, força e expressão. || Ballet is taught step by step, in levels by age and ability, starting with coordination and musicality. Barre, center and across-the-floor work build technique, strength and expression. || La danza classica segue un percorso graduale, per livelli secondo età e abilità, partendo da coordinazione e musicalità. Esercizi alla sbarra, al centro e in diagonale sviluppano tecnica, forza ed espressività.
+A metodologia do ensino musical é progressiva e lúdica, começando com noções de ritmo, melodia e escuta ativa. Usa instrumentos, voz e jogos musicais para desenvolver habilidades auditivas, motoras e cognitivas. || Music lessons are playful and progressive, starting with rhythm, melody and active listening. Instruments, singing and musical games build listening, motor and thinking skills. || L'educazione musicale è graduale e giocosa: si parte da ritmo, melodia e ascolto attivo. Strumenti, voce e giochi musicali sviluppano abilità uditive, motorie e cognitive.
+A metodologia do judô é baseada no ensino progressivo de técnicas (quedas, projeções e imobilizações), valores éticos e disciplina. As aulas combinam prática física, respeito ao próximo e desenvolvimento mental, com graduações por faixas coloridas. || Judo is taught progressively (safe falls, throws and holds) alongside values and discipline. Classes combine physical practice, respect for others and mental focus, with colored-belt grading. || Il judo si insegna in modo progressivo (cadute, proiezioni e immobilizzazioni) insieme a valori e disciplina. Le lezioni uniscono pratica fisica, rispetto per gli altri e concentrazione, con gradi a cinture colorate.
+A partir de que idade a criança pode ingressar na escola? || From what age can children start? || Da che età si può iscrivere un bambino?
+Abordagem comunicativa, com foco em escuta, fala, leitura e escrita. As aulas incluem diálogos, músicas, cultura e gramática contextualizada. || A communicative approach focused on listening, speaking, reading and writing. Lessons include conversations, songs, culture and grammar in context. || Approccio comunicativo centrato su ascolto, parlato, lettura e scrittura. Le lezioni includono dialoghi, canzoni, cultura e grammatica in contesto.
+Abordagens ativas e participativas que despertam o interesse e incentivam o protagonismo do aluno. || Active, hands-on approaches that spark interest and put students at the center. || Approcci attivi e partecipativi che accendono l'interesse e rendono l'alunno protagonista.
+Abre portas para estudos e viagens à Itália || Opens doors to study and travel in Italy || Apre le porte a studi e viaggi in Italia
+Abrir menu || Open menu || Apri menu
+Abrir no Google Maps || Open in Google Maps || Apri in Google Maps
+Acolhimento de escola pequena, visão de escola grande. || The warmth of a small school, the vision of a big one. || L'accoglienza di una piccola scuola, la visione di una grande.
+Adaptação planejada, no tempo de cada criança. || A planned settling-in period, at each child's pace. || Un inserimento pianificato, con i tempi di ogni bambino.
+Agenda de hoje || Today's schedule || Agenda di oggi
+Agendar uma visita || Book a visit || Prenota una visita
+Agendar visita || Book a visit || Prenota una visita
+Agende uma visita e converse com a equipe. || Book a visit and meet our team. || Prenota una visita e parla con il nostro staff.
+Agende uma visita, conheça as salas e converse com a coordenação sobre a rotina das crianças. || Book a visit, see the classrooms and talk with our coordinators about the children's day. || Prenota una visita, scopri le aule e parla con la coordinazione della giornata dei bambini.
+Ainda não sei || Not sure yet || Non lo so ancora
+Alergias, dúvidas, melhor horário para visita. || Allergies, questions, best time to visit. || Allergie, domande, orario preferito per la visita.
+Alfabetização Diária || Alfabetização Diária (daily literacy) || Alfabetização Diária (alfabetizzazione quotidiana)
+Alimentação || Meals || Mensa
+Alternar modo claro e escuro || Switch between light and dark mode || Passa dalla modalità chiara a quella scura
+Ambiente acolhedor e estimulante onde as crianças desenvolvem habilidades sociais, cognitivas e motoras através de brincadeiras e atividades lúdicas. || A warm, stimulating setting where children build social, cognitive and motor skills through play. || Un ambiente accogliente e stimolante dove i bambini sviluppano abilità sociali, cognitive e motorie attraverso il gioco.
+Ambiente familiar || A family feel || Clima familiare
+Amplia oportunidades acadêmicas e profissionais || Widens academic and career opportunities || Amplia le opportunità di studio e di lavoro
+Aproxima da cultura, gastronomia e história italiana || Brings children closer to Italian culture, food and history || Avvicina alla cultura, alla cucina e alla storia italiana
+Aqui ele encontrou amor, afeto e muita alegria, além de se desenvolver da melhor forma, sendo criança. || Here he found love, affection and lots of joy, and he is growing in the best possible way: as a child. || Qui ha trovato amore, affetto e tanta gioia, e cresce nel modo migliore: da bambino.
+Aqui entraria a lista de documentos do aluno e do responsável financeiro. || The list of documents for the student and the paying parent would go here. || Qui andrebbe l'elenco dei documenti dell'alunno e del genitore intestatario.
+Aqui entrariam as datas, o prazo da rematrícula para famílias atuais e a abertura para novas famílias. || Dates would go here: the re-enrollment deadline for current families and the opening for new families. || Qui andrebbero le date: la scadenza per le reiscrizioni e l'apertura alle nuove famiglie.
+Arte, esporte e convivência. || Arts, sports and friendship. || Arte, sport e vita insieme.
+Artes || Arts || Arte
+As atividades extracurriculares enriquecem o desenvolvimento dos nossos alunos, promovendo habilidades artísticas, esportivas e culturais em parceria com profissionais especializados e espaços preparados. || After-school activities enrich our students' growth, building artistic, sporting and cultural skills with specialist instructors in dedicated spaces. || Le attività extrascolastiche arricchiscono la crescita dei nostri alunni e sviluppano abilità artistiche, sportive e culturali, con istruttori specializzati e spazi dedicati.
+Atendemos crianças a partir de 1 ano de idade na Educação Infantil, estendendo-se até o Ensino Fundamental. A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente. || We welcome children from age 1 in early childhood education through elementary school. Class placement follows the child's age on March 31, as required by Brazilian education law. || Accogliamo i bambini da 1 anno nella scuola dell'infanzia fino alla scuola primaria. La classe si definisce in base all'età al 31 marzo, come previsto dalla normativa brasiliana.
+Atividades || Activities || Attività
+Atividades de música, culinária e cultura italiana em todas as turmas. || Music, cooking and Italian culture activities in every class. || Attività di musica, cucina e cultura italiana in tutte le classi.
+Atividades extras || After-school activities || Attività extra
+Atividades lúdicas e sensoriais || Play-based and sensory activities || Attività ludiche e sensoriali
+Aulas de inglês e italiano desde cedo, preparando os alunos para um mundo bilíngue e multicultural. || English and Italian from an early age, preparing children for a bilingual, multicultural world. || Inglese e italiano fin da piccoli, per preparare i bambini a un mondo bilingue e multiculturale.
+Aulas de instrumentos, canto e desenvolvimento musical. || Instrument lessons, singing and musical growth. || Lezioni di strumento, canto e crescita musicale.
+Aumenta a autoconfiança e o foco || Builds self-confidence and focus || Rafforza fiducia in sé e concentrazione
+Aumenta a autoestima e o senso de responsabilidade || Builds self-esteem and responsibility || Rafforza autostima e senso di responsabilità
+Aumenta a confiança em interações globais || Builds confidence in a global world || Dà sicurezza nelle relazioni internazionali
+Bailarina em movimento sobre fundo escuro || Ballet dancer in motion against a dark background || Ballerina in movimento su sfondo scuro
+Balé || Ballet || Danza classica
+Bancários, Londrina – PR || Bancários, Londrina, Paraná, Brazil || Bancários, Londrina (Paraná, Brasile)
+Base sólida em leitura, escrita e matemática, com projetos que ligam o conteúdo à vida real e desenvolvem autonomia. || A strong foundation in reading, writing and math, with projects that connect lessons to real life and build independence. || Basi solide in lettura, scrittura e matematica, con progetti che collegano lo studio alla vita reale e sviluppano l'autonomia.
+Big Ben e o Parlamento de Londres ao entardecer || Big Ben and the Houses of Parliament in London at dusk || Il Big Ben e il Parlamento di Londra al tramonto
+Bola de futebol sob a chuteira, em um gramado || Soccer ball under a cleat on the grass || Pallone da calcio sotto una scarpetta, sul prato
+CEP 86062-030 || ZIP 86062-030 || CAP 86062-030
+Cada criança é conhecida pelo nome. || Every child is known by name. || Ogni bambino è conosciuto per nome.
+Central de dúvidas || Help center || Domande frequenti
+Ciao! || Ciao! || Ciao!
+Hello! || Hello! || Hello!
+Ciao, a presto! || Ciao, see you soon! || Ciao, a presto!
+Como funciona || How it works || Come funziona
+Como funciona o período de adaptação? || How does the settling-in period work? || Come funziona l'inserimento?
+Como peço uma declaração escolar ou outro documento? || How do I request a school letter or other document? || Come chiedo un certificato scolastico o un altro documento?
+Comunicado novo || New announcement || Nuova comunicazione
+Comunicados, agenda, boletim e segunda via de boletos, direto no celular. || Announcements, calendar, report cards and payment slips, right on your phone. || Comunicazioni, agenda, pagella e bollettini, direttamente sul telefono.
+Concentração, respeito e autocontrole. || Focus, respect and self-control. || Concentrazione, rispetto e autocontrollo.
+Confirmação de vaga, documentos e contrato. || Place confirmation, documents and contract. || Conferma del posto, documenti e contratto.
+Conhecer o ensino || Explore our programs || Scopri i percorsi
+Conheça a escola || Discover the school || Scopri la scuola
+Contato || Contact || Contatti
+Corpo, arte e convivência. || Movement, art and friendship. || Corpo, arte e vita insieme.
+Criança pequena brincando com uma câmera de brinquedo em uma sala colorida || Toddler playing with a toy camera in a colorful room || Bimbo piccolo che gioca con una macchina fotografica giocattolo in una stanza colorata
+Crianças desenhando juntas em uma mesa de sala de aula clara || Children drawing together at a table in a bright classroom || Bambini che disegnano insieme a un tavolo in un'aula luminosa
+Dados do responsável e da criança, pelo formulário abaixo. || Parent and child details, using the form below. || I dati del genitore e del bambino, con il modulo qui sotto.
+Desenvolve a concentração e a memória || Develops focus and memory || Sviluppa concentrazione e memoria
+Desenvolve disciplina, respeito e autocontrole || Develops discipline, respect and self-control || Sviluppa disciplina, rispetto e autocontrollo
+Desenvolve o raciocínio rápido e a tomada de decisão || Develops quick thinking and decision-making || Sviluppa rapidità di pensiero e capacità di decidere
+Desenvolvido por Daniel Matias || Built by Daniel Matias || Realizzato da Daniel Matias
+Desenvolvimento físico, trabalho em equipe e disciplina esportiva. || Fitness, teamwork and sportsmanship. || Crescita fisica, gioco di squadra e disciplina sportiva.
+Desenvolvimento integral || Whole-child development || Crescita globale
+Disciplina || Discipline || Disciplina
+Disciplina e concentração || Discipline and focus || Disciplina e concentrazione
+Disponível para testes por 30 dias || Available for testing for 30 days || Disponibile per i test per 30 giorni
+Do primeiro passo à alfabetização completa. || From first steps to confident reading. || Dai primi passi alla piena alfabetizzazione.
+Duas línguas, um mundo maior. || Two languages, a bigger world. || Due lingue, un mondo più grande.
+Dúvidas || FAQ || Domande
+Dúvidas frequentes || Frequently asked questions || Domande frequenti
+E-mail || Email || E-mail
+Educação Infantil || Early Childhood || Scuola dell'infanzia
+Educação Infantil (1 a 6 anos) || Early Childhood (ages 1–6) || Scuola dell'infanzia (1–6 anni)
+Educação Infantil (1 a 6 anos) e Ensino Fundamental (6 a 11 anos) na Escola Ítalo, em meio período, estendido ou integral. || Early Childhood (ages 1–6) and Elementary School (ages 6–11) at Escola Ítalo, with half-day, extended-day or full-day options. || Scuola dell'infanzia (1–6 anni) e primaria (6–11 anni) all'Escola Ítalo, a mezza giornata, orario prolungato o tempo pieno.
+Educação Infantil (1 a 6 anos) e Ensino Fundamental – anos iniciais (6 a 11 anos), com metodologia ativa, valores cristãos e atendimento em meio período, estendido ou integral. || Early Childhood (ages 1–6) and Elementary School, early years (ages 6–11), with active learning, Christian values and half-day, extended-day or full-day options. || Scuola dell'infanzia (1–6 anni) e primaria (6–11 anni), con didattica attiva, valori cristiani e frequenza a mezza giornata, orario prolungato o tempo pieno.
+Educação Infantil e Ensino Fundamental em Londrina || Early Childhood and Elementary School in Londrina, Brazil || Scuola dell'infanzia e primaria a Londrina, Brasile
+Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos e inglês e italiano desde cedo. || Early Childhood and Elementary School in Londrina, with Christian values and English and Italian from an early age. || Scuola dell'infanzia e primaria a Londrina, con valori cristiani e inglese e italiano fin da piccoli.
+Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos, metodologia ativa e inglês e italiano desde cedo. E uma escola que conversa com as famílias pelo celular. || Early Childhood and Elementary School in Londrina, with Christian values, active learning and English and Italian from an early age. And a school that keeps in touch with families right on their phones. || Scuola dell'infanzia e primaria a Londrina, con valori cristiani, didattica attiva e inglese e italiano fin da piccoli. E una scuola che dialoga con le famiglie dal telefono.
+Educação para a vida || Learning for life || Educare alla vita
+Educação para a vida, || Learning for life, || Educare alla vita,
+pronta para o futuro. || ready for the future. || pronti per il futuro.
+Ensino || Programs || Percorsi
+Ensino Fundamental || Elementary School || Scuola primaria
+Ensino Fundamental (6 a 11 anos) || Elementary School (ages 6–11) || Scuola primaria (6–11 anni)
+Ensino de línguas || Language learning || Lingue
+Ensina a lidar com vitórias e derrotas de forma saudável || Teaches children to handle winning and losing in a healthy way || Insegna a vivere vittorie e sconfitte in modo sano
+Enviar pré-matrícula || Send pre-registration || Invia la preiscrizione
+Erro 404 || Error 404 || Errore 404
+Escola de Educação Infantil e Ensino Fundamental em Londrina (PR), com valores cristãos, metodologia ativa e inglês e italiano desde cedo. || Early Childhood and Elementary School in Londrina, Paraná (Brazil), with Christian values, active learning and English and Italian from an early age. || Scuola dell'infanzia e primaria a Londrina, Paraná (Brasile), con valori cristiani, didattica attiva e inglese e italiano fin da piccoli.
+Escola Ítalo || Escola Ítalo || Escola Ítalo
+Escola Ítalo (modelo de demonstração) || Escola Ítalo (demo model) || Escola Ítalo (modello dimostrativo)
+Escola Ítalo, Educação para a vida: página inicial || Escola Ítalo, Learning for life: home page || Escola Ítalo, Educare alla vita: pagina iniziale
+Escolhemos a Ítalo por conta da maneira humana e acolhedora em que fomos recebidos! Nosso filho é uma criança feliz, que ama estar no ambiente da escola! || We chose Ítalo because of how kindly and warmly we were welcomed! Our son is a happy child who loves being at school! || Abbiamo scelto l'Ítalo per l'accoglienza calorosa e umana che abbiamo ricevuto! Nostro figlio è un bambino felice e adora stare a scuola!
+Estendido || Extended day || Orario prolungato
+Estimula a criatividade e a expressão emocional || Encourages creativity and emotional expression || Stimola creatività ed espressione delle emozioni
+Estimula o trabalho em equipe e a comunicação || Encourages teamwork and communication || Stimola il lavoro di squadra e la comunicazione
+Etapa || Stage || Livello
+Etapa de interesse || Program of interest || Livello di interesse
+Etapas de ensino || Our programs || I nostri percorsi
+Ex.: horário, alimentação, uniforme || E.g. schedule, meals, uniform || Es.: orari, mensa, divisa
+Expressão artística, postura e coordenação motora. || Artistic expression, posture and coordination. || Espressione artistica, postura e coordinazione.
+Expressão emocional e criatividade || Emotional expression and creativity || Espressione emotiva e creatività
+Facilita a aprendizagem de outras línguas latinas || Makes other Romance languages easier to learn || Facilita lo studio di altre lingue neolatine
+Facilita o acesso a conteúdos internacionais || Opens up international content || Facilita l'accesso a contenuti internazionali
+Falar com a escola pelo WhatsApp (abre em nova aba) || Message the school on WhatsApp (opens in a new tab) || Scrivi alla scuola su WhatsApp (si apre in una nuova scheda)
+Fale com a escola || Contact the school || Contatta la scuola
+Família || Family || Famiglia
+Famílias || Families || Famiglie
+Famílias e alunos || Families and students || Famiglie e alunni
+Fechar menu || Close menu || Chiudi menu
+Festa da família || Family party || Festa della famiglia
+Filtrar por assunto || Filter by topic || Filtra per argomento
+Formamos crianças com ética, fé e consciência moral, guiadas por ensinamentos católicos no dia a dia. || We raise children with ethics, faith and a moral compass, guided by Catholic teachings in daily life. || Formiamo bambini con etica, fede e coscienza morale, guidati ogni giorno dagli insegnamenti cattolici.
+Formulário de demonstração. || Demo form. || Modulo dimostrativo.
+Fortalecimento muscular e flexibilidade || Strength and flexibility || Forza muscolare e flessibilità
+Fotos de banco de imagens gratuito (Unsplash), usadas só como ilustração; da escola, apenas o logotipo. Trechos marcados como || Free stock photos (Unsplash), used for illustration only; the only school asset is the logo. Sections marked || Foto da archivio gratuito (Unsplash), solo a scopo illustrativo; della scuola c'è solo il logo. Le parti indicate come
+são exemplos. || are placeholders. || sono esempi.
+[a confirmar com a escola] || [to be confirmed by the school] || [da confermare con la scuola]
+Futebol || Soccer || Calcio
+Futebol e judô || Soccer and judo || Calcio e judo
+Garanta o primeiro contato. || Make the first contact. || Fai il primo passo.
+Girolhar (Salesianos) || Girolhar (Salesian method) || Girolhar (metodo salesiano)
+Infantil e Fundamental || Early Childhood and Elementary || Infanzia e primaria
+Inglês || English || Inglese
+Inglês 9h || English 9am || Inglese ore 9
+Inglês desde cedo || English from an early age || Inglese fin da piccoli
+Inglês e italiano desde cedo, música, balé, judô e futebol. || English and Italian from an early age, music, ballet, judo and soccer. || Inglese e italiano fin da piccoli, musica, danza classica, judo e calcio.
+Inglês e italiano desde cedo. || English and Italian from an early age. || Inglese e italiano fin da piccoli.
+Inglês e italiano fazem parte da rotina, com abordagem comunicativa, músicas, jogos e cultura. || English and Italian are part of everyday school life, through conversation, songs, games and culture. || Inglese e italiano fanno parte della routine, con approccio comunicativo, canzoni, giochi e cultura.
+Inglês e italiano no currículo || English and Italian in the curriculum || Inglese e italiano nel curricolo
+Iniciação à alfabetização || Early literacy || Avvio alla letto-scrittura
+Integral || Full day || Tempo pieno
+Ir para o conteúdo || Skip to content || Vai al contenuto
+Italiano || Italian || Italiano
+Italiano desde cedo || Italian from an early age || Italiano fin da piccoli
+Judô || Judo || Judo
+Leva dois minutos. A secretaria responde por telefone, WhatsApp ou e-mail, como você preferir. || It takes two minutes. The school office will get back to you by phone, WhatsApp or email, whichever you prefer. || Bastano due minuti. La segreteria risponde per telefono, WhatsApp o e-mail, come preferisci.
+Língua e cultura italiana desde cedo. || Italian language and culture from an early age. || Lingua e cultura italiana fin da piccoli.
+Línguas || Languages || Lingue
+Línguas desde cedo || Languages from an early age || Lingue fin da piccoli
+Línguas e atividades || Languages and activities || Lingue e attività
+Manhã || Morning || Mattina
+Mariana C. || Mariana C. || Mariana C.
+Material Sistema COC de Ensino || Sistema COC learning materials || Materiale Sistema COC
+Material didático || Learning materials || Materiale didattico
+Material didático completo, com tecnologia integrada, que potencializa o aprendizado, promove autonomia e prepara o aluno para os desafios acadêmicos. || Complete learning materials with built-in technology that boost learning, build independence and prepare students for academic challenges. || Materiale didattico completo, con tecnologia integrata, che potenzia l'apprendimento, promuove l'autonomia e prepara alle sfide scolastiche.
+Matrícula e ingresso || Enrollment and admission || Iscrizione e ammissione
+Matrículas || Enrollment || Iscrizioni
+Matrículas 2027 || 2027 Enrollment || Iscrizioni 2027
+Matrículas abertas || Enrollment open || Iscrizioni aperte
+Meio período || Half day || Mezza giornata
+Meio período, estendido e integral || Half day, extended day and full day || Mezza giornata, orario prolungato e tempo pieno
+Melhor período || Best time || Fascia oraria preferita
+Melhora a cognição e o foco mental || Sharpens thinking and focus || Migliora le capacità cognitive e la concentrazione
+Melhora a coordenação motora e o raciocínio lógico || Improves coordination and logical thinking || Migliora coordinazione e ragionamento logico
+Melhora a memória e as habilidades cognitivas || Improves memory and thinking skills || Migliora memoria e abilità cognitive
+Melhora da postura e equilíbrio || Better posture and balance || Migliora postura ed equilibrio
+Melhora o condicionamento físico e a coordenação motora || Improves fitness and coordination || Migliora forma fisica e coordinazione
+Menina lendo um livro infantil à mesa || Girl reading a children's book at a table || Bambina che legge un libro illustrato al tavolo
+Menino concentrado escrevendo em um caderno || Boy concentrating as he writes in a notebook || Bambino concentrato che scrive su un quaderno
+Mensagem || Message || Messaggio
+Metodologia ativa e humanizada || Active, people-centered teaching || Didattica attiva e umana
+Metodologia lúdica que estimula a curiosidade, a imaginação e o desenvolvimento integral das crianças. || A play-based method that sparks curiosity, imagination and whole-child development. || Un metodo ludico che stimola curiosità, immaginazione e crescita globale dei bambini.
+Modalidade || Schedule || Frequenza
+Modalidades || Schedules || Frequenze
+Modelo de demonstração criado por Daniel Matias || Demo model created by Daniel Matias || Modello dimostrativo creato da Daniel Matias
+Modelo de demonstração criado por Daniel Matias, em análise pela escola. || Demo model created by Daniel Matias, under review by the school. || Modello dimostrativo creato da Daniel Matias, in valutazione da parte della scuola.
+Modo claro / escuro || Light / dark mode || Modalità chiara / scura
+Mostrar mapa || Show map || Mostra mappa
+Mudar para modo escuro || Switch to dark mode || Passa alla modalità scura
+Mudar para modo claro || Switch to light mode || Passa alla modalità chiara
+Métodos comunicativos que integram fala, compreensão auditiva, leitura e escrita, com jogos, músicas e conversas reais, adaptados à idade. || Communicative methods that combine speaking, listening, reading and writing through games, songs and real conversations, adapted to each age. || Metodi comunicativi che integrano parlato, ascolto, lettura e scrittura con giochi, canzoni e conversazioni reali, adatti a ogni età.
+Música || Music || Musica
+Música 14h || Music 2pm || Musica ore 14
+Música e balé || Music and ballet || Musica e danza
+Música, balé, judô, futebol, inglês e italiano, em parceria com profissionais especializados e espaços preparados. Dias, horários e valores de cada atividade: || Music, ballet, judo, soccer, English and Italian, taught by specialist instructors in dedicated spaces. Days, times and fees for each activity: || Musica, danza classica, judo, calcio, inglese e italiano, con istruttori specializzati e spazi dedicati. Giorni, orari e costi di ogni attività:
+Na versão final, o calendário (reuniões, eventos e feriados) ficaria publicado no site e na área dos pais. || In the final version, the school calendar (meetings, events and holidays) would be published on the website and in the parent portal. || Nella versione finale, il calendario (riunioni, eventi e festività) sarebbe pubblicato sul sito e nell'area genitori.
+Na versão final, o pedido poderia ser feito online, com número de protocolo e acompanhamento do andamento. || In the final version, requests could be made online, with a reference number and status tracking. || Nella versione finale, la richiesta si potrebbe fare online, con numero di protocollo e stato della pratica.
+Nada é enviado nem guardado. Na versão real, os dados vão para o banco da escola, com consentimento LGPD. || Nothing is sent or stored. In the real version, data would go to the school's database with consent under Brazil's data protection law (LGPD). || Nulla viene inviato né salvato. Nella versione reale, i dati andrebbero al database della scuola, con il consenso previsto dalla legge brasiliana sulla privacy (LGPD).
+Nenhuma dúvida encontrada. || No questions found. || Nessuna domanda trovata.
+Nome completo || Full name || Nome e cognome
+Nome da criança || Child's name || Nome del bambino
+Nossa escola adota uma proposta que combina diferentes abordagens pedagógicas, centradas no desenvolvimento integral da criança. Valorizamos a curiosidade, a criatividade e o aprendizado significativo, utilizando metodologias ativas, projetos interdisciplinares e experiências que estimulam a autonomia, a responsabilidade e o protagonismo dos alunos. || Our approach combines different teaching methods centered on whole-child development. We value curiosity, creativity and meaningful learning, using active methods, cross-curricular projects and experiences that build independence, responsibility and student ownership. || La nostra proposta unisce diversi approcci didattici centrati sulla crescita globale del bambino. Valorizziamo curiosità, creatività e apprendimento significativo, con metodologie attive, progetti interdisciplinari ed esperienze che stimolano autonomia, responsabilità e protagonismo degli alunni.
+O Ensino Fundamental utiliza o Sistema COC de Ensino: material didático completo, com tecnologia integrada, que potencializa o aprendizado, promove autonomia e prepara o aluno para os desafios acadêmicos. || Elementary School uses Sistema COC: complete learning materials with built-in technology that boost learning, build independence and prepare students for academic challenges. || La scuola primaria usa il Sistema COC: materiale didattico completo, con tecnologia integrata, che potenzia l'apprendimento, promuove l'autonomia e prepara alle sfide scolastiche.
+O endereço pode ter mudado neste modelo de demonstração. || The address may have changed in this demo model. || L'indirizzo potrebbe essere cambiato in questo modello dimostrativo.
+O horário que cabe na rotina da família. || A schedule that fits your family's routine. || L'orario adatto alla routine della famiglia.
+O italiano está presente nas raízes de muitas famílias do sul do Brasil, nos sobrenomes, na cultura e nas tradições que ajudaram a construir nossa região. Na Escola Ítalo, o italiano faz parte da identidade da escola e da formação de cada aluno. || Italian runs deep in many families in southern Brazil: in surnames, culture and the traditions that helped build our region. At Escola Ítalo, Italian is part of who we are and of every child's education. || L'italiano è nelle radici di tante famiglie del Sud del Brasile: nei cognomi, nella cultura e nelle tradizioni che hanno costruito la nostra regione. All'Escola Ítalo l'italiano fa parte dell'identità della scuola e della formazione di ogni alunno.
+O mapa só carrega quando você pedir (mais rápido e sem rastreamento). || The map only loads when you ask (faster, and no tracking). || La mappa si carica solo quando lo chiedi (più veloce e senza tracciamento).
+O período de adaptação é planejado de acordo com as particularidades de cada criança, respeitando seu tempo e seu modo de se ajustar à nova rotina. Em muitos casos, essa adaptação ocorre de forma gradativa, garantindo segurança emocional e bem-estar. || The settling-in period is planned around each child, respecting their pace and the way they adjust to a new routine. It is often gradual, so children feel secure and happy. || L'inserimento è pensato sulle caratteristiche di ogni bambino, nel rispetto dei suoi tempi e del suo modo di adattarsi alla nuova routine. Spesso avviene in modo graduale, per garantire serenità e benessere.
+O que dizem as famílias. || What families say. || Cosa dicono le famiglie.
+Oferecemos três modalidades de atendimento: Meio Período (turno da manhã ou da tarde), Estendido (turno principal acrescido de parte do contraturno) e Integral (permanência durante todo o dia, incluindo refeições e atividades extras). Os horários são organizados para atender às necessidades das famílias e ao bem-estar das crianças. || We offer three schedules: Half Day (morning or afternoon), Extended Day (main session plus part of the other half of the day) and Full Day (all day, including meals and after-school activities). Times are designed around families' needs and children's well-being. || Offriamo tre formule: Mezza giornata (mattina o pomeriggio), Orario prolungato (turno principale più parte dell'altro turno) e Tempo pieno (tutto il giorno, con pasti e attività extra). Gli orari sono pensati per le esigenze delle famiglie e il benessere dei bambini.
+Onde encontro o calendário escolar? || Where can I find the school calendar? || Dove trovo il calendario scolastico?
+Onde estamos || Where we are || Dove siamo
+Os valores por etapa e modalidade são informados pela secretaria. || Fees by program and schedule are provided by the school office. || Le rette per livello e frequenza sono comunicate dalla segreteria.
+Paola Y. || Paola Y. || Paola Y.
+Dayane K. || Dayane K. || Dayane K.
+Partitura aberta sobre o teclado de um piano || Sheet music open on a piano keyboard || Spartito aperto sulla tastiera di un pianoforte
+Passeio pedagógico || School field trip || Uscita didattica
+Passo a passo da matrícula 2027, dúvidas frequentes e pré-matrícula online da Escola Ítalo. || Step-by-step 2027 enrollment, FAQs and online pre-registration at Escola Ítalo. || Iscrizioni 2027 passo dopo passo, domande frequenti e preiscrizione online all'Escola Ítalo.
+Pedido registrado (simulação). Nada foi enviado. || Request recorded (simulation). Nothing was sent. || Richiesta registrata (simulazione). Non è stato inviato nulla.
+Pedir visita || Request a visit || Chiedi una visita
+Permanência durante todo o dia, incluindo refeições e atividades extras. || All day at school, including meals and after-school activities. || Tutto il giorno a scuola, con pasti e attività extra.
+Perguntas frequentes da Escola Ítalo, com busca e filtro por assunto. || Escola Ítalo FAQs, with search and topic filters. || Domande frequenti dell'Escola Ítalo, con ricerca e filtro per argomento.
+Pesquisar dúvidas || Search questions || Cerca tra le domande
+Pesquise por palavra ou filtre por assunto. || Search by keyword or filter by topic. || Cerca per parola o filtra per argomento.
+Ponte de Rialto e gôndola em Veneza, Itália || Rialto Bridge and a gondola in Venice, Italy || Il Ponte di Rialto e una gondola a Venezia
+Por que a Ítalo || Why Ítalo || Perché l'Ítalo
+Portal seguro para famílias || Secure family portal || Portale sicuro per le famiglie
+Posso visitar a escola antes de decidir? || Can I visit before deciding? || Posso visitare la scuola prima di decidere?
+Praticante de arte marcial em posição de guarda ao pôr do sol || Martial artist in a guard stance at sunset || Atleta di arti marziali in guardia al tramonto
+Principal || Main || Principale
+Programa completo com metodologia exclusiva para cada idade. || A complete program with a dedicated method for each age. || Un programma completo con un metodo dedicato a ogni età.
+Projetos interdisciplinares || Cross-curricular projects || Progetti interdisciplinari
+Promove socialização e trabalho em equipe || Encourages friendship and teamwork || Favorisce socializzazione e lavoro di squadra
+Proposta em análise pela escola || Proposal under review by the school || Proposta in valutazione da parte della scuola
+Proposta pedagógica e materiais || Teaching approach and materials || Proposta didattica e materiali
+Proposta prática e estruturada que favorece a aquisição da leitura e escrita de forma natural e contínua. || A hands-on, structured program that helps children learn to read and write naturally and steadily. || Un percorso pratico e strutturato che favorisce la lettura e la scrittura in modo naturale e continuo.
+Pré-matrícula || Pre-registration || Preiscrizione
+Pré-matrícula 2027 || 2027 pre-registration || Preiscrizione 2027
+Pré-matrícula online || Online pre-registration || Preiscrizione online
+Pré-matrícula registrada (simulação). Na versão real, a secretaria recebe um aviso na hora. || Pre-registration recorded (simulation). In the real version, the school office is notified right away. || Preiscrizione registrata (simulazione). Nella versione reale, la segreteria riceve subito un avviso.
+Página não encontrada || Page not found || Pagina non trovata
+Página não encontrada neste protótipo. || Page not found in this prototype. || Pagina non trovata in questo prototipo.
+Página não encontrada. || Page not found. || Pagina non trovata.
+Quais atividades extras a escola oferece? || What after-school activities do you offer? || Quali attività extra offre la scuola?
+Quais documentos preciso para a matrícula? || What documents do I need to enroll? || Quali documenti servono per l'iscrizione?
+Quais materiais e metodologias a Educação Infantil utiliza? || What materials and methods are used in Early Childhood? || Quali materiali e metodi usa la scuola dell'infanzia?
+Quais são as modalidades e horários disponíveis? || What schedules and times are available? || Quali formule e orari sono disponibili?
+Qual material didático o Ensino Fundamental utiliza? || What learning materials does Elementary School use? || Quale materiale didattico usa la scuola primaria?
+Qual é a proposta pedagógica da escola? || What is the school's teaching approach? || Qual è la proposta didattica della scuola?
+Quando começam as matrículas e rematrículas para 2027? || When do 2027 enrollment and re-enrollment start? || Quando iniziano iscrizioni e reiscrizioni per il 2027?
+Quanto custa a mensalidade e quais taxas existem? || How much is tuition, and are there other fees? || Quanto costa la retta e ci sono altri costi?
+Quatro passos. || Four steps. || Quattro passi.
+Quatro pilares guiam o dia a dia, do berçário ao 5º ano. || Four pillars guide every day, from nursery to grade 5. || Quattro pilastri guidano ogni giornata, dal nido alla quinta.
+R. Dep. Fernando Ferrari, 506 || R. Dep. Fernando Ferrari, 506 || R. Dep. Fernando Ferrari, 506
+Respostas rápidas. || Quick answers. || Risposte rapide.
+Resposta em horário escolar || Replies during school hours || Risposta in orario scolastico
+Retorno da secretaria || The school office gets back to you || Risposta della segreteria
+Rotina e horários || Daily routine and schedule || Routine e orari
+Seg. a sex., 7h às 18h30 || Mon–Fri, 7am to 6:30pm || Lun–ven, 7:00–18:30
+Seu nome || Your name || Il tuo nome
+Seções || Sections || Sezioni
+Selecione || Select || Seleziona
+Sim. As famílias podem optar por contratar as refeições oferecidas pela escola, elaboradas por nutricionista e preparadas em nossa própria cozinha, ou enviar a alimentação de casa. Em ambos os casos, levamos em consideração restrições alimentares, alergias e necessidades específicas mediante comunicação prévia. || Yes. Families can choose school meals, planned by a nutritionist and cooked in our own kitchen, or send food from home. Either way, we take dietary restrictions, allergies and special needs into account when told in advance. || Sì. Le famiglie possono scegliere i pasti della scuola, studiati da una nutrizionista e preparati nella nostra cucina, oppure portarli da casa. In entrambi i casi teniamo conto di restrizioni, allergie ed esigenze particolari, se comunicate in anticipo.
+Sim. Nossa proposta pedagógica é permeada por valores confessionais católicos, cultivando princípios como respeito, solidariedade, compaixão e justiça. As práticas de fé e espiritualidade são vividas de forma integrada ao cotidiano escolar, favorecendo a formação humana e ética dos alunos. || Yes. Catholic values run through our approach, nurturing respect, solidarity, compassion and justice. Faith and spirituality are part of everyday school life, supporting students' human and ethical growth. || Sì. La nostra proposta è ispirata ai valori cattolici e coltiva rispetto, solidarietà, compassione e giustizia. Fede e spiritualità sono vissute nella quotidianità scolastica e sostengono la crescita umana ed etica degli alunni.
+Sim. Você pode agendar uma visita pelo telefone, pelo WhatsApp ou pelo formulário de agendamento da página Fale conosco. O atendimento é de segunda a sexta, das 7h às 18h30. || Yes. You can book a visit by phone, on WhatsApp or with the booking form on our Contact page. We're open Monday to Friday, 7am to 6:30pm. || Sì. Puoi prenotare una visita per telefono, su WhatsApp o con il modulo nella pagina Contatti. Siamo aperti dal lunedì al venerdì, dalle 7:00 alle 18:30.
+Sistema COC de Ensino || Sistema COC || Sistema COC
+Sobre matrícula e ingresso. || About enrollment and admission. || Su iscrizione e ammissione.
+Sábado, das 9h às 12h, com apresentações das turmas e café colaborativo. || Saturday, 9am to noon, with class performances and a potluck breakfast. || Sabato, dalle 9 alle 12, con spettacoli delle classi e colazione condivisa.
+sábado || Saturday || sabato
+Tanto faz || No preference || Indifferente
+Tarde || Afternoon || Pomeriggio
+Telefone || Phone || Telefono
+Telefone / WhatsApp || Phone / WhatsApp || Telefono / WhatsApp
+Telefone, WhatsApp, e-mail e agendamento de visita da Escola Ítalo. || Phone, WhatsApp, email and visit booking for Escola Ítalo. || Telefono, WhatsApp, e-mail e prenotazione visite dell'Escola Ítalo.
+Telefone, WhatsApp, e-mail ou formulário. Se preferir, agende uma visita. || Phone, WhatsApp, email or form. Or book a visit. || Telefono, WhatsApp, e-mail o modulo. Se preferisci, prenota una visita.
+Treinos progressivos focados em fundamentos técnicos (passe, chute, drible), táticos (posicionamento, estratégia) e físicos (resistência, agilidade), adaptados por faixa etária e nível de habilidade. || Progressive training in technique (passing, shooting, dribbling), tactics (positioning, strategy) and fitness (endurance, agility), adapted by age group and skill level. || Allenamenti progressivi su tecnica (passaggio, tiro, dribbling), tattica (posizione, strategia) e preparazione fisica (resistenza, agilità), adattati per età e livello.
+Três crianças sorrindo sentadas lado a lado || Three smiling children sitting side by side || Tre bambini sorridenti seduti uno accanto all'altro
+Tudo da vida escolar, num só lugar. || All of school life, in one place. || Tutta la vita scolastica, in un solo posto.
+Turmas definidas pela idade em 31 de março, com material didático reconhecido e acompanhamento próximo. || Classes set by age on March 31, with well-known learning materials and close follow-up. || Classi in base all'età al 31 marzo, con materiale didattico riconosciuto e un accompagnamento attento.
+Turno || Session || Turno
+Turno da manhã ou da tarde. || Morning or afternoon session. || Turno del mattino o del pomeriggio.
+Turno principal acrescido de parte do contraturno. || Main session plus part of the other half of the day. || Turno principale più parte dell'altro turno.
+Um acesso para as famílias e outro para a equipe. Cada perfil vê só o que precisa, com senha individual e verificação em duas etapas para a equipe. || One entrance for families and one for staff. Each role sees only what it needs, with personal passwords and two-step verification for staff. || Un accesso per le famiglie e uno per il personale. Ogni ruolo vede solo ciò che serve, con password personale e verifica in due passaggi per il personale.
+Um espaço acolhedor, com escuta ativa, presença próxima das famílias e atenção individualizada. || A welcoming place with active listening, close ties with families and individual attention. || Uno spazio accogliente, con ascolto attivo, vicinanza alle famiglie e attenzione individuale.
+Um passo a passo simples, da visita à adaptação. Faça a pré-matrícula online e a secretaria retorna com a disponibilidade de vaga. || A simple path, from your visit to settling in. Pre-register online and the school office will let you know about availability. || Un percorso semplice, dalla visita all'inserimento. Fai la preiscrizione online e la segreteria ti farà sapere se c'è posto.
+Valores cristãos || Christian values || Valori cristiani
+Valores e fé || Values and faith || Valori e fede
+Venha conhecer a Ítalo de perto. || Come and see Ítalo for yourself. || Vieni a conoscere l'Ítalo da vicino.
+Venha conhecer. || Come and visit. || Vieni a trovarci.
+Ver a demonstração do portal || See the portal demo || Guarda la demo del portale
+Ver todas as dúvidas || See all questions || Vedi tutte le domande
+Ver detalhes || See details || Vedi dettagli
+Voltar ao início || Back to home || Torna alla home
+Você está em || You are in || Ti trovi in
+WhatsApp || WhatsApp || WhatsApp
+anos iniciais || early years || primi anni
+anos: Infantil e Fundamental || years old: Early Childhood and Elementary || anni: infanzia e primaria
+famílias confiam na Ítalo || families trust Ítalo || famiglie si fidano dell'Ítalo
+línguas desde cedo: inglês e italiano || languages from an early age: English and Italian || lingue fin da piccoli: inglese e italiano
+mãe de aluno do C1 || mother of a C1 student || mamma di un alunno della C1
+mãe de aluno do C2 || mother of a C2 student || mamma di un alunno della C2
+© 2026 Daniel Matias da Silva. Todos os direitos reservados. Reprodução ou uso sem autorização proibidos. || © 2026 Daniel Matias da Silva. All rights reserved. Reproduction or use without permission is prohibited. || © 2026 Daniel Matias da Silva. Tutti i diritti riservati. Vietati la riproduzione o l'uso senza autorizzazione.
+Preencha este campo. || Please fill in this field. || Compila questo campo.
+Confira o e-mail. || Please check the email address. || Controlla l'indirizzo e-mail.
+Informe o número com DDD. || Please include the area code. || Inserisci il numero con il prefisso.
+Mapa com a localização da Escola Ítalo, Londrina || Map showing Escola Ítalo's location in Londrina || Mappa con la posizione dell'Escola Ítalo a Londrina
+modelo de demonstração || demo model || modello dimostrativo

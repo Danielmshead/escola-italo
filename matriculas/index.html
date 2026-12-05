@@ -2,37 +2,41 @@
 
 <!doctype html>
 <!-- Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. -->
-<html lang="pt-BR">
+<html lang="pt-BR" data-lang="pt" data-i18n="static">
 <head>
 
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; manifest-src 'self'; connect-src 'none'; frame-src https://www.openstreetmap.org; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Matrículas 2027 · Escola Ítalo (protótipo)</title>
+<title>Matrículas 2027 · Escola Ítalo (modelo de demonstração)</title>
 <meta name="author" content="Daniel Matias da Silva">
 <meta name="copyright" content="© 2026 Daniel Matias da Silva. Todos os direitos reservados.">
-<meta name="description" content="Passo a passo da matrícula 2027, perguntas frequentes e formulário de pré-matrícula da Escola Ítalo.">
+<meta name="description" content="Passo a passo da matrícula 2027, dúvidas frequentes e pré-matrícula online da Escola Ítalo.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f7f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060b09" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://danielmshead.github.io/escola-italo/matriculas/">
-<meta name="theme-color" content="#0b3d2a">
+<link rel="alternate" hreflang="pt-BR" href="https://danielmshead.github.io/escola-italo/matriculas/" data-rel="../matriculas/">
+<link rel="alternate" hreflang="en" href="https://danielmshead.github.io/escola-italo/en/matriculas/" data-rel="../en/matriculas/">
+<link rel="alternate" hreflang="it" href="https://danielmshead.github.io/escola-italo/it/matriculas/" data-rel="../it/matriculas/">
+<link rel="alternate" hreflang="x-default" href="https://danielmshead.github.io/escola-italo/matriculas/">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Escola Ítalo · protótipo de demonstração">
+<meta property="og:site_name" content="Escola Ítalo · modelo de demonstração">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Matrículas 2027 · Escola Ítalo">
-<meta property="og:description" content="Passo a passo da matrícula 2027, perguntas frequentes e formulário de pré-matrícula da Escola Ítalo.">
+<meta property="og:description" content="Passo a passo da matrícula 2027, dúvidas frequentes e pré-matrícula online da Escola Ítalo.">
 <meta property="og:url" content="https://danielmshead.github.io/escola-italo/matriculas/">
 <meta property="og:image" content="https://danielmshead.github.io/escola-italo/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Escola Ítalo, Educação Infantil e Ensino Fundamental em Londrina – protótipo de site">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=a3c4c798">
-<script src="../assets/js/init.js"></script>
+<link rel="stylesheet" href="../assets/css/site.css?v=b64fd518">
+<script src="../assets/js/init.js?v=b64fd518"></script>
 
 <script type="application/ld+json">
 {
@@ -76,239 +80,176 @@
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>Modelo de demonstração criado por Daniel Matias · Proposta em análise pela escola · Disponível para testes por 30 dias</div>
-<header class="nav" id="top">
+<header class="nav" id="top" data-nav>
   <div class="wrap nav-in">
     <a class="brand" href="../" aria-label="Escola Ítalo, Educação para a vida: página inicial">
-      <img src="../assets/img/logo.svg" alt="" width="58" height="47">
+      <span class="brand-logo"><img src="../assets/img/logo.svg" alt="" width="34" height="28"></span>
       <span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
     <nav id="menu" class="menu" aria-label="Principal">
       <ul class="menu-list">
+        <li><a href="../">Início</a></li>
         <li><a href="../ensino/">Ensino</a></li>
-        <li><a href="../atividades/">Línguas e atividades</a></li>
-        <li><a href="../estrutura/">Estrutura</a></li>
-        <li><a href="../matriculas/" aria-current="page">Matrículas 2027</a></li>
+        <li><a href="../atividades/">Atividades</a></li>
+        <li><a href="../matriculas/" aria-current="page">Matrículas</a></li>
         <li><a href="../ajuda/">Dúvidas</a></li>
         <li><a href="../contato/">Contato</a></li>
       </ul>
       <div class="menu-cta">
-        <a class="nav-portal" href="../portal/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Portal</a>
-        <a class="btn btn-red btn-sm" href="../contato/#visita">Agendar visita</a>
+        <div class="lang-sw lang-sw-menu" role="group" aria-label="Idioma · Language · Lingua"><a href="../matriculas/" hreflang="pt-BR" lang="pt-BR" data-lang-to="pt" title="Português" aria-current="true"><span class="sr">Português</span><span aria-hidden="true">PT</span></a><a href="../en/matriculas/" hreflang="en" lang="en" data-lang-to="en" title="English"><span class="sr">English</span><span aria-hidden="true">EN</span></a><a href="../it/matriculas/" hreflang="it" lang="it" data-lang-to="it" title="Italiano"><span class="sr">Italiano</span><span aria-hidden="true">IT</span></a></div>
+        <a class="btn btn-ghost" href="../entrar/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Entrar no portal</a>
+        <a class="btn btn-primary" href="../contato/#visita">Agendar visita</a>
       </div>
     </nav>
+    <div class="nav-actions">
+      <div class="lang-sw" role="group" aria-label="Idioma · Language · Lingua"><a href="../matriculas/" hreflang="pt-BR" lang="pt-BR" data-lang-to="pt" title="Português" aria-current="true"><span class="sr">Português</span><span aria-hidden="true">PT</span></a><a href="../en/matriculas/" hreflang="en" lang="en" data-lang-to="en" title="English"><span class="sr">English</span><span aria-hidden="true">EN</span></a><a href="../it/matriculas/" hreflang="it" lang="it" data-lang-to="it" title="Italiano"><span class="sr">Italiano</span><span aria-hidden="true">IT</span></a></div><button class="icon-btn season-toggle" type="button" data-season-toggle aria-pressed="true" aria-label="Decorações de época" title="Decorações de época"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-spark"/></svg></button><button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Alternar modo claro e escuro" title="Modo claro / escuro"><svg class="ic i-sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg><svg class="ic i-moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg></button>
+      <a class="btn btn-ghost btn-sm nav-portal" href="../entrar/"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Entrar</a>
+      <a class="btn btn-primary btn-sm nav-portal" href="../contato/#visita">Agendar visita</a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic i-menu" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="ic i-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+    </div>
   </div>
-  <div class="tricolore" aria-hidden="true"><i></i><i></i><i></i></div>
 </header>
 
 <main id="conteudo">
 
-<section class="page-head has-photo">
-  <div class="wrap ph-in">
-    <div class="ph-copy">
-      <nav class="crumb" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">/</span> <span>Matrículas 2027</span></nav>
-      <p class="kicker"><span class="hello" lang="it">Benvenuti!</span> Matrículas 2027</p>
-      <h1>Faça parte da família Ítalo</h1>
-      <p class="lead">Acompanhe o passo a passo, tire suas dúvidas e envie sua pré-matrícula em poucos minutos.</p>
+
+
+<section class="page-hero">
+  <div class="tech-bg" aria-hidden="true"><span class="glow-a"></span></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Você está em"><a href="../">Início</a><span aria-hidden="true">/</span><span>Matrículas 2027</span></nav>
+    <h1>Matrículas 2027</h1>
+    <p class="lead">Um passo a passo simples, da visita à adaptação. Faça a pré-matrícula online e a secretaria retorna com a disponibilidade de vaga.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Como funciona</span><h2 class="h-sec">Quatro passos.</h2></div>
+    <ol class="steps">
+      <li class="reveal"><strong>Conheça a escola</strong><span>Agende uma visita e converse com a equipe.</span></li>
+      <li class="reveal"><strong>Pré-matrícula online</strong><span>Dados do responsável e da criança, pelo formulário abaixo.</span></li>
+      <li class="reveal"><strong>Retorno da secretaria</strong><span>Confirmação de vaga, documentos e contrato. <mark class="ph">[a confirmar com a escola]</mark></span></li>
+      <li class="reveal"><strong>Boas-vindas</strong><span>Adaptação planejada, no tempo de cada criança.</span></li>
+    </ol>
+  </div>
+</section>
+<section class="sec sec-alt" id="pre-matricula">
+  <div class="wrap split">
+    <div class="prose reveal">
+      <span class="eyebrow">Pré-matrícula</span>
+      <h2 class="h-sec">Garanta o primeiro contato.</h2>
+      <p>Leva dois minutos. A secretaria responde por telefone, WhatsApp ou e-mail, como você preferir.</p>
+      <div class="notice warn"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span><strong>Formulário de demonstração.</strong> Nada é enviado nem guardado. Na versão real, os dados vão para o banco da escola, com consentimento LGPD.</span></div>
+      <div class="photo-frame"><img src="../assets/img/s/leitura.webp" srcset="../assets/img/s/leitura-sm.webp 640w, ../assets/img/s/leitura.webp 1000w" sizes="(min-width: 960px) 46vw, 92vw" width="1000" height="667" alt="Menina lendo um livro infantil à mesa" loading="lazy" decoding="async"></div>
     </div>
-    <div class="ph-photo"><img src="../assets/img/letra.webp" srcset="../assets/img/letra-sm.webp 480w, ../assets/img/letra.webp 900w" sizes="(min-width: 980px) 36vw, 92vw" width="900" height="505" alt="Criança de costas montando a primeira letra do nome, com a placa “A primeira letra do meu nome”" fetchpriority="high"></div>
+    <form class="form card reveal" id="form-prematricula" data-demo-form novalidate>
+      <h3>Responsável</h3>
+      <div class="field" data-field>
+  <label for="pm-nome">Nome completo</label>
+  <input id="pm-nome" name="pm-nome" type="text" autocomplete="name" required aria-describedby="pm-nome-err" >
+  <small id="pm-nome-err" class="err" role="alert"></small>
+</div>
+      <div class="row2"><div class="field" data-field>
+  <label for="pm-email">E-mail</label>
+  <input id="pm-email" name="pm-email" type="email" autocomplete="email" required aria-describedby="pm-email-err" >
+  <small id="pm-email-err" class="err" role="alert"></small>
+</div><div class="field" data-field>
+  <label for="pm-fone">Telefone / WhatsApp</label>
+  <input id="pm-fone" name="pm-fone" type="tel" autocomplete="tel" required aria-describedby="pm-fone-err" >
+  <small id="pm-fone-err" class="err" role="alert"></small>
+</div></div>
+      <h3>Criança</h3>
+      <div class="field" data-field>
+  <label for="pm-crianca">Nome da criança</label>
+  <input id="pm-crianca" name="pm-crianca" type="text" required aria-describedby="pm-crianca-err" >
+  <small id="pm-crianca-err" class="err" role="alert"></small>
+</div>
+      <div class="row2"><div class="field" data-field>
+  <label for="pm-nasc">Data de nascimento</label>
+  <input id="pm-nasc" name="pm-nasc" type="date" required aria-describedby="pm-nasc-err" >
+  <small id="pm-nasc-err" class="err" role="alert"></small>
+</div><div class="field" data-field>
+  <label for="pm-etapa">Etapa</label>
+  <select id="pm-etapa" name="pm-etapa" required aria-describedby="pm-etapa-err"><option value="">Selecione</option><option>Educação Infantil (1 a 6 anos)</option><option>Ensino Fundamental (6 a 11 anos)</option></select>
+  <small id="pm-etapa-err" class="err" role="alert"></small>
+</div></div>
+      <div class="field" data-field>
+  <label for="pm-modalidade">Modalidade</label>
+  <select id="pm-modalidade" name="pm-modalidade" required aria-describedby="pm-modalidade-err"><option value="">Selecione</option><option>Meio período</option><option>Estendido</option><option>Integral</option><option>Ainda não sei</option></select>
+  <small id="pm-modalidade-err" class="err" role="alert"></small>
+</div>
+      <div class="field" data-field>
+  <label for="pm-msg">Mensagem <span class="muted">(opcional)</span></label>
+  <textarea id="pm-msg" name="pm-msg" rows="5" aria-describedby="pm-msg-err pm-msg-hint"></textarea><small id="pm-msg-hint" class="hint">Alergias, dúvidas, melhor horário para visita.</small>
+  <small id="pm-msg-err" class="err" role="alert"></small>
+</div>
+      <button class="btn btn-primary" type="submit">Enviar pré-matrícula <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-send"/></svg></button>
+      <div class="notice" data-ok hidden role="status"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Pré-matrícula registrada (simulação). Na versão real, a secretaria recebe um aviso na hora.</span></div>
+    </form>
   </div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <p class="kicker center">Passo a passo</p>
-    <h2 class="center">Como funciona a matrícula</h2>
-    <p class="center sub">Fluxo de exemplo para a demonstração. <mark class="ph">[etapas e prazos a confirmar com a escola]</mark></p>
-    <ol class="steps">
-      <li><span class="n">1</span><h3>Conheça a escola</h3><p>Agende uma visita e converse com a equipe.</p><a class="link-arrow" href="../contato/#visita">Agendar visita <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="n">2</span><h3>Pré-matrícula online</h3><p>Preencha o formulário abaixo com os dados do responsável e da criança.</p><a class="link-arrow" href="#pre-matricula">Ir para o formulário <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="n">3</span><h3>Retorno da secretaria</h3><p>A secretaria confirma a disponibilidade de vaga e os próximos passos.</p></li>
-      <li><span class="n">4</span><h3>Documentos e contrato</h3><p>Envio da documentação e assinatura do contrato. <mark class="ph">[a confirmar com a escola]</mark></p></li>
-      <li><span class="n">5</span><h3>Boas-vindas e adaptação</h3><p>Planejamos a adaptação respeitando o tempo de cada criança.</p></li>
-    </ol>
-    <div class="info-row">
-      <div class="card"><h3>Datas das matrículas 2027</h3><p><mark class="ph">[a confirmar com a escola]</mark></p></div>
-      <div class="card"><h3>Valores e condições</h3><p>Informados pela secretaria, por etapa e modalidade. <mark class="ph">[a confirmar com a escola]</mark></p></div>
-      <div class="card"><h3>Idade e turma</h3><p>A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec sec-alt" id="pre-matricula">
-  <div class="wrap narrow">
-    <p class="kicker center">Pré-matrícula</p>
-    <h2 class="center">Pré-matrícula 2027</h2>
-    <div class="demo-note" role="note"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-lock"/></svg><p><strong>Formulário de demonstração.</strong> Nada é enviado nem armazenado. Na versão real, ele seria ligado a um serviço de formulários ou a um banco de dados da escola.</p></div>
-    <form class="form card" id="form-prematricula" data-demo-form novalidate>
-      <h3>Responsável</h3>
-      <div class="cols">
-        <div class="field" data-field>
-  <label for="pm-nome">Nome completo do responsável <span class="req" aria-hidden="true">*</span></label>
-  <input id="pm-nome" name="pm-nome" type="text" autocomplete="name" required aria-describedby="pm-nome-err" >
-  <small id="pm-nome-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-email">E-mail <span class="req" aria-hidden="true">*</span></label>
-  <input id="pm-email" name="pm-email" type="email" autocomplete="email" required aria-describedby="pm-email-err" >
-  <small id="pm-email-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-fone">Telefone / WhatsApp <span class="req" aria-hidden="true">*</span></label>
-  <input id="pm-fone" name="pm-fone" type="tel" autocomplete="tel" required aria-describedby="pm-fone-err pm-fone-hint" ><small id="pm-fone-hint" class="hint">Com DDD, por exemplo (43) 99999-9999.</small>
-  <small id="pm-fone-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-contato">Melhor forma de contato <span class="req" aria-hidden="true">*</span></label>
-  <select id="pm-contato" name="pm-contato" required aria-describedby="pm-contato-err">
-    <option value="">Selecione…</option><option>Telefone</option><option>WhatsApp</option><option>E-mail</option>
-  </select>
-  <small id="pm-contato-err" class="err" role="alert"></small>
-</div>
-      </div>
-      <h3>Criança</h3>
-      <div class="cols">
-        <div class="field" data-field>
-  <label for="pm-crianca">Nome da criança <span class="req" aria-hidden="true">*</span></label>
-  <input id="pm-crianca" name="pm-crianca" type="text" required aria-describedby="pm-crianca-err" >
-  <small id="pm-crianca-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-nasc">Data de nascimento <span class="req" aria-hidden="true">*</span></label>
-  <input id="pm-nasc" name="pm-nasc" type="date" required aria-describedby="pm-nasc-err" >
-  <small id="pm-nasc-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-etapa">Etapa de interesse <span class="req" aria-hidden="true">*</span></label>
-  <select id="pm-etapa" name="pm-etapa" required aria-describedby="pm-etapa-err">
-    <option value="">Selecione…</option><option>Educação Infantil (1 a 6 anos)</option><option>Ensino Fundamental – anos iniciais (6 a 11 anos)</option>
-  </select>
-  <small id="pm-etapa-err" class="err" role="alert"></small>
-</div>
-        <div class="field" data-field>
-  <label for="pm-modalidade">Modalidade <span class="req" aria-hidden="true">*</span></label>
-  <select id="pm-modalidade" name="pm-modalidade" required aria-describedby="pm-modalidade-err">
-    <option value="">Selecione…</option><option>Meio período</option><option>Estendido</option><option>Integral</option><option>Ainda não sei</option>
-  </select>
-  <small id="pm-modalidade-err" class="err" role="alert"></small>
-</div>
-      </div>
-      <div class="field" data-field>
-  <label for="pm-msg">Mensagem <span class="opt">(opcional)</span></label>
-  <textarea id="pm-msg" name="pm-msg" rows="5" aria-describedby="pm-msg-err pm-msg-hint"></textarea><small id="pm-msg-hint" class="hint">Conte-nos algo importante: alergias, dúvidas, melhor horário para visita.</small>
-  <small id="pm-msg-err" class="err" role="alert"></small>
-</div>
-      <div class="field check" data-field>
-  <label class="chk"><input id="pm-ok" name="pm-ok" type="checkbox" required aria-describedby="pm-ok-err"> <span>Concordo com o uso dos dados informados para contato da escola sobre este pedido. <mark class="ph">[texto da política de privacidade a confirmar com a escola]</mark></span></label>
-  <small id="pm-ok-err" class="err" role="alert"></small>
-</div>
-      <button class="btn btn-red" type="submit">Enviar pré-matrícula</button>
-      <div class="success" role="status" aria-live="polite" hidden>
-        <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg><div><strong>Pré-matrícula recebida (simulação).</strong><p>Na versão real, a secretaria entraria em contato em até <mark class="ph">[prazo a confirmar]</mark> úteis. Nenhum dado foi enviado.</p></div>
-      </div>
-    </form>
-  </div>
-</section>
-
-<section class="sec" id="faq">
-  <div class="wrap narrow">
-    <p class="kicker center">Perguntas frequentes</p>
-    <h2 class="center">Tire suas dúvidas aqui mesmo</h2>
+    <div class="sec-head center reveal"><span class="eyebrow">Dúvidas</span><h2 class="h-sec">Sobre matrícula e ingresso.</h2></div>
     <div class="faq">
-  <details data-faq data-stage="todas">
-    <summary>A partir de que idade a criança pode ingressar na escola?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p>Atendemos crianças a partir de 1 ano de idade na Educação Infantil, estendendo-se até o Ensino Fundamental. A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente.</p></div>
+  <details data-faq data-cat="Matrícula e ingresso" data-stage="todas">
+    <summary><span>A partir de que idade a criança pode ingressar na escola?</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
+    <div class="ans"><p>Atendemos crianças a partir de 1 ano de idade na Educação Infantil, estendendo-se até o Ensino Fundamental. A turma é definida conforme a idade da criança em 31 de março, seguindo a legislação educacional vigente.</p></div>
   </details>
-  <details data-faq data-stage="todas">
-    <summary>Quais são as modalidades e horários disponíveis?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p>Oferecemos três modalidades de atendimento: Meio Período (turno da manhã ou da tarde), Estendido (turno principal acrescido de parte do contraturno) e Integral (permanência durante todo o dia, incluindo refeições e atividades extras). Os horários são organizados para atender às necessidades das famílias e ao bem-estar das crianças.</p></div>
+  <details data-faq data-cat="Matrícula e ingresso" data-stage="todas">
+    <summary><span>Quais documentos preciso para a matrícula?</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
+    <div class="ans"><p><mark class="ph">[a confirmar com a escola]</mark> Aqui entraria a lista de documentos do aluno e do responsável financeiro.</p></div>
   </details>
-  <details data-faq data-stage="infantil">
-    <summary>Como funciona o período de adaptação?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p>O período de adaptação é planejado de acordo com as particularidades de cada criança, respeitando seu tempo e seu modo de se ajustar à nova rotina. Em muitos casos, essa adaptação ocorre de forma gradativa, garantindo segurança emocional e bem-estar.</p></div>
+  <details data-faq data-cat="Matrícula e ingresso" data-stage="todas">
+    <summary><span>Quando começam as matrículas e rematrículas para 2027?</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
+    <div class="ans"><p><mark class="ph">[a confirmar com a escola]</mark> Aqui entrariam as datas, o prazo da rematrícula para famílias atuais e a abertura para novas famílias.</p></div>
   </details>
-  <details data-faq data-stage="todas">
-    <summary>A escola oferece alimentação?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p>Sim. As famílias podem optar por contratar as refeições oferecidas pela escola, elaboradas por nutricionista e preparadas em nossa própria cozinha, ou enviar a alimentação de casa. Em ambos os casos, levamos em consideração restrições alimentares, alergias e necessidades específicas mediante comunicação prévia.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Quais documentos preciso para a matrícula?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p><mark class="ph">[a confirmar com a escola]</mark> Aqui entraria a lista de documentos do aluno e do responsável financeiro.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Quando começam as matrículas e rematrículas para 2027?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p><mark class="ph">[a confirmar com a escola]</mark> Aqui entrariam as datas, o prazo da rematrícula para famílias atuais e a abertura para novas famílias.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Posso visitar a escola antes de decidir?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p>Sim. Você pode agendar uma visita pelo telefone, pelo WhatsApp ou pelo formulário de agendamento da página Fale conosco. O atendimento é de segunda a sexta, das 7h às 18h30.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Quanto custa a mensalidade e quais taxas existem?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p><mark class="ph">[a confirmar com a escola]</mark> Os valores por etapa e modalidade são informados pela secretaria.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Como peço uma declaração escolar ou outro documento?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p><mark class="ph">[a confirmar com a escola]</mark> Na versão final, o pedido poderia ser feito online, com número de protocolo e acompanhamento do andamento.</p></div>
-  </details>
-  <details data-faq data-stage="todas">
-    <summary>Onde encontro o calendário escolar?<span class="faq-i" aria-hidden="true"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></span></summary>
-    <div class="faq-a"><p><mark class="ph">[a confirmar com a escola]</mark> Na versão final, o calendário (reuniões, eventos e feriados) ficaria publicado no site e na área dos pais.</p></div>
+  <details data-faq data-cat="Matrícula e ingresso" data-stage="todas">
+    <summary><span>Posso visitar a escola antes de decidir?</span><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary>
+    <div class="ans"><p>Sim. Você pode agendar uma visita pelo telefone, pelo WhatsApp ou pelo formulário de agendamento da página Fale conosco. O atendimento é de segunda a sexta, das 7h às 18h30.</p></div>
   </details>
 </div>
-    <div class="card help">
-      <h3>Não encontrou sua dúvida?</h3>
-      <p>Escreva pelo formulário, ligue ou chame no WhatsApp.</p>
-      <div class="cta-row"><a class="btn btn-green" href="../ajuda/">Central de dúvidas</a><a class="btn btn-ghost" href="../contato/">Fale conosco</a><a class="btn btn-ghost" href="tel:+554333575915"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> (43) 3357-5915</a></div>
-    </div>
   </div>
 </section>
 
 </main>
 
 <footer class="foot">
-  <div class="foot-top">
-    <div class="wrap foot-cta">
-      <p class="foot-ciao" lang="it">Ciao, a presto!</p>
-      <h2>Venha conhecer a Ítalo de perto</h2>
-      <div class="cta-row">
-        <a class="btn btn-white" href="../contato/#visita">Agendar visita</a>
-        <a class="btn btn-line-w" href="https://wa.me/554333575915?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../"><span class="brand-logo"><img src="../assets/img/logo.svg" alt="" width="34" height="28"></span><span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
+        <p class="foot-about">Educação Infantil e Ensino Fundamental em Londrina, com valores cristãos e inglês e italiano desde cedo.</p>
+        <div class="tricolore" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2>A escola</h2>
+        <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Atividades</a></li><li><a href="../matriculas/">Matrículas</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li></ul>
+      </div>
+      <div>
+        <h2>Portal</h2>
+        <ul>
+          <li><a href="../entrar/#familias">Famílias e alunos</a></li>
+          <li><a href="../entrar/#equipe">Equipe da escola</a></li>
+          <li><a href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank">Instagram @italolondrina<span class="sr"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <address>
+          R. Dep. Fernando Ferrari, 506<br>Bancários, Londrina – PR<br>CEP 86062-030<br>
+          <a href="tel:+554333575915">(43) 3357-5915</a><br>
+          <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a><br>
+          Seg. a sex., 7h às 18h30
+        </address>
       </div>
     </div>
-  </div>
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <a class="brand brand-foot" href="../"><img src="../assets/img/logo-white.svg" alt="" width="58" height="47"><span class="brand-txt"><strong>Escola Ítalo</strong><small>Educação para a vida</small></span></a>
-      <p>Educação Infantil e Ensino Fundamental em Londrina, com proposta pedagógica inspirada na Rede Salesiana, valores cristãos e inglês e italiano desde cedo.</p>
-      <p><a class="foot-link" href="https://www.instagram.com/italolondrina/" rel="noopener noreferrer" target="_blank"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-insta"/></svg> @italolondrina<span class="sr"> (abre em nova aba)</span></a></p>
+    <div class="foot-end">
+      <p><strong>Modelo de demonstração criado por Daniel Matias, em análise pela escola.</strong> Fotos de banco de imagens gratuito (Unsplash), usadas só como ilustração; da escola, apenas o logotipo. Trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
+      <p class="foot-copy">© 2026 Daniel Matias da Silva. Todos os direitos reservados. Reprodução ou uso sem autorização proibidos.</p>
+      <p>Desenvolvido por Daniel Matias</p>
     </div>
-    <div>
-      <h2>A escola</h2>
-      <ul><li><a href="../">Início</a></li><li><a href="../ensino/">Ensino</a></li><li><a href="../atividades/">Línguas e atividades</a></li><li><a href="../estrutura/">Estrutura</a></li><li><a href="../matriculas/">Matrículas 2027</a></li><li><a href="../ajuda/">Dúvidas</a></li><li><a href="../contato/">Contato</a></li></ul>
-    </div>
-    <div>
-      <h2>Portal (demonstração)</h2>
-      <ul>
-        <li><a href="../area-dos-pais/">Área dos pais</a></li>
-        <li><a href="../portal/comunicacao/">Central de Comunicação</a></li>
-        <li><a href="../portal/modelos/">Modelos da Escola</a></li>
-        <li><a href="../portal/painel/">Painel da equipe</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contato</h2>
-      <address>
-        R. Dep. Fernando Ferrari, 506<br>Bancários, Londrina – PR<br>CEP 86062-030<br>
-        <a href="tel:+554333575915">(43) 3357-5915</a><br>
-        <a href="mailto:contato@escolaitalo.com.br">contato@escolaitalo.com.br</a><br>
-        Seg. a sex., 7h às 18h30
-      </address>
-    </div>
-  </div>
-  <div class="wrap foot-end">
-    <p><strong>Modelo de demonstração criado por Daniel Matias, ainda não aprovado pela escola.</strong> Textos e imagens vieram do site público da escola e foram usados apenas nesta apresentação. Trechos marcados como <mark class="ph">[a confirmar com a escola]</mark> são exemplos.</p>
-    <p class="foot-copy">© 2026 Daniel Matias da Silva. Todos os direitos reservados. Reprodução ou uso sem autorização proibidos.</p>
-    <p>Desenvolvido por Daniel Matias · <a href="https://www.escolaitalo.com.br/" rel="noopener noreferrer" target="_blank">Site atual da escola<span class="sr"> (abre em nova aba)</span></a></p>
   </div>
 </footer>
 
@@ -368,8 +309,24 @@
 <symbol id="i-cross" viewBox="0 0 24 24"><path d="M12 3v18M7 8h10"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
 <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c.9-4 4-6 8-6s7.1 2 8 6"/></symbol>
+<symbol id="i-user-plus" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M2.5 20.5c.9-4 3.8-6 7.5-6 1.6 0 3 .4 4.2 1.1M19 14v6M16 17h6"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16.5 6.5l2.5 2.5M14 9l2 2"/></symbol>
+<symbol id="i-unlock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.7-1.5"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.8-3.5M4 4v4h4M4 13a8 8 0 0 0 14.8 3.5M20 20v-4h-4"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+<symbol id="i-matrix" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M3 10l9-5 9 5-9 5z"/><path d="M7 12.5V17c2.8 2 7.2 2 10 0v-4.5M21 10v5"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M6.5 18.5c1-1.8 1.5-4 1.5-6.5a4 4 0 0 1 8 0c0 1.5-.1 3-.4 4.4M12 12c0 3.5-.8 6.5-2.4 9M16.8 20.5c.5-1.2.9-2.5 1.1-3.9M4.5 15c.3-1 .5-2 .5-3a7 7 0 0 1 12.2-4.7M20.5 12c0 .8 0 1.6-.1 2.4"/></symbol>
 </svg>
 
-<script src="../assets/js/app.js?v=a3c4c798" defer></script>
+<script src="../assets/js/i18n.js?v=b64fd518" defer></script>
+<script src="../assets/js/site.js?v=b64fd518" defer></script>
+<script src="../assets/js/season-data.js?v=b64fd518" defer></script>
+<script src="../assets/js/season.js?v=b64fd518" defer></script>
 </body>
 </html>

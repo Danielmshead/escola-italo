@@ -1,0 +1,92 @@
+{# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
+{% from 'macros.html' import ic, theme_btn, season_btn, lang_sw with context %}
+<!doctype html>
+<!-- Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Ver LICENSE. -->
+<html lang="{{ HTML_LANG }}" data-lang="{{ LANG }}" data-i18n="{{ I18N_MODE }}">
+<head>
+{% include 'head.html' %}
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>{{ S.demo_banner }}</div>
+<main class="auth" id="conteudo">
+  <div class="tech-bg" aria-hidden="true"><span class="glow-a"></span><span class="glow-b"></span></div>
+  <div class="auth-top">
+    <a class="brand" href="{{ ROOT }}" aria-label="Voltar ao site da Escola Ítalo"><span class="brand-logo"><img src="{{ ROOT }}assets/img/logo.svg" alt="" width="34" height="28"></span><span class="brand-txt"><strong>Escola Ítalo</strong><small>Portal</small></span></a>
+    {{ lang_sw() }}{{ season_btn() }}{{ theme_btn() }}
+  </div>
+
+  <div class="auth-card">
+    <section id="choose" class="auth-choose">
+      <div class="auth-head">
+        <span class="eyebrow">Portal da escola</span>
+        <h1>Como você quer entrar?</h1>
+        <p class="lead">Dois acessos separados. Cada perfil vê só o que precisa.</p>
+        <span class="tag demo">Dados de exemplo · nenhuma senha real</span>
+      </div>
+      <div class="doors">
+        <button class="door" type="button" data-door="familias">
+          <span class="t-ic">{{ ic('home') }}</span>
+          <h2>Famílias e alunos</h2>
+          <p>Comunicados, agenda, boletim e boletos, no celular ou no computador.</p>
+          <span class="door-roles"><span class="tag">Responsável</span><span class="tag">Aluno</span></span>
+          <span class="go">Entrar como família {{ ic('arrow') }}</span>
+        </button>
+        <button class="door staff" type="button" data-door="equipe">
+          <span class="t-ic red">{{ ic('shield') }}</span>
+          <h2>Equipe da escola</h2>
+          <p>Gestão de turmas, comunicados, usuários e permissões, com verificação em duas etapas.</p>
+          <span class="door-roles"><span class="tag gray">Professor(a)</span><span class="tag gray">Secretaria</span><span class="tag gray">Direção</span></span>
+          <span class="go">Entrar como equipe {{ ic('arrow') }}</span>
+        </button>
+      </div>
+    </section>
+
+    {%- for p in [
+      dict(id='familias', side='', title='Área das famílias', sub='Para responsáveis e alunos.', items=['Comunicados e agenda da turma', 'Boletim e frequência', 'Segunda via de boletos', 'Senha individual por pessoa'], roles=[('responsavel','Responsável','Família exemplo'),('aluno','Aluno','Aluno exemplo')], label='E-mail ou matrícula'),
+      dict(id='equipe', side='staff', title='Área da equipe', sub='Para professores, secretaria e direção.', items=['Verificação em duas etapas obrigatória', 'Acesso conforme o perfil', 'Gestão de usuários e senhas', 'Registro de cada ação (auditoria)'], roles=[('professor','Professor(a)','Turmas e diário'),('secretaria','Secretaria','Cadastros e senhas'),('direcao','Direção','Acesso total')], label='E-mail institucional')
+    ] %}
+    <section class="auth-panel" id="panel-{{ p.id }}" hidden aria-labelledby="h-{{ p.id }}">
+      <div class="auth-side {{ p.side }}">
+        <div><span class="tag">{{ 'Equipe' if p.side else 'Famílias' }}</span><h2 id="h-{{ p.id }}">{{ p.title }}</h2><p>{{ p.sub }}</p></div>
+        <ul>{% for it in p['items'] %}<li>{{ ic('check') }}{{ it }}</li>{% endfor %}</ul>
+      </div>
+      <div class="auth-form">
+        <button class="back" type="button" data-back>{{ ic('arrow') }} Trocar tipo de acesso</button>
+        <form class="form" data-login="{{ p.id }}" novalidate>
+          <div class="field"><label for="{{ p.id }}-user">{{ p.label }}</label><input id="{{ p.id }}-user" name="user" type="email" autocomplete="username" required placeholder="nome@exemplo"></div>
+          <div class="field"><label for="{{ p.id }}-pass">Senha</label><input id="{{ p.id }}-pass" name="pass" type="password" autocomplete="current-password" required></div>
+          <p class="err" data-login-err role="alert"></p>
+          <button class="btn btn-primary" type="submit">{{ ic('lock') }} Entrar</button>
+          <button class="back" type="button" data-forgot>Esqueci minha senha</button>
+          <p class="notice" data-forgot-msg hidden role="status">{{ ic('mail') }}<span>Na versão real, enviamos um link de redefinição válido por 30 minutos para o e-mail cadastrado.</span></p>
+        </form>
+        {%- if p.side %}
+        <form class="form" data-otp hidden novalidate>
+          <div><h3>Verificação em duas etapas</h3><p class="muted">Digite o código de 6 dígitos do aplicativo autenticador. Na demonstração, qualquer código serve.</p></div>
+          <div class="otp" role="group" aria-label="Código de 6 dígitos">{% for i in range(6) %}<input inputmode="numeric" maxlength="1" aria-label="Dígito {{ i + 1 }}" autocomplete="one-time-code">{% endfor %}</div>
+          <button class="btn btn-primary" type="submit">{{ ic('shield') }} Confirmar</button>
+        </form>
+        {%- endif %}
+        <div class="quick">
+          <span class="demo-note">{{ ic('spark') }} Acesso rápido de demonstração</span>
+          <div class="quick-btns">
+            {%- for r in p.roles %}
+            <button class="qbtn" type="button" data-demo-role="{{ r[0] }}"><span class="av r-{{ r[0] }}" aria-hidden="true">{{ r[1][0] }}</span><span>{{ r[1] }}<small>{{ r[2] }}</small></span></button>
+            {%- endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+    {%- endfor %}
+  </div>
+</main>
+{{ ICONS }}
+<script src="{{ ROOT }}assets/js/i18n.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/portal-data.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/entrar.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/site.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/season-data.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/season.js?v={{ VER }}" defer></script>
+</body>
+</html>

@@ -1,57 +1,31 @@
 {# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
 {% extends 'base.html' %}
-{% from 'macros.html' import ic, ph, pic, page_head, flag with context %}
+{% from 'macros.html' import ic, ph, pic, sec_head with context %}
 {% block main %}
-{{ page_head('Línguas e atividades', 'Muito além da sala de aula', 'Inglês e italiano desde cedo, arte e esporte. ' ~ A.intro, 'Línguas e atividades', photo='projecao', hello='Ciao!') }}
-<section class="sec langs" id="linguas">
+{% set PH_TITLE = 'Línguas e atividades' %}{% set PH_LEAD = A.intro %}
+{% include '_pagehero.html' %}
+<section class="sec band">
   <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <p class="kicker">Línguas</p>
-      <h2>Um mundo bilíngue e multicultural, a partir de casa</h2>
-      <p class="sub">“{{ S.italian_quote }}”</p>
-    </div>
-    <div class="lang-grid">
+    {{ sec_head('Línguas', 'Inglês e italiano desde cedo.') }}
+    <div class="langs">
       {%- for l in S.languages %}
-      <article class="lang-card lang-{{ l.id }}" id="{{ l.id }}" data-reveal>
-        <div class="lang-top">{{ flag(l.flag) }}<p class="lang-hello" lang="{{ 'it' if l.flag == 'it' else 'en' }}">{{ l.hello }}</p></div>
-        <h3>Aulas de {{ l.name | lower }}</h3>
-        <p class="lang-meta">{{ l.teacher }} · parceria {{ l.partner }}</p>
-        <h4 class="mini">Metodologia</h4>
-        <p>{{ l.text }}</p>
-        <ul class="ticks">{% for b in l.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
-        <p class="note-ph">Idades, carga horária e se é curricular ou extra: {{ ph() }}</p>
+      <article class="lang reveal" id="{{ l.id }}">
+        <div class="lang-media">{{ pic(l.id, sizes='(min-width: 860px) 46vw, 92vw') }}<span class="lang-hello" lang="{{ 'it' if l.flag == 'it' else 'en' }}">{{ l.hello }}</span></div>
+        <div class="lang-body"><h3>{{ l.name }}</h3><p>{{ l.text }}</p><ul class="checks">{% for b in l.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul></div>
       </article>
       {%- endfor %}
     </div>
-    {%- set it = S.languages[0] %}
-    <div class="it-strip" data-reveal>
-      <p class="it-words" lang="it" aria-label="Palavras em italiano"><span>Buongiorno</span><span>Grazie</span><span>Per favore</span><span>Amici</span><span>Famiglia</span><span>Ciao!</span></p>
-      <p class="small">Cultura, músicas, gastronomia e história italiana fazem parte das aulas. Projetos e festas com tema italiano: {{ ph() }}</p>
-    </div>
   </div>
 </section>
-<section class="sec sec-sand">
+<section class="sec">
   <div class="wrap">
-    <div class="sec-head center" data-reveal>
-      <p class="kicker">Arte e esporte</p>
-      <h2>Desenvolvimento completo</h2>
-    </div>
-    <ul class="act-nav" aria-label="Ir para a atividade">
-      {%- for a in A['items'] if a.id not in ['ingles','italiano'] %}<li><a href="#{{ a.id }}">{{ ic(a.icon) }}{{ a.name }}</a></li>{%- endfor %}
-    </ul>
-    <div class="act-list">
-      {%- for a in A['items'] if a.id not in ['ingles','italiano'] %}
-      <article class="act card" id="{{ a.id }}" data-reveal>
-        <img class="act-thumb" src="{{ ROOT }}assets/img/act-{{ a.id }}.webp" width="{{ SZ['act-' ~ a.id].w }}" height="{{ SZ['act-' ~ a.id].h }}" alt="{{ ACT_ALT[a.id] }}" loading="lazy" decoding="async">
-        <div class="act-body">
-          <h2>{{ ic(a.icon) }} {{ a.name }}</h2>
-          <p class="tag">Parceria: {{ a.partner | replace('[parceiro a confirmar]', '<mark class="ph">[parceiro a confirmar]</mark>') }}</p>
-          <p>{{ a.short }}</p>
-          <h3>Metodologia</h3>
-          <p>{{ a.method }}</p>
-          <ul class="ticks">{% for b in a.benefits %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
-          <p class="note-ph">Dias, horários e valores: {{ ph() }}</p>
-        </div>
+    {{ sec_head('Atividades extras', 'Arte, esporte e convivência.') }}
+    <div class="cards c2">
+      {%- for a in A['items'] if a.id not in ('ingles', 'italiano') %}
+      <article class="card reveal" id="{{ a.id }}">
+        <div class="photo-frame">{{ pic(a.id, sizes='(min-width: 760px) 46vw, 92vw') }}</div>
+        <h3>{{ a.name }}</h3><p>{{ a.method }}</p>
+        <ul class="checks">{% for b in a.benefits %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
       </article>
       {%- endfor %}
     </div>

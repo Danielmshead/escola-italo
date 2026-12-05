@@ -10,16 +10,21 @@ logo = open(os.path.join(ROOT, "assets/img/logo.svg"), encoding="utf8").read()
 inner = re.sub(r"^<svg[^>]*>|</svg>\s*$", "", logo.strip())
 fav = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 159 135"><rect x="-14" y="-14" width="159" height="135" rx="30" fill="#fff"/>%s</svg>' % inner
 open(os.path.join(ROOT, "assets/img/favicon.svg"), "w", encoding="utf8").write(fav)
-og = """<html><body style="margin:0;width:1200px;height:630px;display:flex;font-family:'Segoe UI',system-ui,sans-serif;background:#fbf8f1;overflow:hidden">
-<div style="width:760px;padding:70px 60px;display:flex;flex-direction:column;justify-content:center;gap:22px">
-<div style="display:flex;align-items:center;gap:22px"><div style="background:#fff;border-radius:26px;padding:14px;box-shadow:0 10px 30px -14px #0a5"><img src="logo.svg" width="96" height="78"></div>
-<div style="font-size:34px;font-weight:800;color:#07713f">Escola Ítalo</div></div>
-<div style="font-size:70px;line-height:1.05;font-weight:800;color:#1d2a24;letter-spacing:-1px">Educação <span style="color:#07713f">para a vida</span></div>
-<div style="font-size:30px;color:#52615a">Educação Infantil e Ensino Fundamental em Londrina</div>
-<div style="display:inline-block;align-self:flex-start;background:#b92a30;color:#fff;font-weight:800;font-size:26px;border-radius:999px;padding:12px 28px;margin-top:6px">Matrículas 2027</div></div>
-<div style="flex:1;position:relative;background:#e7f5ee"><img src="file://%s" style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;border-radius:260px 0 0 260px"></div>
-<div style="position:absolute;left:0;right:0;bottom:0;background:#14352a;color:#e9f6ef;font-size:20px;padding:8px 24px;text-align:center">Protótipo de demonstração – proposta de modernização digital</div>
-</body></html>""" % os.path.join(ROOT, "assets/img/mesao.webp")
+FONT = os.path.join(ROOT, "assets/fonts/jakarta.woff2")
+og = """<html><head><style>@font-face{font-family:J;src:url(file://%s) format('woff2');font-weight:200 800}
+body{margin:0;width:1200px;height:630px;display:flex;font-family:J,system-ui,sans-serif;background:#07140f;color:#eafff4;overflow:hidden;position:relative}
+body:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.3px,transparent 1.3px);background-size:24px 24px}
+.l{position:relative;width:700px;padding:64px 60px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.b{display:flex;align-items:center;gap:18px}.lg{background:#fff;border-radius:22px;padding:12px;display:flex}
+.n{font-size:34px;font-weight:800}.t{font-size:72px;line-height:1.02;font-weight:800;letter-spacing:-2px}.t span{color:#5be3a0}
+.s{font-size:28px;color:#a9c7b8}.p{align-self:flex-start;background:#d93a3f;color:#fff;font-weight:800;font-size:24px;border-radius:999px;padding:10px 24px}
+.r{flex:1;position:relative;padding:48px 48px 48px 0}.r img{width:100%%;height:100%%;object-fit:cover;border-radius:36px;box-shadow:0 30px 80px -30px #000}
+.bar{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#d93a3f 33%%,#12a05c 33%% 66%%,#e8b84a 66%%)}
+.f{position:absolute;left:60px;bottom:22px;font-size:17px;color:#7f9c8e}</style></head><body><div class="bar"></div>
+<div class="l"><div class="b"><div class="lg"><img src="logo.svg" width="76" height="62"></div><div class="n">Escola Ítalo</div></div>
+<div class="t">Educação <span>para a vida</span></div><div class="s">Educação Infantil e Ensino Fundamental em Londrina</div>
+<div class="p">Matrículas 2027</div></div><div class="r"><img src="file://%s"></div>
+<div class="f">Modelo de demonstração por Daniel Matias · foto: Unsplash</div></body></html>""" % (FONT, os.path.join(ROOT, "assets/img/s/hero.webp"))
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=[])
     tmp = os.path.join(ROOT, "assets/img/_og.html"); open(tmp, "w", encoding="utf8").write(og)

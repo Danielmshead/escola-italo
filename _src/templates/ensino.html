@@ -1,45 +1,29 @@
 {# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
 {% extends 'base.html' %}
-{% from 'macros.html' import ic, ph, pic, page_head, faq with context %}
+{% from 'macros.html' import ic, ph, pic, sec_head with context %}
 {% block main %}
-{{ page_head('Níveis de ensino', 'Do Infantil ao Fundamental, cada etapa com o cuidado Ítalo', 'Metodologia que acompanha o desenvolvimento integral desde os primeiros anos.', 'Ensino', photo='roda') }}
-<section class="sec">
-  <div class="wrap">
-    <ul class="act-nav" aria-label="Ir para a etapa">
-      {%- for s in S.segments %}<li><a href="#{{ s.id }}">{{ s.name }}</a></li>{%- endfor %}
-      <li><a href="#modalidades">Modalidades</a></li>
-    </ul>
-    {%- for s in S.segments %}
-    <article class="seg-row" id="{{ s.id }}">
-      <div class="seg-row-img">{{ pic(s.photo, sizes='(min-width: 900px) 40vw, 90vw') }}</div>
-      <div>
-        <p class="tag">{{ s.ages }}</p>
-        <h2>{{ s.name }}</h2>
-        <p class="lead-sm">{{ s.text }}</p>
-        <h3 class="mini">Metodologia</h3>
-        <p>{{ s.method }}</p>
-        <ul class="ticks">{% for b in s.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
-        <h3 class="mini">Soluções de materiais</h3>
-        {%- for m in s.materials %}
-        <p><strong>{{ m.name }}:</strong> {{ m.text }}</p>
-        {%- endfor %}
-        <p class="note-ph">Séries e turmas abertas para 2027: {{ ph() }}</p>
-        <div class="cta-row"><a class="btn btn-red" href="{{ ROOT }}contato/#visita">Agendar uma visita</a><a class="btn btn-ghost" href="{{ ROOT }}matriculas/">Matrículas 2027</a></div>
-      </div>
-    </article>
-    {%- endfor %}
-  </div>
-</section>
-<section class="sec sec-alt" id="modalidades">
-  <div class="wrap">
-    <p class="kicker center">Modalidades de atendimento</p>
-    <h2 class="center">Horários que cabem na rotina da família</h2>
-    <div class="grid3">
-      {%- for m in S.modalities %}
-      <div class="card feat"><span class="ico">{{ ic('clock') }}</span><h3>{{ m.name }}</h3><p>{{ m.text }}</p></div>
+{% set PH_TITLE = 'Etapas de ensino' %}{% set PH_LEAD = 'Educação Infantil (1 a 6 anos) e Ensino Fundamental – anos iniciais (6 a 11 anos), com metodologia ativa, valores cristãos e atendimento em meio período, estendido ou integral.' %}
+{% include '_pagehero.html' %}
+{%- for s in S.segments %}
+<section class="sec{% if loop.index == 2 %} sec-alt{% endif %}" id="{{ s.id }}">
+  <div class="wrap split{% if loop.index == 2 %} rev{% endif %}">
+    <div class="photo-frame reveal">{{ pic(s.id, sizes='(min-width: 960px) 46vw, 92vw', lazy=not loop.first) }}</div>
+    <div class="prose reveal">
+      <span class="eyebrow">{{ s.ages }}</span>
+      <h2 class="h-sec">{{ s.name }}</h2>
+      <p>{{ s.method }}</p>
+      <ul class="checks">{% for b in s.bullets %}<li>{{ ic('check') }}{{ b }}</li>{% endfor %}</ul>
+      {%- for m in s.materials %}
+      <div class="card"><span class="tag">Material didático</span><h3>{{ m.name }}</h3><p>{{ m.text }}</p></div>
       {%- endfor %}
     </div>
-    <p class="center small">Atendimento de segunda a sexta, das 7h às 18h30. Horários de cada turma: {{ ph() }}</p>
+  </div>
+</section>
+{%- endfor %}
+<section class="sec">
+  <div class="wrap">
+    {{ sec_head('Modalidades', 'O horário que cabe na rotina da família.') }}
+    <div class="mods">{% for m in S.modalities %}<div class="mod reveal"><strong>{{ m.name }}</strong><span>{{ m.text }}</span></div>{% endfor %}</div>
   </div>
 </section>
 {% endblock %}

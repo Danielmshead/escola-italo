@@ -1,0 +1,114 @@
+{
+ "hero": {
+  "w": 1400,
+  "h": 932,
+  "wsm": 640,
+  "hsm": 426,
+  "alt": "Crianças desenhando juntas em uma mesa de sala de aula clara"
+ },
+ "infantil": {
+  "w": 1000,
+  "h": 691,
+  "wsm": 640,
+  "hsm": 442,
+  "alt": "Criança pequena brincando com uma câmera de brinquedo em uma sala colorida"
+ },
+ "fundamental": {
+  "w": 1000,
+  "h": 750,
+  "wsm": 640,
+  "hsm": 480,
+  "alt": "Menino concentrado escrevendo em um caderno"
+ },
+ "escrita": {
+  "w": 1000,
+  "h": 564,
+  "wsm": 640,
+  "hsm": 361,
+  "alt": "Duas crianças lendo e escrevendo em uma mesa amarela"
+ },
+ "musica": {
+  "w": 900,
+  "h": 600,
+  "wsm": 640,
+  "hsm": 427,
+  "alt": "Partitura aberta sobre o teclado de um piano"
+ },
+ "bale": {
+  "w": 900,
+  "h": 1201,
+  "wsm": 640,
+  "hsm": 854,
+  "alt": "Bailarina em movimento sobre fundo escuro"
+ },
+ "judo": {
+  "w": 900,
+  "h": 599,
+  "wsm": 640,
+  "hsm": 426,
+  "alt": "Praticante de arte marcial em posição de guarda ao pôr do sol"
+ },
+ "futebol": {
+  "w": 900,
+  "h": 1200,
+  "wsm": 640,
+  "hsm": 853,
+  "alt": "Bola de futebol sob a chuteira, em um gramado"
+ },
+ "ingles": {
+  "w": 900,
+  "h": 1125,
+  "wsm": 640,
+  "hsm": 800,
+  "alt": "Big Ben e o Parlamento de Londres ao entardecer"
+ },
+ "italiano": {
+  "w": 900,
+  "h": 1365,
+  "wsm": 640,
+  "hsm": 971,
+  "alt": "Ponte de Rialto e gôndola em Veneza, Itália"
+ },
+ "arte": {
+  "w": 1000,
+  "h": 667,
+  "wsm": 640,
+  "hsm": 427,
+  "alt": "Mesa com canetinhas, aquarela e desenhos infantis"
+ },
+ "brincar": {
+  "w": 1000,
+  "h": 750,
+  "wsm": 640,
+  "hsm": 480,
+  "alt": "Letras de madeira e potes de massinha coloridos em uma mesa"
+ },
+ "leitura": {
+  "w": 1000,
+  "h": 667,
+  "wsm": 640,
+  "hsm": 427,
+  "alt": "Menina lendo um livro infantil à mesa"
+ },
+ "amigos": {
+  "w": 1200,
+  "h": 1799,
+  "wsm": 640,
+  "hsm": 960,
+  "alt": "Três crianças sorrindo sentadas lado a lado"
+ },
+ "pintura": {
+  "w": 900,
+  "h": 1355,
+  "wsm": 640,
+  "hsm": 964,
+  "alt": "Menina com o rosto pintado de tinta, sorrindo ao ar livre"
+ },
+ "gizes": {
+  "w": 900,
+  "h": 637,
+  "wsm": 640,
+  "hsm": 453,
+  "alt": "Caixa de giz de cera colorido em primeiro plano"
+ }
+}

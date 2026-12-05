@@ -50,17 +50,12 @@
    "key": "ensino"
   },
   {
-   "label": "Línguas e atividades",
+   "label": "Atividades",
    "href": "atividades/",
    "key": "atividades"
   },
   {
-   "label": "Estrutura",
-   "href": "estrutura/",
-   "key": "estrutura"
-  },
-  {
-   "label": "Matrículas 2027",
+   "label": "Matrículas",
    "href": "matriculas/",
    "key": "matriculas"
   },

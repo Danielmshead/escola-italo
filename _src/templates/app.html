@@ -1,41 +1,49 @@
 {# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
-{% from 'macros.html' import ic, ph, demo_tag with context %}
+{% from 'macros.html' import ic, theme_btn, season_btn, lang_sw with context %}
 <!doctype html>
-<html lang="pt-BR">
+<!-- Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Ver LICENSE. -->
+<html lang="{{ HTML_LANG }}" data-lang="{{ LANG }}" data-i18n="{{ I18N_MODE }}">
 <head>
 {% include 'head.html' %}
 </head>
-<body class="app">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>{{ S.demo_banner }} · tela de demonstração com dados de exemplo, nada é enviado ou publicado</div>
-<div class="app-shell">
-  <aside class="app-side" aria-label="Menu do portal">
-    <a class="app-brand" href="{{ ROOT }}portal/"><img src="{{ ROOT }}assets/img/logo-white.svg" alt="" width="40" height="33"><span><strong>Portal Ítalo</strong><small>Equipe da escola</small></span></a>
-    <nav class="app-nav">
-      <a href="{{ ROOT }}portal/painel/"{% if ACTIVE == 'painel' %} aria-current="page"{% endif %}>{{ ic('edit') }}<span>Painel do site</span></a>
-      <a href="{{ ROOT }}portal/comunicacao/"{% if ACTIVE == 'comunicacao' %} aria-current="page"{% endif %}>{{ ic('insta') }}<span>Comunicação</span></a>
-      <a href="{{ ROOT }}portal/comunicacao/#acervo">{{ ic('shield') }}<span>Acervo seguro</span></a>
-      <a href="{{ ROOT }}portal/modelos/"{% if ACTIVE == 'modelos' %} aria-current="page"{% endif %}>{{ ic('layers') }}<span>Modelos</span></a>
-      <a href="{{ ROOT }}area-dos-pais/">{{ ic('users') }}<span>Área dos pais</span></a>
-      <a class="app-back" href="{{ ROOT }}">{{ ic('logout') }}<span>Voltar ao site</span></a>
-    </nav>
-    <div class="app-user"><span class="av" aria-hidden="true">SE</span><span><strong>Secretaria</strong><small>perfil de exemplo</small></span></div>
+<body class="app-body">
+<a class="skip" href="#view">Ir para o conteúdo</a>
+<div class="demo-bar" role="note"><span class="demo-dot" aria-hidden="true"></span>{{ S.demo_banner }}</div>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Menu do portal">
+    <div class="side-head">
+      <span class="brand-logo"><img src="{{ ROOT }}assets/img/logo.svg" alt="" width="29" height="24"></span>
+      <div><strong>Escola Ítalo</strong><small data-portal-name>Portal</small></div>
+      <button class="icon-btn side-close" type="button" data-side-close aria-label="Fechar menu">{{ ic('close') }}</button>
+    </div>
+    <div class="portal-badge" data-portal-badge><span class="dot" aria-hidden="true"></span><span>Perfil: <b data-role-name>…</b></span></div>
+    <nav class="side-nav" data-side-nav aria-label="Seções"></nav>
+    <div class="side-foot">
+      <div class="me"><span class="av" data-me-av aria-hidden="true"></span><div><strong data-me-name></strong><small data-me-mail></small></div></div>
+      <button class="btn btn-ghost btn-sm" type="button" data-logout>{{ ic('logout') }} Sair</button>
+    </div>
   </aside>
-  <div class="app-main">
-    <header class="app-top">
-      <div>
-        <p class="app-crumb">Portal <span aria-hidden="true">›</span> {{ title }}</p>
-        <h1>{{ title }}</h1>
-      </div>
-      <div class="app-top-r">{{ demo_tag('Demonstração') }}<span class="app-secure">{{ ic('lock') }} Conexão segura · acesso individual</span></div>
+  <div class="scrim" data-scrim hidden></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-side-open aria-label="Abrir menu" aria-controls="side" aria-expanded="false">{{ ic('menu') }}</button>
+      <div class="tb-title"><small data-tb-section>Portal</small><strong data-tb-title>Início</strong></div>
+      <label class="viewas"><span>Ver como</span><select data-viewas aria-label="Ver o portal como outro perfil (demonstração)"></select></label>
+      <span class="tag demo">Dados de exemplo</span>
+      {{ lang_sw() }}{{ season_btn() }}{{ theme_btn() }}
     </header>
-    <main id="conteudo" class="app-content">
-    {% block app %}{% endblock %}
-    </main>
+    <main class="content" id="view" tabindex="-1" aria-live="polite"><p class="loading">Carregando…</p></main>
   </div>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog class="dlg" id="dlg"></dialog>
+<div class="toasts" data-toasts aria-live="polite"></div>
+<noscript><p class="notice warn">O portal de demonstração precisa de JavaScript ativado.</p></noscript>
 {{ ICONS }}
-<script src="{{ ROOT }}assets/js/app.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/i18n.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/portal-data.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/portal.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/site.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/season-data.js?v={{ VER }}" defer></script>
+<script src="{{ ROOT }}assets/js/season.js?v={{ VER }}" defer></script>
 </body>
 </html>

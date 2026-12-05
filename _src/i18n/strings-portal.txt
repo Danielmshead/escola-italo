@@ -1,0 +1,520 @@
+# pt || en || it   — portal, login e temas sazonais
+. Na versão real, o servidor também bloqueia a requisição e registra a tentativa. || . In the real version, the server also blocks the request and logs the attempt. || . Nella versione reale, anche il server blocca la richiesta e registra il tentativo.
+2FA || 2FA || 2FA
+2ª via || Copy || Copia
+3 dias antes || 3 days before || 3 giorni prima
+A escola não define nem vê a senha de ninguém. || The school never sets or sees anyone's password. || La scuola non imposta né vede la password di nessuno.
+A pessoa cria a nova senha pelo e-mail. || The person sets a new password from the email. || La persona crea la nuova password dall'e-mail.
+A pessoa cria a própria senha pelo link (válido por 48 h). || The person sets their own password from the link (valid for 48 hours). || La persona crea la propria password dal link (valido 48 ore).
+Abrir menu do portal || Open portal menu || Apri il menu del portale
+Acesso conforme o perfil || Access based on role || Accesso in base al ruolo
+Acesso de demonstração || Demo sign-in || Accesso dimostrativo
+Acesso rápido de demonstração || Quick demo sign-in || Accesso rapido dimostrativo
+Acesso total || Full access || Accesso completo
+Acesso total, inclusive perfis, permissões e auditoria. || Full access, including roles, permissions and the audit log. || Accesso completo, compresi ruoli, permessi e registro attività.
+Administração || Admin || Amministrazione
+Agenda || Calendar || Agenda
+Aluno || Student || Alunno
+Aluno exemplo || Sample student || Alunno di esempio
+Alunos || Students || Alunni
+Amanhã || Tomorrow || Domani
+Aparelhos conectados || Signed-in devices || Dispositivi collegati
+Apresentação do projeto do bimestre e conversa individual com a professora. || Term project presentation and a one-on-one chat with the teacher. || Presentazione del progetto del bimestre e colloquio individuale con l'insegnante.
+Atalhos || Shortcuts || Scorciatoie
+Atividade recente || Recent activity || Attività recenti
+Ativo || Active || Attivo
+Ativa || On || Attiva
+Ativos || Active || Attivi
+Auditoria || Audit log || Registro attività
+Aula de inglês com música || English lesson with music || Lezione di inglese con musica
+Automáticos || Automatic || Automatici
+Avaliação de matemática || Math test || Verifica di matematica
+Aviso || Notice || Avviso
+Avisos da escola e das turmas || School and class announcements || Avvisi della scuola e delle classi
+Ações || Actions || Azioni
+Bloqueado || Blocked || Bloccato
+Bloqueados || Blocked || Bloccati
+Bloquear || Block || Blocca
+Bloquear acesso || Block access || Blocca l'accesso
+Boas-vindas || Welcome || Benvenuto
+Boletim || Report card || Pagella
+Boletim e diário || Grades and register || Pagella e registro
+Boletim e frequência || Grades and attendance || Pagella e presenze
+Boletos || Payment slips || Bollettini
+Boletos da família || Family payment slips || Bollettini della famiglia
+Boletos e situação das mensalidades || Payment slips and tuition status || Bollettini e stato delle rette
+Boletos em aberto || Open payment slips || Bollettini da pagare
+Buscar por nome ou e-mail || Search by name or email || Cerca per nome o e-mail
+Buscar usuário || Search users || Cerca utente
+Cada ação sensível fica registrada: quem fez, o quê, quando. Na versão real, o registro é imutável e fica no servidor. || Every sensitive action is logged: who, what and when. In the real version, the log is tamper-proof and stored on the server. || Ogni azione sensibile viene registrata: chi, cosa e quando. Nella versione reale, il registro è immodificabile e resta sul server.
+Cadastro com convite de primeiro acesso. || Account created with a first sign-in invite. || Account creato con invito al primo accesso.
+Cadastro de usuários, perfis de acesso, senhas e bloqueios, com registro de cada ação. || User accounts, access roles, passwords and blocking, with every action logged. || Utenti, ruoli di accesso, password e blocchi, con ogni azione registrata.
+Cadastro, edição, senhas, bloqueio e remoção || Create, edit, passwords, block and remove || Creazione, modifica, password, blocco e rimozione
+Cadastro, edição, senhas, bloqueio e remoção. Seu escopo: || Create, edit, passwords, block and remove. Your scope: || Creazione, modifica, password, blocco e rimozione. Il tuo ambito:
+Cadastros de famílias, alunos e professores, senhas e financeiro. || Family, student and teacher accounts, passwords and billing. || Account di famiglie, alunni e insegnanti, password e pagamenti.
+Cadastros e senhas || Accounts and passwords || Account e password
+Cancelar || Cancel || Annulla
+Cinco tentativas de senha erradas || Five wrong password attempts || Cinque tentativi di password errati
+Ciências || Science || Scienze
+Clique em um nível para mudar. O menu lateral de cada perfil muda na hora. Células sem botão são travadas para ninguém perder o acesso à própria conta nem trancar a direção para fora. || Click a level to change it. Each role's side menu updates instantly. Cells without a button are locked so nobody loses access to their own account or locks the principal out. || Clicca su un livello per cambiarlo. Il menu laterale di ogni ruolo si aggiorna subito. Le celle senza pulsante sono bloccate, così nessuno perde l'accesso al proprio account né chiude fuori la direzione.
+Clique em um nível para mudar. O menu lateral de cada perfil muda na hora. Células sem botão são travadas para ninguém perder o acesso à própria conta nem trancar a direção para fora. Nesta demonstração as regras rodam só no navegador; na versão de produção proposta, o servidor aplicaria as mesmas regras em cada requisição. || Click a level to change it. Each role's side menu updates instantly. Cells without a button are locked so nobody loses access to their own account or locks the principal out. In this demo the rules run only in the browser; in the proposed production version, the server would enforce the same rules on every request. || Clicca su un livello per cambiarlo. Il menu laterale di ogni ruolo si aggiorna subito. Le celle senza pulsante sono bloccate, così nessuno perde l'accesso al proprio account né chiude fuori la direzione. In questa demo le regole girano solo nel browser; nella versione di produzione proposta, il server applicherebbe le stesse regole a ogni richiesta.
+Somente a direção altera permissões. Você está vendo em modo consulta. || Only the principal can change permissions. You are in view-only mode. || Solo la direzione può modificare i permessi. Stai consultando in sola lettura.
+Somente a direção altera permissões. Você está vendo em modo consulta. Nesta demonstração as regras rodam só no navegador; na versão de produção proposta, o servidor aplicaria as mesmas regras em cada requisição. || Only the principal can change permissions. You are in view-only mode. In this demo the rules run only in the browser; in the proposed production version, the server would enforce the same rules on every request. || Solo la direzione può modificare i permessi. Stai consultando in sola lettura. In questa demo le regole girano solo nel browser; nella versione di produzione proposta, il server applicherebbe le stesse regole a ogni richiesta.
+Com a chegada do frio, pedimos que as peças venham com o nome da criança. || Now that it's getting cold, please label every piece of clothing with your child's name. || Con l'arrivo del freddo, chiediamo di segnare il nome del bambino su ogni capo.
+Como você quer entrar? || How would you like to sign in? || Come vuoi accedere?
+Comunicado enviado || Announcement sent || Comunicazione inviata
+Comunicado publicado || Announcement posted || Comunicazione pubblicata
+Comunicado publicado (demonstração). || Announcement posted (demo). || Comunicazione pubblicata (demo).
+Comunicados || Announcements || Comunicazioni
+Comunicados e agenda da turma || Class announcements and calendar || Comunicazioni e agenda della classe
+Comunicados novos || New announcements || Nuove comunicazioni
+Comunicados recentes || Recent announcements || Comunicazioni recenti
+Comunicados, agenda, boletim e boletos, no celular ou no computador. || Announcements, calendar, report cards and payment slips, on your phone or computer. || Comunicazioni, agenda, pagella e bollettini, dal telefono o dal computer.
+Confirmar || Confirm || Conferma
+Confirmar nova senha || Confirm new password || Conferma la nuova password
+Conta || Account || Account
+Conta bloqueada || Account blocked || Account bloccato
+Conta bloqueada. Procure a secretaria da escola. || Account blocked. Please contact the school office. || Account bloccato. Rivolgiti alla segreteria della scuola.
+Conta desbloqueada || Account unblocked || Account sbloccato
+Conta de responsável || Parent account || Account genitore
+Convite || Invite || Invito
+Convite de primeiro acesso enviado || First sign-in invite sent || Invito al primo accesso inviato
+Convite pendente || Invite pending || Invito in attesa
+Convites pendentes || Pending invites || Inviti in attesa
+Coordenação || Coordinators || Coordinamento
+Criado em || Created on || Creato il
+Criança || Child || Bambino
+Criar usuário || Create user || Crea utente
+Código de 6 dígitos || 6-digit code || Codice a 6 cifre
+Dados anonimizados (LGPD) || Data anonymized (LGPD) || Dati anonimizzati (LGPD)
+Dados cadastrais || Account details || Dati anagrafici
+dados cadastrais || account details || dati anagrafici
+Dados de exemplo || Sample data || Dati di esempio
+Dados de exemplo restaurados. || Sample data restored. || Dati di esempio ripristinati.
+Dados do novo usuário || New user details || Dati del nuovo utente
+Dados pessoais, senha e verificação em duas etapas || Personal details, password and two-step verification || Dati personali, password e verifica in due passaggi
+Data de nascimento || Date of birth || Data di nascita
+De volta ao seu perfil || Back to your own role || Di nuovo nel tuo ruolo
+Definitivo. Só a direção. || Permanent. Principal only. || Definitivo. Solo la direzione.
+Desativada || Off || Disattivata
+Desbloquear || Unblock || Sblocca
+Desbloquear acesso || Unblock access || Sblocca l'accesso
+Desconecta todos os aparelhos. || Signs out every device. || Disconnette tutti i dispositivi.
+Devolve o acesso à conta. || Restores access to the account. || Ripristina l'accesso all'account.
+Digite || Type || Digita
+para confirmar || to confirm || per confermare
+Digite o código de 6 dígitos do aplicativo autenticador. Na demonstração, qualquer código serve. || Enter the 6-digit code from your authenticator app. In this demo, any code works. || Inserisci il codice a 6 cifre dell'app di autenticazione. In questa demo va bene qualsiasi codice.
+Direção || Principal || Direzione
+Direção (você) || Principal (you) || Direzione (tu)
+Diário de classe || Class register || Registro di classe
+Diário salvo || Register saved || Registro salvato
+Diário salvo (demonstração). || Register saved (demo). || Registro salvato (demo).
+Diários a fechar || Registers to close || Registri da chiudere
+Dois acessos separados. Cada perfil vê só o que precisa. || Two separate entrances. Each role sees only what it needs. || Due accessi separati. Ogni ruolo vede solo ciò che serve.
+Dígito 1 || Digit 1 || Cifra 1
+Dígito 2 || Digit 2 || Cifra 2
+Dígito 3 || Digit 3 || Cifra 3
+Dígito 4 || Digit 4 || Cifra 4
+Dígito 5 || Digit 5 || Cifra 5
+Dígito 6 || Digit 6 || Cifra 6
+E-mail institucional || School email || E-mail istituzionale
+E-mail ou matrícula || Email or student ID || E-mail o matricola
+E-mail inválido. || Invalid email. || E-mail non valida.
+E-mail não encontrado nos dados de exemplo. Use um dos acessos rápidos abaixo. || Email not found in the sample data. Use one of the quick sign-ins below. || E-mail non trovata nei dati di esempio. Usa uno degli accessi rapidi qui sotto.
+e-mail alterado || email changed || e-mail modificata
+Editar || Edit || Modifica
+Em aberto || Open || Da pagare
+Em dia || Up to date || In regola
+Encerrar || End || Chiudi
+Encerrar sessões || End sessions || Chiudi le sessioni
+Ensaio de balé || Ballet rehearsal || Prova di danza
+Entrar || Sign in || Accedi
+Entrar como equipe || Sign in as staff || Accedi come personale
+Entrar como família || Sign in as a family || Accedi come famiglia
+Entrar no portal || Sign in to the portal || Accedi al portale
+Entrou no portal || Signed in to the portal || Ha effettuato l'accesso
+Saiu do portal || Signed out of the portal || È uscito dal portale
+Enviado || Sent || Inviato
+Enviar || Send || Invia
+Publicar || Post || Pubblica
+Enviar convite de primeiro acesso || Send a first sign-in invite || Invia l'invito al primo accesso
+Equipe || Staff || Personale
+Equipe da escola || School staff || Personale della scuola
+Equipe: 2FA obrigatória no primeiro acesso. || Staff: 2FA required at first sign-in. || Personale: 2FA obbligatoria al primo accesso.
+Escolha um perfil dentro do seu escopo. || Choose a role within your scope. || Scegli un ruolo nel tuo ambito.
+Escopo do seu perfil: || Your role's scope: || Ambito del tuo ruolo:
+Escopo do seu perfil: da própria turma. || Your role's scope: your own class. || Ambito del tuo ruolo: la propria classe.
+Escopo do seu perfil: das suas turmas. || Your role's scope: your classes. || Ambito del tuo ruolo: le tue classi.
+Escopo do seu perfil: das turmas dos filhos. || Your role's scope: your children's classes. || Ambito del tuo ruolo: le classi dei figli.
+Escopo do seu perfil: toda a escola. || Your role's scope: the whole school. || Ambito del tuo ruolo: tutta la scuola.
+Escopo: || Scope: || Ambito:
+Escopo: das suas turmas. || Scope: your classes. || Ambito: le tue classi.
+Escopo: dos filhos. || Scope: your children. || Ambito: i figli.
+Escopo: própria. || Scope: own. || Ambito: proprio.
+Escopo: suas turmas. || Scope: your classes. || Ambito: le tue classi.
+Escopo: toda a escola. || Scope: the whole school. || Ambito: tutta la scuola.
+Escopo: todas. || Scope: all. || Ambito: tutte.
+Esqueci minha senha || Forgot my password || Ho dimenticato la password
+Este navegador || This browser || Questo browser
+Este e-mail é do outro tipo de acesso. || This email belongs to the other entrance. || Questa e-mail appartiene all'altro tipo di accesso.
+Este usuário está fora do seu escopo de administração. || This user is outside your admin scope. || Questo utente è fuori dal tuo ambito di gestione.
+Evento || Event || Evento
+Eventos || Events || Eventi
+Eventos, provas e reuniões || Events, tests and meetings || Eventi, verifiche e riunioni
+Ex.: 3º ano A || E.g. Grade 3A || Es.: 3ª A
+Exemplo: nenhuma conta real foi alterada. || Example only: no real account was changed. || Solo un esempio: nessun account reale è stato modificato.
+Família exemplo || Sample family || Famiglia di esempio
+Festa da Família || Family Party || Festa della Famiglia
+Financeiro || Billing || Pagamenti
+Fora do seu escopo || Outside your scope || Fuori dal tuo ambito
+Fora do seu escopo de acesso. || Outside your access scope. || Fuori dal tuo ambito di accesso.
+(fora do seu escopo) || (outside your scope) || (fuori dal tuo ambito)
+Frequência || Attendance || Presenze
+Gera uma senha de uso único; troca obrigatória. || Creates a one-time password; must be changed. || Genera una password monouso, da cambiare al primo accesso.
+Geral || General || Generale
+Gerar || Generate || Genera
+Gerar senha temporária || Generate temporary password || Genera password temporanea
+Gestão de turmas, comunicados, usuários e permissões, com verificação em duas etapas. || Classes, announcements, users and permissions, with two-step verification. || Gestione di classi, comunicazioni, utenti e permessi, con verifica in due passaggi.
+Gestão de usuários e senhas || User and password management || Gestione utenti e password
+Hoje || Today || Oggi
+Impede o login até desbloquear. || Prevents sign-in until unblocked. || Impedisce l'accesso finché non viene sbloccato.
+Informe nome e sobrenome. || Please enter first and last name. || Inserisci nome e cognome.
+Início || Home || Home
+Já existe um usuário com este e-mail. || A user with this email already exists. || Esiste già un utente con questa e-mail.
+Lembrete: agasalho identificado || Reminder: label winter clothes || Promemoria: indumenti con il nome
+Lembretes || Reminders || Promemoria
+Link de redefinição || Reset link || Link di reimpostazione
+Link de redefinição enviado || Reset link sent || Link di reimpostazione inviato
+Língua Portuguesa || Portuguese || Portoghese
+Matemática || Math || Matematica
+Matriz de acesso || Access matrix || Matrice degli accessi
+Menu do portal || Portal menu || Menu del portale
+Minha conta || My account || Il mio account
+Minhas turmas || My classes || Le mie classi
+Mostrada uma única vez. Entregue à pessoa por um canal seguro. Ela vale por 24 horas. || Shown only once. Give it to the person through a secure channel. It is valid for 24 hours. || Mostrata una sola volta. Consegnala alla persona tramite un canale sicuro. Vale 24 ore.
+Motivo (fica na auditoria) || Reason (saved in the audit log) || Motivo (resta nel registro attività)
+Motivo do bloqueio || Reason for blocking || Motivo del blocco
+Média geral || Overall average || Media generale
+Mínimo de 10 caracteres, com letras e números. || At least 10 characters, with letters and numbers. || Almeno 10 caratteri, con lettere e numeri.
+A nova senha precisa de 10+ caracteres, com letras e números. || The new password needs 10+ characters, with letters and numbers. || La nuova password deve avere almeno 10 caratteri, con lettere e numeri.
+As senhas não conferem. || The passwords don't match. || Le password non coincidono.
+Na versão real, enviamos um link de redefinição válido por 30 minutos para o e-mail cadastrado. || In the real version, we email a reset link valid for 30 minutes to the address on file. || Nella versione reale, inviamo all'e-mail registrata un link di reimpostazione valido 30 minuti.
+Na versão real, o PDF do boleto é gerado pelo banco. || In the real version, the bank generates the payment slip PDF. || Nella versione reale, il PDF del bollettino viene generato dalla banca.
+Na versão real, sai por e-mail e notificação no celular. || In the real version, it goes out by email and phone notification. || Nella versione reale, parte per e-mail e notifica sul telefono.
+Nenhum usuário encontrado. || No users found. || Nessun utente trovato.
+Nota || Grade || Voto
+Notas, frequência e diário de classe || Grades, attendance and class register || Voti, presenze e registro di classe
+Nova senha || New password || Nuova password
+Novo comunicado || New announcement || Nuova comunicazione
+Novo usuário || New user || Nuovo utente
+Nunca || Never || Mai
+Nível de acesso || Access level || Livello di accesso
+O convite expira em 48 horas. || The invite expires in 48 hours. || L'invito scade tra 48 ore.
+O perfil || The role || Il ruolo
+O que cada perfil vê e pode fazer || What each role can see and do || Cosa vede e può fare ogni ruolo
+O que cada perfil vê e pode fazer. || What each role can see and do. || Cosa vede e può fare ogni ruolo.
+Obrigado, professores! || Thank you, teachers! || Grazie, insegnanti!
+Obrigatória para a equipe da escola. || Required for school staff. || Obbligatoria per il personale della scuola.
+Obrigatória para a equipe. || Required for staff. || Obbligatoria per il personale.
+Obs. || Notes || Note
+Observação || Note || Nota
+Ontem || Yesterday || Ieri
+Outros aparelhos desconectados (simulado). || Other devices signed out (simulated). || Altri dispositivi disconnessi (simulazione).
+Padrão da escola || School default || Impostazione della scuola
+Pago || Paid || Pagato
+Pai, mãe ou responsável legal. Vê só os próprios filhos. || Parent or legal guardian. Sees only their own children. || Genitore o tutore legale. Vede solo i propri figli.
+Painel com resumo do dia || Dashboard with today's summary || Pannello con il riepilogo del giorno
+Para || For || Per
+Para professores, secretaria e direção. || For teachers, the school office and the principal. || Per insegnanti, segreteria e direzione.
+Para responsáveis e alunos. || For parents and students. || Per genitori e alunni.
+Pedagógico || Teaching || Didattica
+Pelo próprio usuário || By the user themselves || Dall'utente stesso
+Pendentes || Pending || In attesa
+Pendências || To do || Da fare
+Perfil || Role || Ruolo
+Perfil Professor(a) || Teacher role || Ruolo insegnante
+Perfil de acesso || Access role || Ruolo di accesso
+Perfil: || Role: || Ruolo:
+Perfis e permissões || Roles and permissions || Ruoli e permessi
+Permissão alterada || Permission changed || Permesso modificato
+Permissões || Permissions || Permessi
+Permissões restauradas || Permissions restored || Permessi ripristinati
+Permissões restauradas ao padrão. || Permissions restored to default. || Permessi ripristinati alle impostazioni predefinite.
+Pix e boleto || Pix and payment slip || Pix e bollettino
+Portal || Portal || Portale
+Portal da Escola Ítalo (demonstração com dados de exemplo). || Escola Ítalo portal (demo with sample data). || Portale dell'Escola Ítalo (demo con dati di esempio).
+Portal da Escola Ítalo (demonstração): acesso das famílias e da equipe da escola. || Escola Ítalo portal (demo): sign-in for families and school staff. || Portale dell'Escola Ítalo (demo): accesso per famiglie e personale della scuola.
+Portal da equipe || Staff portal || Portale del personale
+Portal da escola || School portal || Portale della scuola
+Portal das famílias || Family portal || Portale delle famiglie
+Preencha e-mail e senha. || Please enter your email and password. || Inserisci e-mail e password.
+Preencha título e mensagem. || Please fill in the title and message. || Compila titolo e messaggio.
+Presença || Attendance || Presenza
+Presença hoje || Attendance today || Presenze oggi
+Primeiro acesso pendente: use o link do convite enviado por e-mail. || First sign-in pending: use the invite link sent by email. || Primo accesso in attesa: usa il link dell'invito inviato per e-mail.
+Professor(a) || Teacher || Insegnante
+Professora || Teacher || Insegnante
+Pronto || Done || Fatto
+Próximo evento || Next event || Prossimo evento
+Próximos dias || Coming up || Prossimi giorni
+Próximos eventos || Upcoming events || Prossimi eventi
+Recomendada. || Recommended. || Consigliata.
+Registro de cada ação (auditoria) || Every action logged (audit) || Ogni azione registrata (registro attività)
+Registro de todas as ações sensíveis || Log of all sensitive actions || Registro di tutte le azioni sensibili
+Remover || Remove || Rimuovi
+Remover usuário || Remove user || Rimuovi utente
+Remove o acesso de || Permanently removes access for || Rimuove in modo definitivo l'accesso di
+de forma definitiva. Na versão real, os dados pessoais são anonimizados conforme a LGPD e o histórico escolar é preservado. || . In the real version, personal data is anonymized under Brazil's LGPD and school records are kept. || . Nella versione reale, i dati personali vengono anonimizzati secondo la LGPD brasiliana e lo storico scolastico viene conservato.
+Responsável || Parent || Genitore
+Restaurar || Restore || Ripristina
+Restaurar dados de exemplo? || Restore sample data? || Ripristinare i dati di esempio?
+Restaurar exemplo || Restore sample data || Ripristina esempio
+Restaurar padrão || Restore defaults || Ripristina predefiniti
+Resumo da escola hoje. Seu menu mostra só o que o seu perfil pode acessar. || Today's school summary. Your menu shows only what your role can access. || Riepilogo della scuola di oggi. Il tuo menu mostra solo ciò a cui il tuo ruolo può accedere.
+Reunião || Meeting || Riunione
+Reunião de pais || Parent meeting || Riunione con i genitori
+Reunião de pais do 3º ano A || Grade 3A parent meeting || Riunione genitori della 3ª A
+Sair || Sign out || Esci
+Sair dos outros || Sign out of others || Esci dagli altri
+Salvar alterações || Save changes || Salva modifiche
+Salvar diário || Save register || Salva registro
+Salvar nova senha || Save new password || Salva nuova password
+Secretaria || School office || Segreteria
+secretaria || School office || Segreteria
+Secretaria e financeiro || Office and billing || Segreteria e pagamenti
+Secretaria escolar || School office || Segreteria scolastica
+Segunda via de boletos || Payment slip copies || Copie dei bollettini
+Segurança || Security || Sicurezza
+Sem acesso || No access || Nessun accesso
+sem acesso || no access || nessun accesso
+Sem permissão || No permission || Nessun permesso
+Semana da língua italiana || Italian Language Week || Settimana della lingua italiana
+Senha || Password || Password
+Senha alterada || Password changed || Password modificata
+Senha alterada (demonstração: nada foi guardado). || Password changed (demo: nothing was saved). || Password modificata (demo: non è stato salvato nulla).
+Senha atual || Current password || Password attuale
+Senha e segurança || Password and security || Password e sicurezza
+Senha individual por pessoa || A personal password for everyone || Una password personale per ognuno
+Senha redefinida || Password reset || Password reimpostata
+Senha temporária || Temporary password || Password temporanea
+Senha temporária gerada || Temporary password generated || Password temporanea generata
+Sessões encerradas || Sessions ended || Sessioni chiuse
+Sistema || System || Sistema
+Situação || Status || Stato
+Situação das famílias || Family status || Situazione delle famiglie
+valores ocultos neste modelo || amounts hidden in this demo || importi nascosti in questo modello
+Somente consulta || View only || Sola lettura
+Só a direção pode remover usuários. || Only the principal can remove users. || Solo la direzione può rimuovere utenti.
+Tentativa de acesso bloqueada || Blocked sign-in attempt || Tentativo di accesso bloccato
+Toda a escola || Whole school || Tutta la scuola
+toda a escola || whole school || tutta la scuola
+Todas || All || Tutte
+todas || all || tutte
+Todas as situações || All statuses || Tutti gli stati
+Todos os perfis || All roles || Tutti i ruoli
+Total || Full || Completo
+todos || all || tutti
+tudo || everything || tutto
+Troca obrigatória no próximo acesso || Must change at next sign-in || Cambio obbligatorio al prossimo accesso
+Trocar senha || Change password || Cambia password
+Trocar tipo de acesso || Switch entrance || Cambia tipo di accesso
+Tudo da vida escolar do Pedro em um só lugar. || All of Pedro's school life in one place. || Tutta la vita scolastica di Pedro in un solo posto.
+Tudo da vida escolar em um só lugar. || All of school life in one place. || Tutta la vita scolastica in un solo posto.
+Tudo fica registrado na auditoria. || Everything is recorded in the audit log. || Tutto resta nel registro attività.
+Título || Title || Titolo
+Turma || Class || Classe
+Turmas || Classes || Classi
+Turmas e diário || Classes and register || Classi e registro
+Turmas em que leciona, diário e comunicados da turma. || Classes they teach, class register and class announcements. || Classi in cui insegna, registro e comunicazioni di classe.
+Turmas, professores e alunos || Classes, teachers and students || Classi, insegnanti e alunni
+Usuário || User || Utente
+Usuário criado || User created || Utente creato
+Usuário editado || User edited || Utente modificato
+Usuário não encontrado || User not found || Utente non trovato
+Usuário removido || User removed || Utente rimosso
+Usuários || Users || Utenti
+usuários || users || utenti
+Usuários, permissões, comunicados e auditoria voltam ao estado inicial da demonstração. || Users, permissions, announcements and the audit log go back to the demo's starting state. || Utenti, permessi, comunicazioni e registro attività tornano allo stato iniziale della demo.
+Vencimento || Due || Scadenza
+Ver || View || Lettura
+Ver como || View as || Vedi come
+Ver o portal como outro perfil (demonstração) || View the portal as another role (demo) || Vedi il portale come un altro ruolo (demo)
+Ver todos || See all || Vedi tutti
+Verificação em duas etapas || Two-step verification || Verifica in due passaggi
+Verificação em duas etapas obrigatória || Two-step verification required || Verifica in due passaggi obbligatoria
+Verificação em duas etapas ativada. || Two-step verification turned on. || Verifica in due passaggi attivata.
+Verificação em duas etapas desativada. || Two-step verification turned off. || Verifica in due passaggi disattivata.
+2FA ativada || 2FA turned on || 2FA attivata
+2FA desativada || 2FA turned off || 2FA disattivata
+Você está vendo o portal como || You are viewing the portal as || Stai vedendo il portale come
+). As ações ficam registradas na auditoria. || ). Actions are recorded in the audit log. || ). Le azioni restano nel registro attività.
+Voltar || Back || Indietro
+Voltar ao meu perfil || Back to my role || Torna al mio ruolo
+Voltar ao site da Escola Ítalo || Back to the Escola Ítalo website || Torna al sito dell'Escola Ítalo
+Vê a própria agenda, boletim e comunicados da turma. || Sees their own calendar, report card and class announcements. || Vede la propria agenda, la pagella e le comunicazioni della classe.
+Vínculo || Link || Legame
+Vínculo (turma, filhos ou função) || Link (class, children or job) || Legame (classe, figli o funzione)
+não conseguirá entrar até ser desbloqueado. Sessões abertas são encerradas. || won't be able to sign in until unblocked. Open sessions are ended. || non potrà accedere finché non verrà sbloccato. Le sessioni aperte vengono chiuse.
+Mensalidade || Tuition || Retta
+Setembro || September || settembre
+Outubro || October || ottobre
+Novembro || November || novembre
+Dezembro || December || dicembre
+Em aberto || Open || Da pagare
+agenda || calendar || agenda
+agora || now || ora
+aguardando 1º acesso || awaiting first sign-in || in attesa del primo accesso
+auditoria || audit log || registro attività
+boletim dos filhos || children's report cards || pagelle dei figli
+boletos neste mês || slips this month || bollettini questo mese
+cadastrados || registered || registrati
+com acesso || with access || con accesso
+comunicados || announcements || comunicazioni
+consulta || view only || consultazione
+convite enviado || invite sent || invito inviato
+convite ou senha temporária || invite or temporary password || invito o password temporanea
+da própria turma || own class || della propria classe
+das famílias || of families || delle famiglie
+das suas turmas || of your classes || delle tue classi
+das turmas dos filhos || of the children's classes || delle classi dei figli
+diário das suas turmas || register for your classes || registro delle tue classi
+dos filhos || children's || dei figli
+edita || edits || modifica
+escola ítalo || escola ítalo || escola ítalo
+famílias, alunos e professores || families, students and teachers || famiglie, alunni e insegnanti
+financeiro || billing || pagamenti
+integração bancária || bank integration || integrazione bancaria
+nas suas turmas || in your classes || nelle tue classi
+nenhuma senha real || no real passwords || nessuna password reale
+nesta semana || this week || questa settimana
+neste ano || this year || quest'anno
+no bimestre || this term || nel bimestre
+no portal || on the portal || sul portale
+nos últimos 30 dias || in the last 30 days || negli ultimi 30 giorni
+notas || grades || voti
+não lidos || unread || non letti
+não tem acesso a || has no access to || non ha accesso a
+portal || portal || portale
+precisam de atenção || need attention || richiedono attenzione
+própria || own || propria
+própria conta || own account || proprio account
+próprio boletim || own report card || propria pagella
+próprios boletos || own payment slips || propri bollettini
+responsável por … || parent of … || genitore di …
+suas turmas || your classes || le tue classi
+todas as famílias || all families || tutte le famiglie
+todas as turmas || all classes || tutte le classi
+turmas || classes || classi
+vence em 6 dias || due in 6 days || scade tra 6 giorni
+até sexta || by Friday || entro venerdì
+Área || Area || Area
+Área da equipe || Staff area || Area del personale
+Área das famílias || Family area || Area famiglie
+Último || Last || Ultimo
+Último acesso || Last sign-in || Ultimo accesso
+Último pagamento || Last payment || Ultimo pagamento
+áreas || areas || aree
+1 usuários || 1 user || 1 utente
+Pedro Exemplo · 3º ano A || Pedro Exemplo · Grade 3A || Pedro Exemplo · 3ª A
+3º ano A · Matemática · 2º bimestre || Grade 3A · Math · Term 2 || 3ª A · Matematica · 2° bimestre
+Matemática · 2º bimestre || Math · Term 2 || Matematica · 2° bimestre
+Inglês · todas as turmas || English · all classes || Inglese · tutte le classi
+Italiano · convite enviado || Italian · invite sent || Italiano · invito inviato
+Professora de inglês || English teacher || Insegnante di inglese
+responsavel || Parent || Genitore
+aluno || Student || Alunno
+professor || Teacher || Insegnante
+direcao || Principal || Direzione
+inicio || Home || Home
+usuarios || Users || Utenti
+permissoes || Permissions || Permessi
+perfil || My account || Il mio account
+# temas sazonais
+Decorações de época || Seasonal decorations || Decorazioni di stagione
+Ligar decorações de época || Turn on seasonal decorations || Attiva le decorazioni di stagione
+Desligar decorações de época || Turn off seasonal decorations || Disattiva le decorazioni di stagione
+Você sabia? || Did you know? || Lo sapevi?
+Curiosità || Curiosità || Curiosità
+Verão || Summer || Estate
+Bem-vindo, verão || Hello, summer || Benvenuta, estate
+Outono || Autumn || Autunno
+Outono em Londrina || Autumn in Londrina || Autunno a Londrina
+Inverno || Winter || Inverno
+Inverno: agasalho com nome! || Winter: label those jackets! || Inverno: il nome sulle giacche!
+Primavera || Spring || Primavera
+Chegou a primavera || Spring is here || È arrivata la primavera
+Natal || Christmas || Natale
+Feliz Natal || Merry Christmas || Buon Natale
+Na Itália, o presépio é uma tradição forte. Conta-se que o primeiro presépio vivo foi montado por São Francisco de Assis em Greccio, em 1223. || In Italy, the nativity scene is a cherished tradition. The first living nativity is said to have been staged by Saint Francis of Assisi in Greccio, in 1223. || In Italia il presepe è una tradizione molto sentita. Si racconta che il primo presepe vivente sia stato allestito da San Francesco d'Assisi a Greccio, nel 1223.
+Festa Junina || Festa Junina (June festival) || Festa Junina (festa di giugno)
+Tempo de festa junina || It's Festa Junina time || È tempo di Festa Junina
+Semana da Pátria || Brazilian Independence Week || Settimana dell'Indipendenza brasiliana
+Ano Novo || New Year || Capodanno
+Feliz Ano Novo || Happy New Year || Buon anno
+Epifania · Befana || Epiphany · Befana || Epifania · Befana
+Epifania || Epiphany || Epifania
+Befana || Befana || Befana
+La Befana vien di notte || La Befana vien di notte || La Befana vien di notte
+No dia 6 de janeiro (Epifania), as crianças italianas esperam a Befana, uma velhinha que voa numa vassoura e deixa doces nas meias de quem se comportou bem. || On January 6 (Epiphany), Italian children wait for the Befana, a kind old woman who flies on a broomstick and leaves sweets in the stockings of children who have been good. || Il 6 gennaio, giorno dell'Epifania, i bambini italiani aspettano la Befana, la vecchina che vola su una scopa e lascia dolci nelle calze di chi è stato buono.
+Dia de Dom Bosco || Saint John Bosco Day || Festa di San Giovanni Bosco
+Dia de Dom Bosco · 31 de janeiro || Saint John Bosco Day · January 31 || San Giovanni Bosco · 31 gennaio
+31 de janeiro || January 31 || 31 gennaio
+São João Bosco nasceu em 1815 no Piemonte, Itália. Seu Sistema Preventivo se apoia em três pilares: razão, religião e amorevolezza (bondade amorosa). || Saint John Bosco was born in 1815 in Piedmont, Italy. His Preventive System rests on three pillars: reason, religion and amorevolezza (loving kindness). || San Giovanni Bosco nacque nel 1815 in Piemonte. Il suo Sistema Preventivo poggia su tre pilastri: ragione, religione e amorevolezza.
+Carnaval || Carnival || Carnevale
+Bom Carnaval! || Happy Carnival! || Buon Carnevale!
+Páscoa || Easter || Pasqua
+Feliz Páscoa || Happy Easter || Buona Pasqua
+Tiradentes || Tiradentes Day || Tiradentes
+21 de abril · Tiradentes || April 21 · Tiradentes Day || 21 aprile · Tiradentes
+21 de abril || April 21 || 21 aprile
+Dia do Trabalho || Labor Day || Festa dei lavoratori
+1º de maio · Dia do Trabalho || May 1 · Labor Day || 1° maggio · Festa dei lavoratori
+1º de maio || May 1 || 1° maggio
+Dia das Mães || Mother's Day || Festa della mamma
+Feliz Dia das Mães || Happy Mother's Day || Buona festa della mamma
+Festa della Repubblica || Festa della Repubblica (Italy's Republic Day) || Festa della Repubblica
+2 giugno || June 2 || 2 giugno
+Em 2 de junho de 1946, os italianos votaram num referendo e a Itália se tornou uma república. Desde então, o dia é a festa nacional do país. || On June 2, 1946, Italians voted in a referendum and Italy became a republic. The day has been the country's national holiday ever since. || Il 2 giugno 1946 gli italiani votarono al referendum e l'Italia diventò una repubblica. Da allora è la festa nazionale del Paese.
+Corpus Christi || Corpus Christi || Corpus Domini
+Dia dos Pais || Father's Day || Festa del papà
+Feliz Dia dos Pais || Happy Father's Day || Buona festa del papà
+Ferragosto || Ferragosto || Ferragosto
+Buon Ferragosto || Buon Ferragosto || Buon Ferragosto
+15 agosto || August 15 || 15 agosto
+O nome Ferragosto vem do latim Feriae Augusti, os “descansos de Augusto”, criados pelo imperador romano no ano 18 a.C. Hoje é auge das férias de verão na Itália. || The name Ferragosto comes from the Latin Feriae Augusti, the "rest days of Augustus", created by the Roman emperor in 18 BC. Today it marks the height of Italy's summer holidays. || Il nome Ferragosto viene dal latino Feriae Augusti, il "riposo di Augusto", istituito dall'imperatore romano nel 18 a.C. Oggi è il cuore delle vacanze estive in Italia.
+San Francesco || San Francesco || San Francesco
+4 ottobre || October 4 || 4 ottobre
+São Francisco de Assis é o padroeiro da Itália. Seu Cântico das Criaturas, escrito em italiano antigo, é um dos primeiros poemas da literatura italiana. || Saint Francis of Assisi is the patron saint of Italy. His Canticle of the Creatures, written in early Italian, is one of the first poems in Italian literature. || San Francesco d'Assisi è il patrono d'Italia. Il suo Cantico delle Creature, scritto in volgare, è uno dei primi testi poetici della letteratura italiana.
+Dia das Crianças || Children's Day || Festa dei bambini
+Feliz Dia das Crianças || Happy Children's Day || Buona festa dei bambini
+Dia do Professor || Teachers' Day || Festa degli insegnanti
+Finados || All Souls' Day || Commemorazione dei defunti
+2 de novembro · Finados || November 2 · All Souls' Day || 2 novembre · Commemorazione dei defunti
+2 de novembro || November 2 || 2 novembre
+Proclamação da República || Proclamation of the Republic || Proclamazione della Repubblica
+15 de novembro || November 15 || 15 novembre
+Consciência Negra || Black Consciousness Day || Giornata della Coscienza Nera
+Dia Nacional de Zumbi e da Consciência Negra || National Day of Zumbi and Black Consciousness || Giornata nazionale di Zumbi e della Coscienza Nera
+20 de novembro || November 20 || 20 novembre
+Aniversário de Londrina || Londrina's Birthday || Compleanno di Londrina
+Parabéns, Londrina! || Happy birthday, Londrina! || Buon compleanno, Londrina!
+10 de dezembro || December 10 || 10 dicembre
+O nome Londrina é uma homenagem a Londres (“pequena Londres”), dada pelos pioneiros da companhia inglesa que colonizou o norte do Paraná. O município foi instalado em 10 de dezembro de 1934. || The name Londrina ("little London") honors London. It was chosen by pioneers of the British company that settled northern Paraná. The town was officially founded on December 10, 1934. || Il nome Londrina ("piccola Londra") è un omaggio a Londra, scelto dai pionieri della compagnia inglese che colonizzò il nord del Paraná. Il comune fu istituito il 10 dicembre 1934.
+Emancipação do Paraná || Paraná Statehood Day || Emancipazione del Paraná
+19 de dezembro || December 19 || 19 dicembre
+Em 19 de dezembro de 1853 tomou posse o primeiro presidente da recém-criada Província do Paraná, separada de São Paulo. A data é comemorada como a emancipação política do estado. || On December 19, 1853, the first president of the newly created Province of Paraná, split off from São Paulo, took office. The date is celebrated as the state's political emancipation. || Il 19 dicembre 1853 si insediò il primo presidente della nuova Provincia del Paraná, separata da San Paolo. La data si celebra come emancipazione politica dello Stato.
+Ligar || Turn on || Attiva
+Desligar || Turn off || Disattiva
+# meses abreviados (agenda)
+jan || Jan || gen
+fev || Feb || feb
+mar || Mar || mar
+abr || Apr || apr
+mai || May || mag
+jun || Jun || giu
+jul || Jul || lug
+ago || Aug || ago
+set || Sep || set
+out || Oct || ott
+nov || Nov || nov
+dez || Dec || dic

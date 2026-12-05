@@ -7,3 +7,5 @@ previews/
 _src/.cache/
 _src/__pycache__/
 _raw/
+_src/.i18n-missing.txt
+__pycache__/

@@ -1,10 +1,6 @@
 {# Copyright (c) 2026 Daniel Matias da Silva <head.dev.gg@gmail.com>. Todos os direitos reservados. Modelo de demonstração autoral. Reprodução, cópia, modificação ou uso sem autorização escrita proibidos. Ver LICENSE. #}
 {% extends 'base.html' %}
-{% from 'macros.html' import ic, ph, pic, page_head with context %}
+{% from 'macros.html' import ic with context %}
 {% block main %}
-<section class="sec"><div class="wrap narrow center">
-  <h1>Página não encontrada</h1>
-  <p class="lead">Esse endereço não existe neste protótipo.</p>
-  <p><a class="btn btn-green" href="{{ ROOT or './' }}">Voltar ao início</a></p>
-</div></section>
+<section class="page-hero"><div class="tech-bg" aria-hidden="true"><span class="glow-a"></span></div><div class="wrap"><span class="eyebrow">Erro 404</span><h1>Página não encontrada.</h1><p class="lead">O endereço pode ter mudado neste modelo de demonstração.</p><p class="center-link" ><a class="btn btn-primary" href="{{ ROOT }}">Voltar ao início</a></p></div></section>
 {% endblock %}
